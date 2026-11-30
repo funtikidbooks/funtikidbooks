@@ -3,8 +3,9 @@
 import { after } from "next/server";
 import { requireUser } from "@/lib/supabase/server";
 import { firstOfMonth, vnToday } from "@/lib/constants/attendance";
-import { sendPushToUser } from "@/lib/push";
+import { sendPushToUser, sendPushToUsers } from "@/lib/push";
 import { sendPayslipEmail } from "@/lib/mail";
+import { hideTargets, isHandedOut, payslipMonthName, releaseTargets, samePayslip, type PayslipNumbers } from "@/lib/payslip";
 import type {
   PayrollConfirmation,
   PayrollFeedback,
@@ -53,6 +54,14 @@ export async function upsertPayroll(input: {
   const { supabase, user } = await requireHrManager();
   const month = firstOfMonth(input.month);
 
+  // What the employee may already have confirmed.
+  const { data: before } = await supabase
+    .from("payroll_records")
+    .select("base_salary, work_days, fixed_amount, items, note")
+    .eq("profile_id", input.profileId)
+    .eq("month", month)
+    .maybeSingle();
+
   const { data, error } = await supabase
     .from("payroll_records")
     .upsert(
@@ -74,14 +83,17 @@ export async function upsertPayroll(input: {
 
   if (error || !data) throw new Error("Không thể lưu bảng lương");
 
-  // Any director edit invalidates a prior "I checked this and it's right"
-  // from the employee — they confirmed different numbers. Best-effort: the
-  // save itself already succeeded, so a failure here just leaves a stale
-  // confirmation rather than losing the director's edit.
-  try {
-    await supabase.from("payroll_confirmations").delete().eq("payroll_record_id", data.id);
-  } catch {
-    // ignore — see comment above
+  // A director edit that changes what the employee reads invalidates their
+  // "Xác nhận" — they confirmed different numbers. Marking it "Đã trả"
+  // changes nothing they read, so it stays. Best-effort: the save itself
+  // already succeeded, so a failure here just leaves a stale confirmation
+  // rather than losing the director's edit.
+  if (!before || !samePayslip(before as PayslipNumbers, data as PayrollRecord)) {
+    try {
+      await supabase.from("payroll_confirmations").delete().eq("payroll_record_id", data.id);
+    } catch {
+      // ignore — see comment above
+    }
   }
 
   return data as PayrollRecord;
@@ -169,6 +181,85 @@ export async function sendPayrollEmailsForMonth(monthStartInput?: string): Promi
     }
   }
   return { sent, failed };
+}
+
+export type PayslipVisibilityResult = { ok: true; records: PayrollRecord[] } | { ok: false };
+
+// One month's payslips, with who the Giám đốc are (their own are left out of
+// "Hiện cho nhân viên xem" and "Ẩn lại").
+async function monthWithDirectors(supabase: Awaited<ReturnType<typeof requireUser>>["supabase"], month: string) {
+  const [records, directors] = await Promise.all([
+    supabase.from("payroll_records").select("*").eq("month", month),
+    supabase.from("profiles").select("id").eq("access_role", "director"),
+  ]);
+  if (records.error || directors.error) return null;
+  return {
+    records: (records.data ?? []) as PayrollRecord[],
+    directorIds: new Set((directors.data ?? []).map((d) => d.id as string)),
+  };
+}
+
+// "Hiện cho nhân viên xem" on Bảng lương: hands the month's payslips out on
+// the web, without the email, so each person can read theirs and press
+// "Xác nhận". Each gets a push naming the month — never an amount.
+export async function showPayrollToStaff(monthStartInput: string): Promise<PayslipVisibilityResult> {
+  const { supabase, user } = await requireHrManager();
+  const month = firstOfMonth(monthStartInput);
+  const found = await monthWithDirectors(supabase, month);
+  if (!found) return { ok: false };
+  const targets = releaseTargets(found.records, found.directorIds);
+  if (targets.length === 0) return { ok: true, records: [] };
+
+  const { data, error } = await supabase
+    .from("payroll_records")
+    .update({ released_at: new Date().toISOString() })
+    .in(
+      "id",
+      targets.map((r) => r.id),
+    )
+    .is("released_at", null)
+    .select("*");
+  if (error) return { ok: false };
+  const records = (data ?? []) as PayrollRecord[];
+
+  after(async () => {
+    await sendPushToUsers(
+      records.map((r) => r.profile_id),
+      {
+        title: `Bảng lương ${payslipMonthName(month)} đã có`,
+        body: "Mời bạn mở xem và bấm Xác nhận.",
+        senderId: user.id,
+        url: "/workspace/cham-cong",
+        tag: `funti-payslip-${month}`,
+      },
+    ).catch(() => {});
+  });
+
+  return { ok: true, records };
+}
+
+// "Ẩn lại": takes them off the staff's web again, e.g. to fix the numbers
+// first. Confirmations already pressed are kept; a payslip that's "Đã trả"
+// stays readable.
+export async function hidePayrollFromStaff(monthStartInput: string): Promise<PayslipVisibilityResult> {
+  const { supabase } = await requireHrManager();
+  const month = firstOfMonth(monthStartInput);
+  const found = await monthWithDirectors(supabase, month);
+  if (!found) return { ok: false };
+  const targets = hideTargets(found.records, found.directorIds);
+  if (targets.length === 0) return { ok: true, records: [] };
+
+  const { data, error } = await supabase
+    .from("payroll_records")
+    .update({ released_at: null })
+    .in(
+      "id",
+      targets.map((r) => r.id),
+    )
+    .eq("status", "draft")
+    .select("*");
+  if (error) return { ok: false };
+  return { ok: true, records: (data ?? []) as PayrollRecord[] };
 }
 
 export async function getStaffSalary(profileId: string): Promise<StaffSalary | null> {
@@ -354,16 +445,36 @@ export async function getMyPayrollConfirmation(payrollRecordId: string): Promise
   return (data as PayrollConfirmation) ?? null;
 }
 
-export async function confirmMyPayroll(payrollRecordId: string): Promise<PayrollConfirmation> {
+// A result rather than a thrown message: the live site hides a server
+// error's text from the browser.
+export type ConfirmPayslipResult = { ok: true; confirmation: PayrollConfirmation } | { ok: false; reason: "changed" | "failed" };
+
+// "Xác nhận" is about the numbers on the employee's screen: if the payslip
+// has changed, or been taken back, since they were loaded, nothing is
+// confirmed and they're asked to look again.
+export async function confirmMyPayroll(payrollRecordId: string, seen: PayslipNumbers): Promise<ConfirmPayslipResult> {
   const { supabase, user } = await requireUser();
+  const { data: current, error: readError } = await supabase
+    .from("payroll_records")
+    .select("*")
+    .eq("id", payrollRecordId)
+    .eq("profile_id", user.id)
+    .maybeSingle();
+  if (readError) return { ok: false, reason: "failed" };
+  const record = current as PayrollRecord | null;
+  if (!record || !isHandedOut(record) || !samePayslip(record, seen)) return { ok: false, reason: "changed" };
+
   const { data, error } = await supabase
     .from("payroll_confirmations")
-    .upsert({ payroll_record_id: payrollRecordId, profile_id: user.id }, { onConflict: "payroll_record_id" })
+    .upsert(
+      { payroll_record_id: payrollRecordId, profile_id: user.id, confirmed_at: new Date().toISOString() },
+      { onConflict: "payroll_record_id" },
+    )
     .select("*")
     .single();
 
-  if (error || !data) throw new Error("Không thể xác nhận.");
-  return data as PayrollConfirmation;
+  if (error || !data) return { ok: false, reason: "failed" };
+  return { ok: true, confirmation: data as PayrollConfirmation };
 }
 
 // Director/PM board view — which of this month's already-loaded records

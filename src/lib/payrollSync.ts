@@ -54,7 +54,7 @@ async function syncWholeMonth(month: string) {
 async function recomputeOne(supabase: Awaited<ReturnType<typeof createClient>>, profileId: string, month: string) {
   const { data: record } = await supabase
     .from("payroll_records")
-    .select("id, fixed_amount")
+    .select("id, fixed_amount, base_salary, work_days")
     .eq("profile_id", profileId)
     .eq("month", month)
     .maybeSingle();
@@ -74,6 +74,8 @@ async function recomputeOne(supabase: Awaited<ReturnType<typeof createClient>>, 
   const stats = summarizeAttendance((entries ?? []) as { work_date: string; status: AttendanceEntry["status"]; check_in_at: string | null }[]);
   const dailyRate = Math.round(salary.monthly_salary / salary.standard_work_days);
   const newBase = dailyRate * stats.present;
+  // Same figures as before: nothing to save, and a confirmation stands.
+  if (Number(record.base_salary) === newBase && record.work_days !== null && Number(record.work_days) === stats.present) return;
 
   await supabase.from("payroll_records").update({ base_salary: newBase, work_days: stats.present }).eq("id", record.id);
   // Same rule as a director's own edit in the payroll modal — the employee

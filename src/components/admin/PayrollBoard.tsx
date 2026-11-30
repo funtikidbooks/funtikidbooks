@@ -2,10 +2,18 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
-import { listPayrollConfirmations, listPayrollForMonth, listPendingPayrollFeedback, sendPayrollEmailsForMonth } from "@/lib/actions/payroll";
+import {
+  hidePayrollFromStaff,
+  listPayrollConfirmations,
+  listPayrollForMonth,
+  listPendingPayrollFeedback,
+  sendPayrollEmailsForMonth,
+  showPayrollToStaff,
+} from "@/lib/actions/payroll";
 import { AttendanceAvatar } from "@/components/admin/AttendanceEditCellModal";
 import { PayrollEditModal } from "@/components/admin/PayrollEditModal";
 import { MONTH_LABELS, addMonths, firstOfMonth, vnToday } from "@/lib/constants/attendance";
+import { PAYSLIP_CONFIRM_FROM, confirmStanding, hideTargets, isHandedOut, releaseTargets, samePayslip } from "@/lib/payslip";
 import type { PayrollConfirmation, PayrollFeedback, PayrollRecord, Profile } from "@/lib/types";
 
 function formatVnd(n: number) {
@@ -34,11 +42,73 @@ export function PayrollBoard({
   const [loading, setLoading] = useState(false);
   const [editing, setEditing] = useState<Profile | null>(null);
   const [sendingAllEmails, setSendingAllEmails] = useState(false);
+  // "Hiện cho nhân viên xem" / "Ẩn lại" under way, and how it went.
+  const [changingVisibility, setChangingVisibility] = useState(false);
+  const [notice, setNotice] = useState<{ ok: boolean; month: string; text: string } | null>(null);
+  const monthStartRef = useRef(monthStart);
+  useEffect(() => {
+    monthStartRef.current = monthStart;
+  }, [monthStart]);
+
+  const directorIds = useMemo(() => new Set(staff.filter((p) => p.access_role === "director").map((p) => p.id)), [staff]);
+
+  // What "Hiện cho nhân viên xem" would hand out, what "Ẩn lại" would take
+  // back, and who hasn't pressed "Xác nhận" yet. Only from the month the
+  // staff started being asked to.
+  const asksToConfirm = monthStart >= PAYSLIP_CONFIRM_FROM;
+  const toShow = asksToConfirm ? releaseTargets(records, directorIds) : [];
+  const toHide = asksToConfirm ? hideTargets(records, directorIds) : [];
+  const standing = confirmStanding(records, confirmedIds, directorIds);
+  const nameOf = (profileId: string) => staff.find((p) => p.id === profileId)?.display_name;
+  const waitingNames = standing.waitingProfileIds
+    .map(nameOf)
+    .filter(Boolean)
+    .sort((a, b) => a!.localeCompare(b!, "vi"))
+    .join(", ");
+
+  function applyRecords(changed: PayrollRecord[]) {
+    const byId = new Map(changed.map((r) => [r.id, r]));
+    setRecords((prev) => prev.map((r) => byId.get(r.id) ?? r));
+  }
+
+  async function changeVisibility(show: boolean) {
+    if (changingVisibility) return;
+    const month = monthStart;
+    const question = show
+      ? `Hiện bảng lương ${monthLabel} cho ${toShow.length} nhân viên xem trên web?\n\n` +
+        "Mỗi bạn chỉ thấy phiếu của mình, kèm nút Xác nhận, và nhận một thông báo (không ghi số tiền). Không gồm Giám đốc." +
+        (month === firstOfMonth(vnToday())
+          ? "\n\nTháng này chưa hết: nếu chấm công còn đổi, phiếu tự tính lại và bạn bị đổi số phải xác nhận lại."
+          : "")
+      : `Ẩn lại bảng lương ${monthLabel} của ${toHide.length} nhân viên?\n\n` +
+        "Các bạn không xem được trên web nữa cho tới khi sếp hiện lại. Xác nhận đã bấm vẫn được giữ.";
+    if (!confirm(question)) return;
+    setChangingVisibility(true);
+    setNotice(null);
+    const failed = show ? "Chưa hiện được, bấm lại nhé." : "Chưa ẩn được, bấm lại nhé.";
+    try {
+      const result = show ? await showPayrollToStaff(month) : await hidePayrollFromStaff(month);
+      if (!result.ok) {
+        setNotice({ ok: false, month, text: failed });
+        return;
+      }
+      if (month === monthStartRef.current) applyRecords(result.records);
+      const count = result.records.length;
+      setNotice({
+        ok: true,
+        month,
+        text: show ? `Đã hiện bảng lương cho ${count} bạn và gửi thông báo.` : `Đã ẩn bảng lương của ${count} bạn.`,
+      });
+    } catch {
+      setNotice({ ok: false, month, text: failed });
+    } finally {
+      setChangingVisibility(false);
+    }
+  }
 
   async function handleSendAllEmails() {
     if (sendingAllEmails) return;
     // Directors' own payslips are never part of "gửi cho tất cả".
-    const directorIds = new Set(staff.filter((p) => p.access_role === "director").map((p) => p.id));
     const toStaff = records.filter((r) => !directorIds.has(r.profile_id)).length;
     if (toStaff === 0) {
       alert("Tháng này chưa có bảng lương nhân viên nào để gửi.");
@@ -57,10 +127,6 @@ export function PayrollBoard({
   }
 
   const byProfile = useMemo(() => new Map(records.map((r) => [r.profile_id, r])), [records]);
-  const monthStartRef = useRef(monthStart);
-  useEffect(() => {
-    monthStartRef.current = monthStart;
-  }, [monthStart]);
 
   // Attendance edits recompute an existing payroll row's base_salary
   // server-side (see syncPayrollForAttendanceChange) — this is what makes
@@ -158,20 +224,35 @@ export function PayrollBoard({
   }
 
   function handleSaved(record: PayrollRecord) {
+    const before = records.find((r) => r.profile_id === record.profile_id);
     setRecords((prev) => {
       const idx = prev.findIndex((r) => r.profile_id === record.profile_id);
       if (idx === -1) return [...prev, record];
       return prev.map((r, i) => (i === idx ? record : r));
     });
-    // The save just cleared this record's confirmation server-side (any
-    // director edit invalidates a prior sign-off) — drop it locally too
-    // instead of waiting for the realtime DELETE to round-trip back.
+    // A save that changes what the employee reads clears their "Xác nhận"
+    // server-side — drop it here too instead of waiting for the realtime
+    // DELETE to round-trip back.
+    if (before && samePayslip(before, record)) return;
     setConfirmedIds((prev) => {
       if (!prev.has(record.id)) return prev;
       const next = new Set(prev);
       next.delete(record.id);
       return next;
     });
+  }
+
+  // Where one payslip stands, in words, under the amount on a card.
+  function cardStatus(record: PayrollRecord) {
+    const confirmed = confirmedIds.has(record.id);
+    const asked = asksToConfirm && !directorIds.has(record.profile_id) && isHandedOut(record);
+    if (record.status === "paid") {
+      return { color: "var(--status-green)", text: confirmed ? "Đã trả · đã xác nhận" : asked ? "Đã trả · chưa xác nhận" : "Đã trả" };
+    }
+    if (confirmed) return { color: "var(--status-green)", text: "✓ Đã xác nhận" };
+    if (asked) return { color: "var(--status-yellow)", text: "Chờ xác nhận" };
+    if (record.released_at) return { color: "var(--status-blue)", text: "Đã gửi phiếu" };
+    return { color: "var(--color-neutral-500)", text: "Nháp" };
   }
 
   const d = new Date(`${monthStart}T00:00:00`);
@@ -186,7 +267,7 @@ export function PayrollBoard({
         </p>
       </div>
 
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-3">
         <button type="button" onClick={() => goToMonth(addMonths(monthStart, -1))} className="btn-icon" aria-label="Tháng trước">
           ←
         </button>
@@ -199,10 +280,51 @@ export function PayrollBoard({
             Tháng này
           </button>
         )}
-        <button type="button" onClick={handleSendAllEmails} className="btn btn-secondary btn-sm ml-auto" disabled={sendingAllEmails}>
-          {sendingAllEmails ? "Đang gửi…" : "📧 Gửi email phiếu lương cho tất cả"}
-        </button>
+        <div className="flex flex-wrap items-center justify-end gap-2 ml-auto">
+          {toShow.length > 0 && !loading && (
+            <button type="button" onClick={() => changeVisibility(true)} className="btn btn-primary btn-sm" disabled={changingVisibility}>
+              {changingVisibility ? "Đang làm…" : `👁 Hiện cho nhân viên xem (${toShow.length})`}
+            </button>
+          )}
+          <button type="button" onClick={handleSendAllEmails} className="btn btn-secondary btn-sm" disabled={sendingAllEmails}>
+            {sendingAllEmails ? "Đang gửi…" : "📧 Gửi email phiếu lương cho tất cả"}
+          </button>
+        </div>
       </div>
+
+      {notice && notice.month === monthStart && (
+        <p
+          className="flex-none text-[15px] font-semibold"
+          role="status"
+          style={{ color: notice.ok ? "var(--status-green)" : "var(--status-red)" }}
+        >
+          {notice.text}
+        </p>
+      )}
+
+      {asksToConfirm && !loading && standing.shown > 0 && (
+        <div className="card flex-none flex flex-col gap-1.5 p-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-[15px] font-bold">
+              Đã xác nhận: {standing.confirmed}/{standing.shown} bạn
+            </span>
+            {toHide.length > 0 && (
+              <button type="button" onClick={() => changeVisibility(false)} className="btn btn-ghost btn-sm" disabled={changingVisibility}>
+                Ẩn lại
+              </button>
+            )}
+          </div>
+          {waitingNames ? (
+            <p className="text-[15px]" style={{ color: "var(--color-neutral-700)" }}>
+              Chưa xác nhận: {waitingNames}
+            </p>
+          ) : (
+            <p className="text-[15px] font-semibold" style={{ color: "var(--status-green)" }}>
+              ✓ Các bạn đã xác nhận hết.
+            </p>
+          )}
+        </div>
+      )}
 
       {staff.length === 0 ? (
         <p className="text-sm" style={{ color: "var(--color-neutral-500)" }}>
@@ -232,14 +354,7 @@ export function PayrollBoard({
                 )}
                 <AttendanceAvatar profile={p} size={44} />
                 <div className="flex flex-col gap-0.5">
-                  <span className="font-semibold text-sm truncate max-w-[160px] flex items-center justify-center gap-1">
-                    {p.display_name}
-                    {record && confirmedIds.has(record.id) && (
-                      <span title="Nhân viên đã xác nhận bảng lương" style={{ color: "var(--status-green)" }}>
-                        ✓
-                      </span>
-                    )}
-                  </span>
+                  <span className="font-semibold text-sm truncate max-w-[160px]">{p.display_name}</span>
                   <span className="text-[11px]" style={{ color: "var(--color-neutral-500)" }}>
                     {p.access_role === "director" ? "Giám đốc" : p.role || "Nhân viên"}
                   </span>
@@ -247,20 +362,10 @@ export function PayrollBoard({
                 {record ? (
                   <div className="flex flex-col items-center gap-0.5">
                     <span className="text-sm font-bold">{formatVnd(netTotal(record))}</span>
-                    {/* "Đã gửi phiếu": emailed, so the employee can see it on
-                        their Chấm công page — a draft they can't (salary_lock.sql). */}
-                    <span
-                      className="text-[11px] font-bold"
-                      style={{
-                        color:
-                          record.status === "paid"
-                            ? "var(--status-green)"
-                            : record.released_at
-                              ? "var(--status-blue)"
-                              : "var(--color-neutral-500)",
-                      }}
-                    >
-                      {record.status === "paid" ? "Đã trả" : record.released_at ? "Đã gửi phiếu" : "Nháp"}
+                    {/* A draft the employee can't see yet (salary_lock.sql)
+                        until it's shown, emailed or paid. */}
+                    <span className="text-[13px] font-bold" style={{ color: cardStatus(record).color }}>
+                      {cardStatus(record).text}
                     </span>
                   </div>
                 ) : (

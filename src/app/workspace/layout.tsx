@@ -20,6 +20,8 @@ import { MobileNav } from "@/components/workspace/MobileNav";
 import { TeamOnlineBadge } from "@/components/workspace/TeamOnlineBadge";
 import { PushGate, PushSetup } from "@/components/workspace/PushSetup";
 import { AutoReloadWatchdog } from "@/components/workspace/AutoReloadWatchdog";
+import { PayslipBanner } from "@/components/workspace/PayslipBanner";
+import { fetchPayslipsToConfirm } from "@/lib/payslip";
 import { getUnreadCounts } from "@/lib/actions/messages";
 import { checkInIfNeeded } from "@/lib/actions/attendance";
 import { countMyPendingDocuments } from "@/lib/actions/documents";
@@ -64,7 +66,7 @@ export default async function WorkspaceLayout({
   // The unread client-message badge (director/PM only) starts with the rest
   // instead of after them: for anyone else it is refused and simply unused.
   const clientUnreadPromise = getUnreadClientMessageCount().catch(() => 0);
-  const [{ data: profile }, { data: allProfiles }, unreadCounts, pendingDocumentCount, activeLeave] = await Promise.all([
+  const [{ data: profile }, { data: allProfiles }, unreadCounts, pendingDocumentCount, activeLeave, payslipsToConfirm] = await Promise.all([
     supabase
       .from("profiles")
       .select("id, email, display_name, avatar_url, role, phone, address, access_role, joined_at, theme, created_at")
@@ -78,6 +80,8 @@ export default async function WorkspaceLayout({
     countMyPendingDocuments().catch(() => 0),
     // The top bar's đơn xin nghỉ (LeaveTopBar): one's own, or everyone's for a Giám đốc / PM.
     fetchActiveLeave(supabase, vnToday()).catch(() => []),
+    // The reminder to "Xác nhận" a payslip that's been handed out.
+    fetchPayslipsToConfirm(supabase, user.id).catch(() => []),
   ]);
 
   // No staff profile means a client signed in through Work With Funti
@@ -175,6 +179,8 @@ export default async function WorkspaceLayout({
               </div>
             </div>
             <ChatSyncBanner />
+            {/* Not for a Giám đốc: their own payslip needs no "Xác nhận". */}
+            {!isDirector && <PayslipBanner currentUserId={user.id} initial={payslipsToConfirm} />}
             <div className="flex-1 flex flex-col min-h-0">{children}</div>
           </div>
         </div>
