@@ -10,13 +10,14 @@ export default async function CalendarPage() {
 
   const [events, { data: me }] = await Promise.all([
     listCalendarEvents(),
-    supabase.from("profiles").select("access_role").eq("id", user.id).maybeSingle(),
+    supabase.from("profiles").select("access_role, role").eq("id", user.id).maybeSingle(),
   ]);
 
   return (
     <CalendarView
       currentUserId={user.id}
       isDirector={me?.access_role === "director"}
+      canPayHoliday={me?.access_role === "director" || me?.role === "Project Manager"}
       initialEvents={events}
     />
   );

@@ -42,11 +42,12 @@ export function offDayLabel(date: string, offDateSet: Set<string>): string | nul
   return null;
 }
 
-type OffDayChoice = "off" | "full" | "half";
+type OffDayChoice = "off" | "paid" | "full" | "half";
 
-// A day that's off by default (calendar "Ngày nghỉ" or Sunday): the only
-// real question is whether this person came in for tăng ca — so ask just
-// that, instead of the full status list meant for ordinary work days.
+// A day that's off by default (calendar "Ngày nghỉ" or Sunday): was it an
+// ordinary day off, a paid one (ngày lễ), or did this person come in for
+// tăng ca — so ask just that, instead of the full status list meant for
+// ordinary work days.
 function OffDayEditor({
   profile,
   date,
@@ -64,7 +65,9 @@ function OffDayEditor({
   onSaved: (entry: AttendanceEntry) => void;
   onDeleted?: (workDate: string) => void;
 }) {
-  const [choice, setChoice] = useState<OffDayChoice>(entry?.overtime ? (entry.status === "half_day" ? "half" : "full") : "off");
+  const [choice, setChoice] = useState<OffDayChoice>(
+    entry?.overtime ? (entry.status === "half_day" ? "half" : "full") : entry?.status === "paid_leave" ? "paid" : "off",
+  );
   const [checkInTime, setCheckInTime] = useState(
     entry?.overtime && entry.check_in_at ? formatCheckInTime(entry.check_in_at) : DEFAULT_OVERTIME_START,
   );
@@ -86,9 +89,10 @@ function OffDayEditor({
         onClose();
         return;
       }
-      const status = choice === "full" ? "present" : "half_day";
-      const time = checkInTime.trim();
-      await upsertAttendance({ profileId: profile.id, workDate: date, status, checkInTime: time || undefined, note, overtime: true });
+      const status = choice === "paid" ? "paid_leave" : choice === "full" ? "present" : "half_day";
+      const overtime = choice !== "paid";
+      const time = overtime ? checkInTime.trim() : "";
+      await upsertAttendance({ profileId: profile.id, workDate: date, status, checkInTime: time || undefined, note, overtime });
       onSaved({
         id: entry?.id ?? `${profile.id}-${date}`,
         profile_id: profile.id,
@@ -96,7 +100,7 @@ function OffDayEditor({
         status,
         check_in_at: time ? new Date(`${date}T${time}:00+07:00`).toISOString() : null,
         note: note.trim() || null,
-        overtime: true,
+        overtime,
         created_at: entry?.created_at ?? new Date().toISOString(),
       });
       onClose();
@@ -109,6 +113,7 @@ function OffDayEditor({
 
   const options: { value: OffDayChoice; label: string; hint: string }[] = [
     { value: "off", label: "Nghỉ", hint: "Theo Lịch, không tính công" },
+    { value: "paid", label: "Nghỉ có lương", hint: "Ngày lễ, tính 1 ngày công" },
     { value: "full", label: "Tăng ca cả ngày", hint: "Tính 1 ngày công" },
     { value: "half", label: "Tăng ca nửa ngày", hint: "Tính ½ ngày công" },
   ];
@@ -130,7 +135,7 @@ function OffDayEditor({
         </div>
 
         <div className="field">
-          <label>Hôm nay nhân viên này</label>
+          <label>Ngày này</label>
           <div className="flex flex-col gap-2 mt-1">
             {options.map((opt) => {
               const active = choice === opt.value;
@@ -155,30 +160,30 @@ function OffDayEditor({
           </div>
         </div>
 
+        {(choice === "full" || choice === "half") && (
+          <div className="field">
+            <label htmlFor="ot-time">Giờ vào làm{choice === "half" ? " (không bắt buộc)" : ""}</label>
+            <input
+              id="ot-time"
+              type="time"
+              className="input"
+              value={checkInTime}
+              onChange={(e) => setCheckInTime(e.target.value)}
+              required={choice === "full"}
+            />
+          </div>
+        )}
         {choice !== "off" && (
-          <>
-            <div className="field">
-              <label htmlFor="ot-time">Giờ vào làm{choice === "half" ? " (không bắt buộc)" : ""}</label>
-              <input
-                id="ot-time"
-                type="time"
-                className="input"
-                value={checkInTime}
-                onChange={(e) => setCheckInTime(e.target.value)}
-                required={choice === "full"}
-              />
-            </div>
-            <div className="field">
-              <label htmlFor="ot-note">Ghi chú</label>
-              <input
-                id="ot-note"
-                className="input"
-                value={note}
-                placeholder="VD: làm gấp dự án Irene Wu"
-                onChange={(e) => setNote(e.target.value)}
-              />
-            </div>
-          </>
+          <div className="field">
+            <label htmlFor="ot-note">Ghi chú</label>
+            <input
+              id="ot-note"
+              className="input"
+              value={note}
+              placeholder={choice === "paid" ? "VD: Nghỉ lễ" : "VD: làm gấp dự án Irene Wu"}
+              onChange={(e) => setNote(e.target.value)}
+            />
+          </div>
         )}
 
         {error && (

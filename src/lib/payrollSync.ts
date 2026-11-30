@@ -23,18 +23,35 @@ export async function syncPayrollForAttendanceChange(
   workDate: string,
 ) {
   const month = firstOfMonth(workDate);
+  if (!(await syncWholeMonth(month))) await recomputeOne(supabase, profileId, month);
+}
 
-  // One payroll formula, not two: the same SQL function the 23:00 job runs
-  // (supabase/migrations/payroll_daily_sync.sql) recomputes the month right
-  // away, called with the service role. If that call fails for any reason,
-  // fall through to the equivalent calculation below.
+// Many people's attendance changed on one day (a paid holiday): the month
+// is recomputed once; person by person only if that call fails.
+export async function syncPayrollForDay(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  profileIds: string[],
+  workDate: string,
+) {
+  const month = firstOfMonth(workDate);
+  if (await syncWholeMonth(month)) return;
+  for (const id of profileIds) await recomputeOne(supabase, id, month);
+}
+
+// One payroll formula, not two: the same SQL function the 23:00 job runs
+// (supabase/migrations/payroll_daily_sync.sql) recomputes the month right
+// away, called with the service role. False if that call fails for any
+// reason, so the caller falls back to the equivalent calculation below.
+async function syncWholeMonth(month: string) {
   try {
     const { error } = await createAdminClient().rpc("sync_payroll_month", { target_month: month });
-    if (!error) return;
+    return !error;
   } catch {
-    // fall through
+    return false;
   }
+}
 
+async function recomputeOne(supabase: Awaited<ReturnType<typeof createClient>>, profileId: string, month: string) {
   const { data: record } = await supabase
     .from("payroll_records")
     .select("id, fixed_amount")

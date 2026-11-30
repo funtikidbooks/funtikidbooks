@@ -4,8 +4,11 @@ import { useEffect, useMemo, useState } from "react";
 import { Modal } from "@/components/ui/Modal";
 import { createClient } from "@/lib/supabase/client";
 import { createCalendarEvent, deleteCalendarEvent, updateCalendarEvent } from "@/lib/actions/calendar";
+import { getPaidHoliday, setPaidHoliday, type PaidHolidayInfo } from "@/lib/actions/paidHoliday";
+import { PaidHolidayBox } from "@/components/workspace/PaidHolidayBox";
 import { EVENT_CATEGORIES, categoryOf, holidayOn } from "@/lib/constants/calendar";
-import { vnToday } from "@/lib/constants/attendance";
+import { formatDayLabel, toVnDateString, vnToday } from "@/lib/constants/attendance";
+import { paidHolidayNotice, paidHolidaySteps } from "@/lib/paidHoliday";
 import type { CalendarEvent, EventCategory } from "@/lib/types";
 
 const WEEKDAYS = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
@@ -52,12 +55,16 @@ const MONTH_LABELS = [
   "Tháng 7", "Tháng 8", "Tháng 9", "Tháng 10", "Tháng 11", "Tháng 12",
 ];
 
-export function CalendarView({ currentUserId, isDirector, initialEvents }: {
+export function CalendarView({ currentUserId, isDirector, canPayHoliday, initialEvents }: {
   currentUserId: string;
   isDirector: boolean;
+  // Giám đốc and PM: may count a "Nghỉ" day as paid for everyone.
+  canPayHoliday: boolean;
   initialEvents: CalendarEvent[];
 }) {
   const [events, setEvents] = useState(initialEvents);
+  // What the last save did to pay, shown until closed.
+  const [notice, setNotice] = useState<string | null>(null);
   // Same reasoning as `today` below: builds off vnToday()'s explicit
   // Vietnam-timezone date instead of a bare `new Date()`, whose month/year
   // could otherwise come out a day off between server and client right
@@ -126,9 +133,16 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
     });
   }
 
-  function handleCreated(ev: CalendarEvent) {
-    setEvents((prev) => [...prev, ev]);
+  // As soon as the event is saved, before anything else the dialog still
+  // has to do.
+  function handleStored(ev: CalendarEvent) {
+    setEvents((prev) => (prev.some((x) => x.id === ev.id) ? prev.map((x) => (x.id === ev.id ? ev : x)) : [...prev, ev]));
+  }
+
+  function closeDialog(message?: string) {
     setCreateDate(null);
+    setEditingEvent(null);
+    if (message) setNotice(message);
   }
 
   // The company calendar is exactly the kind of shared view several people
@@ -157,14 +171,8 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
     };
   }, []);
 
-  function handleUpdated(ev: CalendarEvent) {
-    setEvents((prev) => prev.map((x) => (x.id === ev.id ? ev : x)));
-    setEditingEvent(null);
-  }
-
   function handleDeleted(id: string) {
     setEvents((prev) => prev.filter((x) => x.id !== id));
-    setEditingEvent(null);
   }
 
   return (
@@ -180,6 +188,23 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
           + Tạo sự kiện
         </button>
       </div>
+
+      {notice && (
+        // Sticks to the top, so it shows even when the calendar was scrolled.
+        <div
+          role="status"
+          className="sticky top-2 z-10 mt-4 flex items-start gap-3 rounded-[10px] px-3.5 py-2.5 text-[15px] font-semibold elev-sm"
+          style={{
+            background: "linear-gradient(rgba(63, 158, 82, 0.14), rgba(63, 158, 82, 0.14)), var(--color-panel)",
+            border: "1.5px solid rgba(63, 158, 82, 0.45)",
+          }}
+        >
+          <span className="flex-1">✓ {notice}</span>
+          <button type="button" className="btn-icon flex-none" style={{ width: 26, height: 26, padding: 0 }} onClick={() => setNotice(null)} aria-label="Đóng thông báo">
+            ✕
+          </button>
+        </div>
+      )}
 
       <div className="grid gap-5 mt-5 lg:grid-cols-[1fr_260px]">
         <div className="card elev-sm overflow-hidden">
@@ -325,10 +350,14 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
           <div className="card elev-sm p-4">
             <h3 className="text-sm font-bold mb-2 flex items-center gap-1.5">🎉 Ngày nghỉ lễ</h3>
             <p className="text-xs" style={{ color: "var(--color-neutral-600)" }}>
-              4 ngày lễ dương lịch cố định (1/1, 30/4, 1/5, 2/9) được đánh dấu tự động. Tết Nguyên Đán và Giỗ Tổ Hùng
-              Vương đổi ngày mỗi năm theo âm lịch nên chưa tự động được — bấm &quot;+ Tạo sự kiện&quot; để thêm khi có
-              lịch nghỉ chính thức.
+              4 ngày lễ dương lịch cố định (1/1, 30/4, 1/5, 2/9) được đánh dấu tự động. Tết Nguyên Đán, Giỗ Tổ Hùng
+              Vương và ngày nghỉ khác: bấm &quot;+ Tạo sự kiện&quot;, chọn danh mục Nghỉ.
             </p>
+            {canPayHoliday && (
+              <p className="text-xs mt-2 font-semibold">
+                Ngày nghỉ muốn tính công (kể cả 4 ngày cố định): tick &quot;Nghỉ có lương&quot; trong sự kiện Nghỉ đó.
+              </p>
+            )}
           </div>
         </div>
       </div>
@@ -336,8 +365,9 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
       {createDate && (
         <EventDialog
           date={createDate}
-          onClose={() => setCreateDate(null)}
-          onSaved={handleCreated}
+          canPayHoliday={canPayHoliday}
+          onClose={closeDialog}
+          onStored={handleStored}
         />
       )}
 
@@ -346,8 +376,9 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
           event={editingEvent}
           date={new Date(editingEvent.start_at)}
           canEdit={isDirector || editingEvent.created_by === currentUserId}
-          onClose={() => setEditingEvent(null)}
-          onSaved={handleUpdated}
+          canPayHoliday={canPayHoliday}
+          onClose={closeDialog}
+          onStored={handleStored}
           onDeleted={handleDeleted}
         />
       )}
@@ -355,21 +386,39 @@ export function CalendarView({ currentUserId, isDirector, initialEvents }: {
   );
 }
 
+const reason = (err: unknown) => (err instanceof Error ? err.message : "Có lỗi xảy ra");
+
 function EventDialog({
   event,
   date,
   canEdit = true,
+  canPayHoliday,
   onClose,
-  onSaved,
+  onStored,
   onDeleted,
 }: {
   event?: CalendarEvent;
   date: Date;
   canEdit?: boolean;
-  onClose: () => void;
-  onSaved: (ev: CalendarEvent) => void;
+  canPayHoliday: boolean;
+  onClose: (message?: string) => void;
+  onStored: (ev: CalendarEvent) => void;
   onDeleted?: (id: string) => void;
 }) {
+  // The event as saved so far: if saving pay fails after the event was
+  // created, pressing Lưu again updates it instead of making a second one.
+  const [saved, setSaved] = useState(event);
+  // "Nghỉ có lương": looked up for the day an existing "Nghỉ" event is on.
+  const offDate = event?.category === "off" ? toVnDateString(event.start_at) : null;
+  const [lookup, setLookup] = useState<{ loading: boolean; day: string | null; info: PaidHolidayInfo | null; error: string | null }>({
+    loading: canPayHoliday && offDate !== null,
+    day: offDate,
+    info: null,
+    error: null,
+  });
+  const [wantPaid, setWantPaid] = useState(false);
+  // The day the tick has paid right now, kept current between attempts.
+  const [paidDate, setPaidDate] = useState<string | null>(null);
   const [title, setTitle] = useState(event?.title ?? "");
   const [category, setCategory] = useState<EventCategory>(event?.category ?? "meeting");
   const [allDay, setAllDay] = useState(event?.all_day ?? false);
@@ -380,6 +429,34 @@ function EventDialog({
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (!canPayHoliday || !offDate) return;
+    let gone = false;
+    getPaidHoliday(offDate)
+      .then((info) => {
+        if (gone) return;
+        setLookup({ loading: false, day: offDate, info, error: null });
+        setWantPaid(info.byCalendar);
+        setPaidDate(info.byCalendar ? offDate : null);
+      })
+      .catch(() => {
+        // No server message here or below: a live build swaps it for a
+        // long English one.
+        if (!gone) setLookup({ loading: false, day: offDate, info: null, error: "Chưa xem được ngày công." });
+      });
+    return () => {
+      gone = true;
+    };
+  }, [canPayHoliday, offDate]);
+
+  // Pays, or takes back, one day; returns what to tell the director.
+  async function payDay(day: string, on: boolean) {
+    const info = await setPaidHoliday(day, on);
+    setPaidDate(on ? day : null);
+    setLookup({ loading: false, day, info, error: null });
+    return paidHolidayNotice(formatDayLabel(day), on, info);
+  }
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!title.trim()) return;
@@ -387,27 +464,43 @@ function EventDialog({
     setError(null);
     const startAt = new Date(`${dateValue}T${allDay ? "00:00" : timeValue}:00`).toISOString();
     try {
-      const saved = event
-        ? await updateCalendarEvent(event.id, { title, note, category, startAt, allDay })
+      const stored = saved
+        ? await updateCalendarEvent(saved.id, { title, note, category, startAt, allDay })
         : await createCalendarEvent({ title, note, category, startAt, allDay });
-      onSaved(saved);
+      setSaved(stored);
+      onStored(stored);
+
+      const messages: string[] = [];
+      if (canPayHoliday && !lookup.error) {
+        const wanted = category === "off" && wantPaid ? toVnDateString(stored.start_at) : null;
+        try {
+          for (const step of paidHolidaySteps(paidDate, wanted)) messages.push(await payDay(step.date, step.on));
+        } catch {
+          setError("Lịch đã lưu, nhưng chưa cập nhật được ngày công. Bấm Lưu để thử lại.");
+          return;
+        }
+      }
+      onClose(messages.join(" ") || undefined);
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Có lỗi xảy ra");
+      setError(reason(err));
     } finally {
       setSaving(false);
     }
   }
 
   async function handleDelete() {
-    if (!event || !onDeleted) return;
-    if (!confirm(`Xoá sự kiện "${event.title}"? Không thể hoàn tác.`)) return;
+    if (!saved || !onDeleted) return;
+    const alsoPay = paidDate ? " Ngày công nghỉ lễ đã tính cho ngày này cũng sẽ được bỏ." : "";
+    if (!confirm(`Xoá sự kiện "${saved.title}"? Không thể hoàn tác.${alsoPay}`)) return;
     setDeleting(true);
     setError(null);
     try {
-      await deleteCalendarEvent(event.id);
-      onDeleted(event.id);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Có lỗi xảy ra");
+      const message = paidDate ? await payDay(paidDate, false) : undefined;
+      await deleteCalendarEvent(saved.id);
+      onDeleted(saved.id);
+      onClose(message);
+    } catch {
+      setError("Chưa xoá được sự kiện. Bấm Xoá để thử lại.");
       setDeleting(false);
     }
   }
@@ -417,7 +510,7 @@ function EventDialog({
       <form onSubmit={handleSubmit} className="flex flex-col gap-4 p-6">
         <div className="flex items-center justify-between">
           <h2 className="text-lg">{event ? (canEdit ? "Sửa sự kiện" : "Chi tiết sự kiện") : "Tạo sự kiện"}</h2>
-          <button type="button" onClick={onClose} className="btn-icon" aria-label="Đóng">
+          <button type="button" onClick={() => onClose()} className="btn-icon" aria-label="Đóng">
             ✕
           </button>
         </div>
@@ -466,6 +559,24 @@ function EventDialog({
           Sự kiện cả ngày
         </label>
 
+        {canPayHoliday && category === "off" && (
+          <PaidHolidayBox
+            checked={wantPaid}
+            disabled={!canEdit || saving}
+            onChange={setWantPaid}
+            loading={lookup.loading}
+            loadError={lookup.error}
+            info={lookup.day === dateValue ? lookup.info : null}
+            paidDate={paidDate}
+            date={dateValue}
+          />
+        )}
+        {canPayHoliday && category !== "off" && paidDate && (
+          <p className="text-[14px] font-semibold" style={{ color: "var(--status-red)" }}>
+            Đổi khỏi danh mục Nghỉ rồi bấm Lưu thì ngày công nghỉ lễ đã tính sẽ được bỏ.
+          </p>
+        )}
+
         <div className="field">
           <label htmlFor="ev-note">Ghi chú</label>
           <textarea
@@ -487,11 +598,11 @@ function EventDialog({
 
         {canEdit ? (
           <div className="flex items-center gap-2">
-            <button type="submit" className="btn btn-primary flex-1" disabled={saving || !title.trim()}>
+            <button type="submit" className="btn btn-primary flex-1" disabled={saving || lookup.loading || !title.trim()}>
               {saving ? "Đang lưu…" : "Lưu"}
             </button>
             {event && onDeleted && (
-              <button type="button" className="btn btn-danger" onClick={handleDelete} disabled={deleting}>
+              <button type="button" className="btn btn-danger" onClick={handleDelete} disabled={deleting || lookup.loading}>
                 {deleting ? "…" : "🗑 Xoá"}
               </button>
             )}
