@@ -144,6 +144,9 @@ export type BorderParams = {
   smoothPx: number; // rounds off notches the knife can't follow
   linePx: number; // drawn die line thickness
   deepen: number; // 1 = same colour as the art, >1 stronger
+  // One chosen colour for the whole border, in the file's own encoding (one
+  // byte per channel). Without it the border follows the art.
+  solid?: number[] | null;
 };
 
 export type BorderResult = {
@@ -208,6 +211,21 @@ export function makeBorder(
   const { dist: dIn } = distanceTransform(outsideCut, w, h);
   const line = new Uint8Array(w * h);
   for (let i = 0; i < w * h; i++) if (cut[i] && dIn[i] <= p.linePx) line[i] = 255;
+
+  const fill255 = new Uint8Array(w * h);
+  for (let i = 0; i < w * h; i++) fill255[i] = fill[i] ? 255 : 0;
+  const done = (color: Uint8Array[]): BorderResult => ({ left: layerLeft - pad, top: layerTop - pad, w, h, color, fill: fill255, cut, line });
+
+  // A chosen colour: nothing to learn from the art.
+  if (p.solid) {
+    return done(
+      p.solid.map((v) => {
+        const out = new Uint8Array(w * h);
+        for (let i = 0; i < w * h; i++) out[i] = fill[i] ? v : 255;
+        return out;
+      }),
+    );
+  }
 
   // Colour, the way the studio's artists do it by hand (27/10/2026):
   //  - the border takes the colour of the art right next to it, but DEEPER
@@ -295,9 +313,7 @@ export function makeBorder(
     }
     color.push(out);
   }
-  const fill255 = new Uint8Array(w * h);
-  for (let i = 0; i < w * h; i++) fill255[i] = fill[i] ? 255 : 0;
-  return { left: layerLeft - pad, top: layerTop - pad, w, h, color, fill: fill255, cut, line };
+  return done(color);
 }
 
 // Die-line outlines as closed polygons (marching squares on the cut mask,

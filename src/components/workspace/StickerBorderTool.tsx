@@ -1,6 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { hidesPinkLine, savedColor, white } from "@/lib/sticker/color";
+import { isPale } from "@/lib/vector/color";
+import { StickerColor } from "./StickerColor";
 import type {
   Conflict,
   LayerInfo,
@@ -18,13 +21,15 @@ const DEFAULTS: StickerSettings = {
   trimInsetMm: 0,
   smoothMm: 1,
   deepen: 1.6,
+  colorAuto: true,
+  color: white(),
 };
 // v2: border colour model changed (27/10/2026) — old saved "deepen" values
 // meant something else.
 const SETTINGS_KEY = "funti-sticker-border-settings-v2";
 
 const FIELDS: {
-  key: keyof StickerSettings;
+  key: "insideMm" | "bleedMm" | "gapMm" | "edgeMm" | "trimInsetMm" | "smoothMm";
   label: string;
   hint: string;
   step: number;
@@ -100,8 +105,10 @@ const baseName = (fileName: string) =>
 function loadSettings(): StickerSettings {
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    if (raw)
-      return { ...DEFAULTS, ...(JSON.parse(raw) as Partial<StickerSettings>) };
+    if (raw) {
+      const s = { ...DEFAULTS, ...(JSON.parse(raw) as Partial<StickerSettings>) };
+      return { ...s, color: savedColor(s.color), colorAuto: s.colorAuto !== false };
+    }
   } catch {}
   return DEFAULTS;
 }
@@ -262,9 +269,13 @@ export function StickerBorderTool() {
 
   // Settings and layer picks re-run on their own, a moment after the last change.
   useEffect(() => {
-    try {
-      localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
-    } catch {}
+    // the untouched defaults of the first render must not overwrite what was
+    // saved before it is read back
+    if (settings !== DEFAULTS) {
+      try {
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+      } catch {}
+    }
     if (
       statusRef.current === "idle" ||
       JSON.stringify([settings, [...enabled]]) === lastRunKey.current
@@ -313,6 +324,7 @@ export function StickerBorderTool() {
     doc?.dpi ? ((px / doc.dpi) * 25.4).toFixed(0) : "–";
   const gaps = conflicts.filter((c) => c.kind === "gap");
   const edges = conflicts.filter((c) => c.kind === "edge");
+  const chosenHex = settings.colorAuto ? null : settings.color.hex;
 
   return (
     <div className="flex-1 flex flex-col min-h-0">
@@ -325,12 +337,13 @@ export function StickerBorderTool() {
           className="text-xs mt-1"
           style={{ color: "var(--color-neutral-500)" }}
         >
-          Chọn file PSD dàn sticker — mỗi món đồ tự có viền màu theo màu của nó,
-          kèm đường khuôn cắt cho nhà in. Lớp gốc giữ nguyên, chỉ thêm lớp mới.
+          Chọn file PSD dàn sticker — mỗi món đồ tự có viền màu theo màu của nó
+          (hoặc một màu bạn chọn), kèm đường khuôn cắt cho nhà in. Lớp gốc giữ
+          nguyên, chỉ thêm lớp mới.
         </p>
       </div>
 
-      <div className="flex-1 overflow-y-auto p-4 sm:p-6 grid gap-5 lg:grid-cols-[20rem_minmax(0,1fr)] lg:grid-rows-[auto_auto_1fr] lg:items-start">
+      <div className="flex-1 overflow-y-auto p-4 sm:p-6 grid gap-5 lg:grid-cols-[20rem_minmax(0,1fr)] lg:grid-rows-[auto_auto_auto_1fr] lg:items-start">
         <div className="card elev-sm p-4 flex flex-col gap-3 lg:col-start-1 lg:row-start-1">
           <input
             ref={fileInputRef}
@@ -376,7 +389,7 @@ export function StickerBorderTool() {
           )}
         </div>
 
-        <div className="min-w-0 flex flex-col gap-3 lg:col-start-2 lg:row-start-1 lg:row-span-3">
+        <div className="min-w-0 flex flex-col gap-3 lg:col-start-2 lg:row-start-1 lg:row-span-4">
           {error && (
             <p
               className="text-sm font-semibold p-3 rounded-[var(--radius-sm)]"
@@ -461,8 +474,11 @@ export function StickerBorderTool() {
               className="text-[11px]"
               style={{ color: "var(--color-neutral-500)" }}
             >
-              Bấm vào hình để phóng to. Đường hồng là khuôn cắt. Màu xem trước
-              trên màn hình chỉ gần đúng — file tải về giữ đúng màu CMYK.
+              Bấm vào hình để phóng to. Đường{" "}
+              {chosenHex && hidesPinkLine(chosenHex) ? "đen" : "hồng"} là khuôn
+              cắt.{chosenHex && isPale(chosenHex) && " Nền xám để thấy rõ viền sáng màu."}{" "}
+              Màu xem trước trên màn hình chỉ gần đúng — file tải về giữ đúng
+              màu CMYK.
             </p>
           )}
 
@@ -515,13 +531,27 @@ export function StickerBorderTool() {
           )}
         </div>
 
-        <div className="card elev-sm p-4 flex flex-col gap-3 lg:col-start-1 lg:row-start-2">
+        <StickerColor
+          className="lg:col-start-1 lg:row-start-2"
+          auto={settings.colorAuto}
+          color={settings.color}
+          deepen={settings.deepen}
+          cmykFile={doc?.mode === "CMYK"}
+          onAuto={(on) => setSettings((s) => ({ ...s, colorAuto: on }))}
+          onPick={(color) => setSettings((s) => ({ ...s, color, colorAuto: false }))}
+          onDeepen={(deepen) => setSettings((s) => ({ ...s, deepen }))}
+        />
+
+        <div className="card elev-sm p-4 flex flex-col gap-3 lg:col-start-1 lg:row-start-3">
           <div className="flex items-center justify-between">
             <span className="text-sm font-bold">Thông số in (mm)</span>
             <button
               type="button"
               className="btn btn-ghost btn-sm"
-              onClick={() => setSettings(DEFAULTS)}
+              // The border colour is its own card; this resets the sizes only.
+              onClick={() =>
+                setSettings((s) => ({ ...DEFAULTS, deepen: s.deepen, color: s.color, colorAuto: s.colorAuto }))
+              }
             >
               ↺ Mặc định
             </button>
@@ -557,31 +587,10 @@ export function StickerBorderTool() {
               />
             </label>
           ))}
-          <label className="flex flex-col gap-1">
-            <span className="flex items-center justify-between text-xs font-semibold">
-              Màu viền đậm hơn hình (chỗ da: viền trắng)
-              <span
-                className="tabular-nums"
-                style={{ color: "var(--color-neutral-500)" }}
-              >
-                {settings.deepen <= 1 ? "như màu hình" : `đậm ${settings.deepen.toFixed(1)}×`}
-              </span>
-            </span>
-            <input
-              type="range"
-              min={1}
-              max={2.5}
-              step={0.1}
-              value={settings.deepen}
-              onChange={(e) =>
-                setSettings((s) => ({ ...s, deepen: Number(e.target.value) }))
-              }
-            />
-          </label>
         </div>
 
         {layers.length > 0 && (
-          <details className="card elev-sm p-4 lg:col-start-1 lg:row-start-3">
+          <details className="card elev-sm p-4 lg:col-start-1 lg:row-start-4">
             <summary className="text-sm font-bold cursor-pointer">
               Lớp được tạo viền ({enabled.size}/{layers.length})
             </summary>

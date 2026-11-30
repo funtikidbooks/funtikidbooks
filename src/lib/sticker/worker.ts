@@ -1,7 +1,9 @@
 // Runs the sticker-border tool off the main thread: a 60MB sheet with forty
 // pieces is a few seconds of maths that would otherwise freeze the page.
 import { makeBorder, distanceTransform, traceOutlines, type BorderParams } from "./border";
+import { fileBytes, hidesPinkLine, rgbOfHex, type BorderColor } from "./color";
 import { encodeChannel, parsePsd, readChannel, writePsdWithLayers, type NewLayer, type PsdFile, type PsdLayer } from "./psd";
+import { isPale } from "../vector/color";
 
 export type StickerSettings = {
   insideMm: number;
@@ -11,6 +13,8 @@ export type StickerSettings = {
   trimInsetMm: number; // file edge → trim edge (0 = the file is the trimmed page)
   smoothMm: number;
   deepen: number;
+  colorAuto: boolean; // each border follows its own art
+  color: BorderColor; // the colour for every border when colorAuto is off
 };
 
 export type LayerInfo = { index: number; name: string; group: string; w: number; h: number; auto: boolean };
@@ -137,14 +141,15 @@ function run(s: StickerSettings, enabled: Set<number>, previewWidth: number) {
   const p = psd!;
   lastSettings = s;
   const mm = p.dpi / 25.4;
+  const cmyk = p.mode === 4;
   const params: BorderParams = {
     insidePx: s.insideMm * mm,
     bleedPx: s.bleedMm * mm,
     smoothPx: s.smoothMm * mm,
     linePx: Math.max(1.5, 0.25 * mm),
     deepen: s.deepen,
+    solid: s.colorAuto ? null : fileBytes(s.color, cmyk),
   };
-  const cmyk = p.mode === 4;
   const colorIds = cmyk ? [0, 1, 2, 3] : [0, 1, 2];
   const drawable = (l: PsdLayer) => l.section === 0 && !l.hidden && l.right > l.left && l.bottom > l.top;
   const readColors = (l: PsdLayer) => {
@@ -248,7 +253,10 @@ function run(s: StickerSettings, enabled: Set<number>, previewWidth: number) {
   const scale = Math.min(1, previewWidth / p.width);
   const pw = Math.max(1, Math.round(p.width * scale));
   const ph = Math.max(1, Math.round(p.height * scale));
-  const rgb = new Float32Array(pw * ph * 3).fill(1);
+  // A chosen border colour shows as picked (a swatch's screen colour), on grey
+  // paper if it wouldn't show on white.
+  const flat = s.colorAuto ? null : (rgbOfHex(s.color.hex).map((v) => v / 255) as [number, number, number]);
+  const rgb = new Float32Array(pw * ph * 3).fill(flat && isPale(s.color.hex) ? 0.8 : 1);
   const baseAlpha = new Float32Array(pw * ph);
   const paint = (
     left: number,
@@ -294,14 +302,15 @@ function run(s: StickerSettings, enabled: Set<number>, previewWidth: number) {
     if (!l.clipping) baseOn = alphas.has(l.index);
     if (!baseOn) continue;
     const b = shown.get(l.index);
-    if (b) paint(b.left, b.top, b.w, b.h, (i) => b.fill[i] / 255, (i) => toRgb(b.color, i), false, false);
+    if (b) paint(b.left, b.top, b.w, b.h, (i) => b.fill[i] / 255, flat ? () => flat : (i) => toRgb(b.color, i), false, false);
     const alpha = l.clipping ? readChannel(p, l, -1) : alphas.get(l.index)!;
     const ch = readColors(l);
     const op = l.opacity / 255;
     paint(l.left, l.top, l.right - l.left, l.bottom - l.top, (i) => ((alpha ? alpha[i] : 255) / 255) * op, (i) => toRgb(ch, i), l.clipping, !l.clipping);
   }
+  const lineRgb: [number, number, number] = flat && hidesPinkLine(s.color.hex) ? [0.1, 0.1, 0.1] : [0.93, 0, 0.55];
   for (const r of results) {
-    paint(r.left, r.top, r.w, r.h, (i) => r.line[i] / 255, () => [0.93, 0, 0.55], false, false);
+    paint(r.left, r.top, r.w, r.h, (i) => r.line[i] / 255, () => lineRgb, false, false);
   }
 
   const conflicts = checkSpacing(p, s);
