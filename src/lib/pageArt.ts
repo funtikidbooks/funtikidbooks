@@ -23,6 +23,16 @@ export const PROCESS_ART = {
   printed: { ...PRINCESS, src: P("b3870d1c-d1b2-4bfd-aa67-780ebc97adfb.jpg"), w: 420, h: 280 },
 } satisfies Record<string, unknown>;
 
+// The rest of the same project's write-up, for its own page: two more
+// pages of layout roughs (two layouts on each) and four close-ups.
+export const PRINCESS_MORE = {
+  roughs: [
+    { ...PRINCESS, src: P("ebf87936-01a8-410a-962f-6ac872c67254.jpg"), w: 420, h: 330 },
+    { ...PRINCESS, src: P("dd509f5c-d37b-46b5-a40c-70d785806766.jpg"), w: 420, h: 330 },
+  ],
+  details: { ...PRINCESS, src: P("ad358b2e-f758-4404-bd89-faa5e8a98b50.png"), w: 700, h: 892 },
+} satisfies Record<string, unknown>;
+
 // Dịch vụ: a page spread, a cover and two characters, pinned up together.
 export const SERVICES_ART: { spread: PageArt; cover: PageArt; characters: [PageArt, PageArt] } = {
   spread: {

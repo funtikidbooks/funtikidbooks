@@ -266,10 +266,12 @@ export function ProjectsGrid({
         <ProjectLightbox
           project={openItem}
           canEdit={canEdit}
+          keys={!editing && !picking}
           onClose={() => setOpenId(null)}
           onPrev={() => go(-1)}
           onNext={() => go(1)}
           onEdit={() => setEditing(openItem)}
+          onLikeCount={(id, count) => setItems((prev) => prev.map((p) => (p.id === id ? { ...p, like_count: count } : p)))}
         />
       )}
 

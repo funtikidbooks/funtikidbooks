@@ -462,6 +462,70 @@ h4 {
   background: #000;
 }
 
+/* ---------- Project viewer (Dự án) ---------- */
+/* Every picture fits between the viewer's top and bottom bars, so a
+   portrait cover no longer runs three screens tall. Long presentation
+   boards (marked .fk-tall once loaded: taller than 1.6× their width) are
+   read by scrolling instead, at a comfortable width. */
+.fk-lightbox-body .fk-fit,
+.fk-lightbox-body .rich-content img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 140px);
+  max-height: calc(100dvh - 140px);
+  margin: 10px auto;
+  border-radius: 8px;
+}
+.fk-lightbox-body .fk-fit.fk-tall,
+.fk-lightbox-body .rich-content img.fk-tall {
+  width: 100%;
+  max-width: 980px;
+  max-height: none;
+}
+/* Words in a write-up keep a book's line length, centred over the pictures. */
+.fk-lightbox-body .fk-lightbox-text,
+.fk-lightbox-body .rich-content > :is(p, h2, h3, ul, ol, blockquote):not(:has(img, iframe, video)) {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+/* Thích / Chia sẻ on a light page. */
+.fk-pill-btn {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+.fk-pill-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: inset 0 0 0 1.5px var(--color-accent-400) !important;
+}
+.fk-pill-btn:active {
+  transform: scale(0.97);
+}
+@keyframes fk-heart-pop {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.4);
+  }
+  60% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.fk-heart-pop {
+  animation: fk-heart-pop 0.45s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fk-heart-pop {
+    animation: none;
+  }
+}
+
 .category-chip {
   transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
 }
