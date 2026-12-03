@@ -1,0 +1,122 @@
+{
+  "slug": "merry-christmas",
+  "projectId": "1389cda8-b275-4d31-9f3c-6e0628405bde",
+  "title": "Merry Christmas",
+  "category": "Character Design",
+  "seoTitle": "Merry Christmas – thiết kế nhân vật",
+  "seoDescription": "Funti Kidbooks Studio thiết kế nhân vật Giáng sinh: ông già Noel đeo kính râm cưỡi ngựa gỗ, hai chú tuần lộc tinh nghịch, từ nét chì đến tranh màu.",
+  "kicker": {
+    "vi": "THIẾT KẾ NHÂN VẬT",
+    "en": "CHARACTER DESIGN"
+  },
+  "lede": {
+    "vi": "Ông già Noel đeo kính râm cưỡi ngựa gỗ phi qua tuyết, vác bao quà khổng lồ; một chú tuần lộc đu bám bao quà, chú kia ngã cắm đầu vào tuyết. Funti thiết kế nhân vật và vẽ trọn bức tranh Giáng sinh vui nhộn này.",
+    "en": "Santa in sunglasses gallops through the snow on a wooden horse, a giant sack on his back; one reindeer clings to the sack, the other has landed head-first in the snow. Funti designed the characters and painted this playful Christmas scene."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiết kế nhân vật",
+        "en": "Character design"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Ông già Noel · Ngựa gỗ · Hai tuần lộc",
+        "en": "Santa · A wooden horse · Two reindeer"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác chì · Nhân vật · Tranh màu",
+        "en": "Pencil sketch · Characters · Colour art"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/abd2cb40-7a03-4122-8ed8-facf2d90cba7.png",
+    "w": 1400,
+    "h": 990
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/abd2cb40-7a03-4122-8ed8-facf2d90cba7.png",
+    "w": 1400,
+    "h": 990
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến màu",
+      "en": "From pencil to colour"
+    },
+    "body": {
+      "vi": "Bản phác chì đã chốt đủ ông già Noel trên ngựa gỗ, bao quà khổng lồ và hai chú tuần lộc; bản màu giữ nguyên từng dáng ấy. Kéo thanh trượt để so.",
+      "en": "The pencil sketch already settles Santa on his wooden horse, the giant sack and both reindeer; the colour keeps every pose. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/merry-christmas/merry-christmas-phac.jpg",
+      "w": 1400,
+      "h": 990
+    },
+    "color": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/abd2cb40-7a03-4122-8ed8-facf2d90cba7.png",
+      "w": 1400,
+      "h": 990
+    }
+  },
+  "details": {
+    "title": {
+      "vi": "Quà bay khắp nơi",
+      "en": "Presents everywhere"
+    },
+    "body": {
+      "vi": "Hộp quà tím chấm bi, cây kẹo gậy sọc đỏ trắng, gói quà xanh thắt nơ đỏ, cùng tuyết và giấy màu bay tung: những chi tiết nhỏ làm bức tranh thêm rộn ràng.",
+      "en": "A polka-dot purple gift box, a red-and-white candy cane, a green parcel with a red bow, snow and confetti flying: small details that make the scene buzz."
+    },
+    "pic": {
+      "src": "/case-studies/merry-christmas/merry-christmas-qua.jpg",
+      "w": 514,
+      "h": 508
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Từng nhân vật cận cảnh",
+      "en": "Each character up close"
+    },
+    "body": {
+      "vi": "Ông già Noel cười toe toét sau cặp kính râm, chú ngựa gỗ thắt nơ vàng với vân gỗ và khớp chân, chú tuần lộc quàng khăn sọc ôm chặt túi quà.",
+      "en": "Santa grinning behind his sunglasses, the wooden horse with its yellow bow, wood grain and jointed legs, and the reindeer in a striped scarf hugging a bag of presents."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/merry-christmas/merry-christmas-ong-noel.jpg",
+        "w": 720,
+        "h": 508
+      },
+      {
+        "src": "/case-studies/merry-christmas/merry-christmas-ngua-go.jpg",
+        "w": 526,
+        "h": 526
+      },
+      {
+        "src": "/case-studies/merry-christmas/merry-christmas-tuan-loc.jpg",
+        "w": 526,
+        "h": 526
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

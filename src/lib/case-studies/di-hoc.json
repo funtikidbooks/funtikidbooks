@@ -1,0 +1,192 @@
+{
+  "slug": "di-hoc",
+  "projectId": "fd102a59-48c0-438d-a1c7-02d9aeee36fc",
+  "title": "Đi học",
+  "category": "Sách giáo dục",
+  "seoTitle": "Đi học – minh hoạ thơ thiếu nhi",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ bài thơ thiếu nhi Đi học: hai bạn nhỏ vùng cao, phác bố cục và trang phục, trang thơ hoàn chỉnh và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ THƠ THIẾU NHI",
+    "en": "CHILDREN'S POEM ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Hai bạn nhỏ vùng cao tung tăng tới lớp giữa đồi bậc thang, suối trong và những cánh chim vàng. Funti minh hoạ bài thơ thiếu nhi Đi học, từ phác bố cục, thiết kế nhân vật đến trang thơ hoàn chỉnh.",
+    "en": "Two highland children skip off to school past terraced hills, a clear stream and golden birds. Funti illustrated the children's poem Đi học (Going to School), from layout sketches and character design to the finished spread."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Sách giáo dục",
+        "en": "Educational book"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Hai bạn nhỏ vùng cao",
+        "en": "Two highland children"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu",
+        "en": "Characters · Sketches · Colour"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c0eb80a0-891b-482e-9583-c4522a83700b.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c0eb80a0-891b-482e-9583-c4522a83700b.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một bài thơ, năm bước",
+    "en": "One poem, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/446a18ac-674f-4a48-8c32-50f1d9e72ab7.jpg",
+        "w": 1200,
+        "h": 1245
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "layout",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e8236158-4c17-4098-b48d-66c26e0342e3.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fad65ec4-ea3b-47d5-a84a-c1450b463718.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "final",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c0eb80a0-891b-482e-9583-c4522a83700b.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1b203bcb-9c18-4cad-bb8e-52829f217bb9.jpg",
+        "w": 1400,
+        "h": 1050
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Hai bạn nhỏ vùng cao",
+      "en": "Two highland children"
+    },
+    "body": {
+      "vi": "Cô bé tết hai bím tóc, mặc váy xếp ly đỏ, tay áo sọc tím; cậu bé để chỏm tóc, quần áo đen viền hoa văn. Cả hai đeo túi chéo, tung tăng tới lớp.",
+      "en": "The girl with two braids, a pleated red skirt and striped purple sleeves; the boy with his tuft of hair and black clothes trimmed with patterns. Both carry satchels as they skip to school."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/446a18ac-674f-4a48-8c32-50f1d9e72ab7.jpg",
+        "w": 1200,
+        "h": 1245
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác bố cục và trang phục",
+      "en": "Sketching layouts and outfits"
+    },
+    "body": {
+      "vi": "Sáu phương án bố cục cho trang đôi và nhiều bản thử trang phục cho hai bạn nhỏ, phác bằng nét chì nâu đỏ. Bản phác trang thơ sau đó dựng đủ đồi bậc thang, cánh chim và hai nhân vật.",
+      "en": "Six layout options for the spread and several outfit trials for the two children, sketched in red-brown pencil. The full sketch of the poem page then set out the terraced hills, the birds and both children."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e8236158-4c17-4098-b48d-66c26e0342e3.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fad65ec4-ea3b-47d5-a84a-c1450b463718.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Cận cảnh nét cọ",
+      "en": "Brushwork up close"
+    },
+    "body": {
+      "vi": "Những tán lá xanh, hai bạn nhỏ giữa vạt cỏ hoa và cánh chim vàng bay ngang đồi bậc thang: nét cọ mềm, màu xanh trong trẻo.",
+      "en": "Green leaves, the two children in a flowery meadow and a golden bird flying past the terraced hill: soft brushwork in fresh, clear greens."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f4f43f06-993e-436e-ad41-615be8a52474.jpg",
+      "w": 1400,
+      "h": 495
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang thơ dựng thử thành sách: mở ra trên mặt bàn, trên giường của một em nhỏ và trong tay người đọc.",
+      "en": "The poem spread mocked up as a book: open on a table, on a child's bed and in a reader's hands."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1b203bcb-9c18-4cad-bb8e-52829f217bb9.jpg",
+        "w": 1400,
+        "h": 1050
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f5146ff9-0c64-4040-a60d-d06bbcfc5089.jpg",
+        "w": 1400,
+        "h": 934
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a651af9e-39d4-47ee-a6b8-423d3a0117a7.jpg",
+        "w": 1400,
+        "h": 934
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

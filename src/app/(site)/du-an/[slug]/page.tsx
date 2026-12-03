@@ -1,17 +1,26 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CaseStudyView, type MoreProject } from "@/components/site/CaseStudyView";
-import { CASE_STUDIES, caseStudyBySlug } from "@/lib/caseStudies";
-import { getJsonSetting, getPublishedProjects } from "@/lib/data/site-content";
+import { CASE_STUDIES, caseStudyBySlug, type Pic } from "@/lib/caseStudies";
+import { genreOf, pickMore } from "@/lib/caseStudyRules";
+import { getJsonSetting, getProjectCards, type ProjectCard } from "@/lib/data/site-content";
+import { isSupabaseStorageUrl, resizedUrl } from "@/lib/imageTransform";
 import { CARD_ART_KEY, DEFAULT_CARD_ART } from "@/lib/projectCards";
 import { absoluteUrl, breadcrumbJsonLd, jsonLd, ORGANIZATION_REF, pageMetadata } from "@/lib/seo";
 
-// A project's own page (Princess and The Frog, Freddie…): static, one per
-// entry in lib/caseStudies.ts; any other address under /du-an/ is a 404.
+// A project's own page: static, one per entry in lib/caseStudies.ts (every
+// published project); any other address under /du-an/ is a 404.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
   return CASE_STUDIES.map((c) => ({ slug: c.slug }));
+}
+
+// The picture a shared link shows, no bigger than it needs to be: some
+// uploads are 4724 px wide and 3 MB.
+function sharePicture(p: Pic) {
+  if (isSupabaseStorageUrl(p.src) && p.w > 1400) return { url: resizedUrl(p.src, 1400)!, width: 1400, height: Math.round((p.h * 1400) / p.w) };
+  return { url: p.src, width: p.w, height: p.h };
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -21,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: study.seoTitle,
     description: study.seoDescription,
     path: `/du-an/${study.slug}`,
-    image: { url: study.shareImage.src, width: study.shareImage.w, height: study.shareImage.h, alt: study.title },
+    image: { ...sharePicture(study.shareImage), alt: study.title },
     type: "article",
   });
 }
@@ -30,12 +39,15 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
   const study = caseStudyBySlug((await params).slug);
   if (!study) notFound();
 
-  const [projects, cardArt] = await Promise.all([getPublishedProjects(), getJsonSetting<Record<string, string>>(CARD_ART_KEY, {})]);
+  const [projects, cardArt] = await Promise.all([getProjectCards(), getJsonSetting<Record<string, string>>(CARD_ART_KEY, {})]);
   const self = projects.find((p) => p.id === study.projectId);
-  const more: MoreProject[] = study.more.flatMap((id) => {
-    const p = projects.find((x) => x.id === id);
-    const art = p && (cardArt[id] ?? DEFAULT_CARD_ART[id] ?? p.cover_image_url);
-    return p && art ? [{ id, title: p.title, title_en: p.title_en, tag: p.tag, art }] : [];
+  const artOf = (p: ProjectCard) => cardArt[p.id] ?? DEFAULT_CARD_ART[p.id] ?? p.cover_image_url;
+  const picks = study.more
+    ? study.more.flatMap((id) => projects.filter((p) => p.id === id))
+    : pickMore(study.projectId, study.category, projects, (p) => !!artOf(p));
+  const more: MoreProject[] = picks.flatMap((p) => {
+    const art = artOf(p);
+    return art ? [{ id: p.id, title: p.title, title_en: p.title_en, tag: p.tag, art }] : [];
   });
 
   const url = absoluteUrl(`/du-an/${study.slug}`);
@@ -52,8 +64,8 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
         name: study.title,
         description: study.seoDescription,
         url,
-        image: [study.cover.src, study.shareImage.src].map(absoluteUrl),
-        genre: "Sách tranh thiếu nhi",
+        image: [...new Set([study.cover.src, study.shareImage.src])].map(absoluteUrl),
+        genre: genreOf(study.category),
         inLanguage: "vi",
         creator: ORGANIZATION_REF,
         dateModified: study.updated,

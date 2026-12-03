@@ -1,0 +1,154 @@
+{
+  "slug": "fabiola-the-blue-flamingo",
+  "projectId": "835c5a23-ca2e-4fde-8167-f26c07512614",
+  "title": "Fabiola The Blue Flamingo",
+  "category": "Sách tranh",
+  "seoTitle": "Fabiola The Blue Flamingo – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Fabiola The Blue Flamingo: storyboard 16 trang đôi, trang màu về hành trình chữa bệnh tim của bé hồng hạc và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Bé hồng hạc Fabiola chào đời với bộ lông xanh vì mắc tứ chứng Fallot, một tật tim bẩm sinh. Funti vẽ storyboard, các trang màu và bìa sách cho hành trình chữa bệnh đầy dũng cảm của bé.",
+    "en": "Fabiola the flamingo is born blue because of Tetralogy of Fallot, a heart condition she has from birth. Funti drew the storyboard, the colour pages and the cover for her brave journey to a mended heart."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "16 trang đôi",
+        "en": "16 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Storyboard · Trang màu · Bìa sách",
+        "en": "Storyboard · Colour pages · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/04d65995-7cae-4655-b5ff-e61c7199e6e7.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/04d65995-7cae-4655-b5ff-e61c7199e6e7.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c07236c0-a05e-436b-b7de-948b150da3dc.jpg",
+        "w": 1400,
+        "h": 1512
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "/case-studies/fabiola-the-blue-flamingo/trang-bien.jpg",
+        "w": 1236,
+        "h": 615
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/fabiola-the-blue-flamingo/tranh-khung.jpg",
+        "w": 802,
+        "h": 808
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 16 trang đôi",
+      "en": "A 16-spread storyboard"
+    },
+    "body": {
+      "vi": "Cả 16 trang đôi được phác trước, lời truyện đặt sẵn trên từng trang: từ lúc Fabiola chào đời giữa rừng nhiệt đới đến đêm trăng ở trang cuối.",
+      "en": "All 16 spreads were sketched first, with the rhyming text already in place: from Fabiola's birth in the tropical rainforest to the moonlit night on the last page."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c07236c0-a05e-436b-b7de-948b150da3dc.jpg",
+        "w": 1400,
+        "h": 1512
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Bác sĩ khỉ Miles siêu âm tim cho Fabiola, cả nhà đi biển và bé tập vỗ cánh bay, rồi ca mổ với bác sĩ cá sấu Ace và tin vui từ bác sĩ hổ Tara.",
+      "en": "Dr. Miles the Monkey scans Fabiola's heart, the family has a beach day and she learns to flap her wings, then comes surgery with Dr. Ace the Alligator and good news from Dr. Tara the Tiger."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/fabiola-the-blue-flamingo/trang-sieu-am.jpg",
+        "w": 1244,
+        "h": 619
+      },
+      {
+        "src": "/case-studies/fabiola-the-blue-flamingo/trang-bien.jpg",
+        "w": 1236,
+        "h": 615
+      },
+      {
+        "src": "/case-studies/fabiola-the-blue-flamingo/trang-ca-mo.jpg",
+        "w": 1233,
+        "h": 613
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Trang cuối, đóng khung",
+      "en": "The last page, framed"
+    },
+    "body": {
+      "vi": "Ở trang cuối, Fabiola đã hồng hào, ngắm trăng cùng bố mẹ: vầng trăng cũng có sẹo mà vẫn sáng. Trang này được dựng thử thành một bức tranh đóng khung.",
+      "en": "On the last page, a now-pink Fabiola watches the moon with Mom and Dad: even the moon has scars and still shines. The page is mocked up as a framed print."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/fabiola-the-blue-flamingo/tranh-khung.jpg",
+        "w": 802,
+        "h": 808
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

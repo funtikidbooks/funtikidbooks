@@ -1,0 +1,194 @@
+{
+  "slug": "minh-la-dieu-tuyet-voi",
+  "projectId": "bd291936-f549-4286-b89d-ae0b9f9baed1",
+  "title": "Mình Là Điều Tuyệt Vời",
+  "category": "Sách tranh",
+  "seoTitle": "Mình Là Điều Tuyệt Vời – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Mình Là Điều Tuyệt Vời: bốn nhân vật nhí, 11 trang phác thảo, tranh màu từng trang và bìa dựng thành sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Mỗi bạn nhỏ một vẻ: bạn ngồi xe lăn, bạn đeo kính đen cầm gậy dò đường, bạn đeo máy trợ thính, và bạn nào cũng tuyệt vời. Funti vẽ nhân vật, phác thảo, tranh màu và bìa sách.",
+    "en": "Every child is different: one uses a wheelchair, one wears dark glasses and carries a cane, one has a hearing aid, and each of them is wonderful. Funti drew the characters, sketches, colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác thảo",
+        "en": "Sketches"
+      },
+      "value": {
+        "vi": "11 trang",
+        "en": "11 pages"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu · Bìa",
+        "en": "Characters · Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32cc125f-300a-468b-a62f-d6e47c85590e.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32cc125f-300a-468b-a62f-d6e47c85590e.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/nhan-vat.jpg",
+        "w": 1400,
+        "h": 850
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/phac-thao.jpg",
+        "w": 1400,
+        "h": 875
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/trang-mau-3.jpg",
+        "w": 1400,
+        "h": 860
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32cc125f-300a-468b-a62f-d6e47c85590e.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/sach-dung-thu.jpg",
+        "w": 1050,
+        "h": 625
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Bốn tấm ảnh, bốn bạn nhỏ",
+      "en": "Four photos, four friends"
+    },
+    "body": {
+      "vi": "Trước khi vào trang, bốn bạn nhỏ được vẽ riêng như những tấm ảnh kẹp trên dây: cậu bé áo xanh, cô bé ngồi xe lăn, cậu bé đeo kính đen cầm gậy, cô bé đeo máy trợ thính.",
+      "en": "Before the pages, four of the children were drawn on their own, like photos pegged on a string: a boy in blue, a girl in a wheelchair, a boy with dark glasses and a cane, a girl with a hearing aid."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/nhan-vat.jpg",
+        "w": 1400,
+        "h": 850
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Mười một trang phác thảo",
+      "en": "Eleven pages in pencil"
+    },
+    "body": {
+      "vi": "11 trang được phác bằng nét chì trước khi lên màu: những cái ôm trong gia đình, cậu bé bay trên cuốn sách, cô bé đọc sách dưới mái nhà làm bằng sách.",
+      "en": "Eleven pages were sketched in pencil before any colour: hugs in the family, a boy flying on a book, a girl reading under a roof made of books."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/phac-thao.jpg",
+        "w": 1400,
+        "h": 875
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Tranh màu từng trang",
+      "en": "The colour pages"
+    },
+    "body": {
+      "vi": "Màu tươi, nét mềm, bày như những tấm ảnh trên bàn: cậu bé che ô cho cún dưới mưa, các bạn nắm tay nhau đi qua rừng đêm, cả nhóm cùng ghép một trái tim đỏ.",
+      "en": "Bright, soft colour, laid out like photos on a desk: a boy sharing his umbrella with a puppy, friends holding hands in a forest at night, the whole group fitting together a big red heart."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/trang-mau-1.jpg",
+        "w": 1400,
+        "h": 870
+      },
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/trang-mau-2.jpg",
+        "w": 1400,
+        "h": 870
+      },
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/trang-mau-3.jpg",
+        "w": 1400,
+        "h": 860
+      },
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/trang-mau-4.jpg",
+        "w": 1400,
+        "h": 665
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa xanh lá với chữ tựa nhiều màu, dựng thử thành cuốn sách khổ ngang, mở ra hai trang bên trong.",
+      "en": "The green cover with its many-coloured title, mocked up as a landscape book opened to two inside pages."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/minh-la-dieu-tuyet-voi/sach-dung-thu.jpg",
+        "w": 1050,
+        "h": 625
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "boos-big-adventure",
+  "projectId": "fe82cf65-c3e9-4bcb-9cfa-2f02f6b8e16e",
+  "title": "Boo's Big Adventure",
+  "category": "Sách tranh",
+  "seoTitle": "Boo's Big Adventure – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Boo's Big Adventure: storyboard mười khung, tranh bìa trải hai mặt, trang đôi buổi picnic và mock-up sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô bò Boo sống ở một nông trại xinh đẹp; một ngày, Boo đi khắp nông trại, gặp gà, heo, cừu, và bạn nào cũng dạy Boo một điều mới. Funti vẽ storyboard, tranh màu và bìa sách.",
+    "en": "Boo the cow lives on a lovely farm, and one day she sets off around it, meeting chickens, pigs and sheep who each teach her something new. Funti drew the storyboard, the colour art and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "10 khung hình",
+        "en": "10 frames"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Storyboard · Tranh màu · Bìa sách",
+        "en": "Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/68f5abac-e189-43fd-8f28-4dbf440b6455.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/68f5abac-e189-43fd-8f28-4dbf440b6455.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7c853145-56e6-420a-b0c2-b28de07afcba.jpg",
+        "w": 1400,
+        "h": 803
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2cd8e788-8454-48b7-8323-4f3ea93a79c6.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/68f5abac-e189-43fd-8f28-4dbf440b6455.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/boos-big-adventure/sach-mockup.jpg",
+        "w": 1220,
+        "h": 790
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Storyboard mười khung",
+      "en": "A ten-frame storyboard"
+    },
+    "body": {
+      "vi": "Câu chuyện được phác trước thành mười khung bằng bút chì, Boo được vẽ nét cam cho nổi: từ bìa sách, chuồng trại, đàn cừu đến buổi tiệc “Friends Forever”.",
+      "en": "The story was first roughed out in ten pencil frames, with Boo picked out in orange: from the cover, the barn and the sheep to the “Friends Forever” party."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7c853145-56e6-420a-b0c2-b28de07afcba.jpg",
+        "w": 1400,
+        "h": 803
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Tranh màu hoàn chỉnh",
+      "en": "The finished art"
+    },
+    "body": {
+      "vi": "Tranh bìa trải hai mặt: chuồng đỏ, cừu, heo, gà mái cùng đàn gà con, còn Boo tung tăng chạy. Rồi trang đôi buổi picnic với táo, trứng, dưa hấu trên tấm khăn kẻ.",
+      "en": "The wraparound cover art: a red barn, a sheep, a pig, a hen and her chicks, and Boo trotting by. Then the picnic spread, with apples, eggs and watermelon on a striped blanket."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ceabad10-aa9e-4349-83fa-2e0b251d02f1.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2cd8e788-8454-48b7-8323-4f3ea93a79c6.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, bìa trải và trang đôi buổi picnic dựng thử thành sách, có cả chữ tựa và câu chữ của truyện.",
+      "en": "The front cover, the wraparound and the picnic spread mocked up as books, with the title and the story's words in place."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/boos-big-adventure/sach-mockup.jpg",
+        "w": 1220,
+        "h": 790
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

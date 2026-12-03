@@ -1,0 +1,188 @@
+{
+  "slug": "adventure-of-max-and-daisy",
+  "projectId": "13197865-06de-4ae5-83ad-a1f6ff250ffb",
+  "title": "Adventure of Max and Daisy",
+  "category": "Sách tranh",
+  "seoTitle": "Adventure of Max and Daisy – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Adventure of Max and Daisy: hai chú cún Max và Daisy, mỗi bạn 7 dáng, các trang màu và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Hai chú cún Max và Daisy đeo cặp đi phiêu lưu: tấm bản đồ kho báu trên gác mái, đồng cỏ dưới chân núi, rừng cây cao, dòng suối và giấc ngủ dưới gốc cây lúc chiều buông. Funti vẽ nhân vật, tranh màu và bìa sách.",
+    "en": "Two puppies, Max and Daisy, set off with their backpacks: a treasure map in the attic, a meadow below the mountains, a tall forest, a stream and a nap under a tree at dusk. Funti drew the characters, colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Max và Daisy, mỗi bạn 7 dáng",
+        "en": "Max and Daisy, 7 poses each"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Tranh màu · Bìa",
+        "en": "Characters · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/140a8809-4d2e-4aba-8443-a771e8b019d8.png",
+    "w": 1400,
+    "h": 933
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/140a8809-4d2e-4aba-8443-a771e8b019d8.png",
+    "w": 1400,
+    "h": 933
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8f605912-b817-47f7-af1c-6cf2fa61374b.png",
+        "w": 1400,
+        "h": 622
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/45a21a70-f18e-4ed8-82c8-b77ee91d3d8e.png",
+        "w": 1400,
+        "h": 1060
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/140a8809-4d2e-4aba-8443-a771e8b019d8.png",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6d2b1ab0-4b94-4e47-a71e-a35518d898cb.png",
+        "w": 1400,
+        "h": 711
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Max và Daisy",
+      "en": "Max and Daisy"
+    },
+    "body": {
+      "vi": "Max lông nâu sẫm đeo cặp xanh, Daisy lông vàng nâu cài nơ hồng. Mỗi bạn bảy dáng, từ chạy nhảy, ngồi ngoan đến quay lưng khoe chiếc cặp.",
+      "en": "Max, dark brown with a blue backpack, and Daisy, golden brown with a pink bow. Seven poses each, from running and leaping to sitting nicely and turning round to show off their backpacks."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8f605912-b817-47f7-af1c-6cf2fa61374b.png",
+        "w": 1400,
+        "h": 622
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c0aee4cb-a5f6-41ee-865c-5fd55bacc725.png",
+        "w": 1400,
+        "h": 622
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Căn gác mái",
+      "en": "The attic, up close"
+    },
+    "body": {
+      "vi": "Nắng rọi qua ô cửa mái xuống rương đồ chơi, Max mừng rỡ bên tấm bản đồ kho báu, hai chú chuột nhỏ ló đầu trên đống chăn. Bốn ô bên phải soi kỹ từng góc.",
+      "en": "Light falls through the roof window onto a chest of toys, Max lights up over a treasure map, and two little mice peek over a blanket. The four squares on the right zoom in on each corner."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/725dce34-d68a-4bbf-b811-8d043b52c15e.png",
+      "w": 1400,
+      "h": 1430
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Màu vẽ số tươi và ấm: hai bạn chạy trên con dốc đầy nắng, lạc vào rừng cây cao vút có sóc và chim xanh, nhảy qua đá giữa suối rồi nằm nghỉ dưới gốc cây lúc chiều buông.",
+      "en": "Bright, warm digital colour: the two pups racing down a sunny lane, wandering a forest of tall trees with squirrels and bluebirds, hopping across stones in a stream, then resting under a tree at dusk."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/45a21a70-f18e-4ed8-82c8-b77ee91d3d8e.png",
+        "w": 1400,
+        "h": 1060
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e8cb73aa-2721-4569-8952-ca74067b475e.jpg",
+        "w": 1400,
+        "h": 1060
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d6644505-074c-4540-a01c-4cdb69db3378.jpg",
+        "w": 1400,
+        "h": 1060
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Sách mở dựng thử: Max và Daisy chơi đùa giữa đồng cỏ dưới chân núi, rồi đi trên thân cây đổ bắc qua suối và chạy lên đồi rêu rợp bướm.",
+      "en": "Open-book mock-ups: Max and Daisy playing in a meadow below the mountains, then crossing a stream on a fallen log and racing up a mossy hill full of butterflies."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6d2b1ab0-4b94-4e47-a71e-a35518d898cb.png",
+        "w": 1400,
+        "h": 711
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/83eb3a5a-c23f-4a10-be08-0be70e6046d1.jpg",
+        "w": 1400,
+        "h": 1011
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

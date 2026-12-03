@@ -1,0 +1,162 @@
+{
+  "slug": "ping-the-panda",
+  "projectId": "2c081143-e956-49bb-a3f6-9fad7a0a8567",
+  "title": "Ping the Panda",
+  "category": "Sách tranh",
+  "seoTitle": "Ping the Panda – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Ping the Panda: gấu trúc Ping khám phá gia đình mình qua 13 trang đôi màu, bìa trước sau và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Gấu trúc nhỏ Ping tìm thấy cuốn sách cũ trên gác và khám phá những người đi trước trong gia đình: võ tướng, nhà thám hiểm, người chơi đàn, hoạ sĩ. Funti vẽ toàn bộ tranh màu và bìa sách.",
+    "en": "Little panda Ping finds an old book in the attic and discovers the family who came before him: a warrior, an explorer, a musician, a painter. Funti painted every colour spread and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trang đôi",
+        "en": "Spreads"
+      },
+      "value": {
+        "vi": "13 trang đôi màu",
+        "en": "13 colour spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Tranh màu · Bìa trước và sau",
+        "en": "Colour spreads · Front and back cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/ping-the-panda/ping-bia.jpg",
+    "w": 700,
+    "h": 844
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6018e2a9-d332-478f-8c00-a60dc2608634.webp",
+    "w": 757,
+    "h": 505
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "pages",
+      "pic": {
+        "src": "/case-studies/ping-the-panda/ping-rung-tre.jpg",
+        "w": 600,
+        "h": 373
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/ping-the-panda/ping-bia.jpg",
+        "w": 700,
+        "h": 844
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/ping-the-panda/ping-sach.jpg",
+        "w": 1265,
+        "h": 1320
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Tám trong số mười ba trang đôi: từ rừng tre bên làng, căn gác có cuốn sách cũ, những người đi trước hiện ra, đến bức chân dung cả gia đình gấu trúc.",
+      "en": "Eight of the thirteen spreads: from the bamboo grove by the village and the attic with the old book, through the family who came before, to a portrait of them all."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/ping-the-panda/ping-rung-tre.jpg",
+        "w": 600,
+        "h": 373
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-can-gac.jpg",
+        "w": 598,
+        "h": 372
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-vo-tuong.jpg",
+        "w": 600,
+        "h": 372
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-tham-hiem.jpg",
+        "w": 600,
+        "h": 372
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-choi-dan.jpg",
+        "w": 598,
+        "h": 373
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-hoa-si.jpg",
+        "w": 600,
+        "h": 373
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-ban-be.jpg",
+        "w": 598,
+        "h": 373
+      },
+      {
+        "src": "/case-studies/ping-the-panda/ping-gia-dinh.jpg",
+        "w": 600,
+        "h": 375
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Ba trang đôi dựng thử thành sách: nhà thám hiểm trên núi, võ tướng áo giáp đỏ và người chơi đàn tỳ bà hiện ra trong trang sách.",
+      "en": "Three spreads mocked up as books: the explorer on his mountain, the warrior in red armour and the pipa player appearing inside the pages."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/ping-the-panda/ping-sach.jpg",
+        "w": 1265,
+        "h": 1320
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

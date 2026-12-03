@@ -1,0 +1,204 @@
+{
+  "slug": "marcies-marvelous-microgreens",
+  "projectId": "f5903e87-a5ef-4acf-aad7-33eef0d5ff70",
+  "title": "Marcie's Marvelous Microgreens",
+  "category": "Sách tranh",
+  "seoTitle": "Marcie's Marvelous Microgreens – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Marcie's Marvelous Microgreens: nhân vật, ba phương án bìa, năm trang đôi màu và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Marcie cùng mẹ trồng một chậu rau mầm: xếp khay, rắc hạt, tưới nước, đậy nắp rồi chờ ba ngày cho mầm xanh nhú lên. Funti minh hoạ cả cuốn, từ nhân vật, phác bìa, tranh màu đến bìa sách.",
+    "en": "Marcie and her mom grow a pot of microgreens: trays in, seeds scooped, water poured, lid on, then three days of waiting for the first green shoots. Funti illustrated the whole book, from characters and cover roughs to colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác bìa",
+        "en": "Cover roughs"
+      },
+      "value": {
+        "vi": "3 phương án",
+        "en": "3 options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác bìa · Tranh màu · Bìa",
+        "en": "Characters · Roughs · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/380f0e2f-c4d6-4645-a3bf-9eda9f50c6c1.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/380f0e2f-c4d6-4645-a3bf-9eda9f50c6c1.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efb69e8e-f568-4b5a-9242-5563b6d7d535.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "layout",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/71024981-cd5b-48fe-badf-515ad924d77f.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/942250e2-017e-408f-9b00-d041970de017.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/380f0e2f-c4d6-4645-a3bf-9eda9f50c6c1.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a122236c-3cc3-458a-a804-0d5e919eebaa.jpg",
+        "w": 1400,
+        "h": 703
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Marcie, mẹ và chú mèo",
+      "en": "Marcie, Mom and the cat"
+    },
+    "body": {
+      "vi": "Ba nhân vật được phác bằng chì trước rồi mới lên màu: Marcie tóc ngắn mặc váy hồng, mẹ tóc dài, và chú mèo cam lông vằn.",
+      "en": "The three characters were sketched in pencil first, then coloured: Marcie with her bob and pink dress, Mom with her long hair, and the striped ginger cat."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efb69e8e-f568-4b5a-9242-5563b6d7d535.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Ba phương án bìa",
+      "en": "Three cover ideas"
+    },
+    "body": {
+      "vi": "Ba bản phác bìa bằng chì: Marcie cười ôm chậu rau mầm, Marcie khoác áo choàng giữa những ngôi sao, Marcie ngồi trên miệng chậu. Bìa hoàn chỉnh đi theo bản đầu tiên.",
+      "en": "Three pencil cover roughs: Marcie laughing with her pot of microgreens, Marcie in a cape among the stars, Marcie sitting on the rim of a giant pot. The finished cover follows the first."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/71024981-cd5b-48fe-badf-515ad924d77f.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Năm trang đôi đi qua từng bước trồng rau mầm, từ lúc mở thùng hàng đến những bữa ăn có rau mầm do chính tay Marcie trồng.",
+      "en": "Five spreads follow every step of growing microgreens, from opening the package to meals topped with the greens Marcie grew herself."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/942250e2-017e-408f-9b00-d041970de017.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/eba2bfd3-d154-4683-8583-64e638c26d47.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2f590f29-d8ad-4587-9707-fcf56d04ad94.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efce5885-3e37-4c7a-be5e-b0996919a476.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/103528eb-ff72-447f-ade8-03b98de44495.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, gáy và bìa sau được dựng thử thành cuốn sách bìa cứng, cùng một trang đôi mở ra: Marcie khoác áo choàng, giơ cao chậu rau mầm.",
+      "en": "The front cover, spine and back cover mocked up as a hardback, plus an open spread: Marcie in a cape, holding up her pot of microgreens."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0ebc8fe0-434e-459b-a04d-3a037e7d9028.png",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a122236c-3cc3-458a-a804-0d5e919eebaa.jpg",
+        "w": 1400,
+        "h": 703
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "santa-raps",
+  "projectId": "16fc1128-f14e-4e06-a6c7-bbca7fe8bdaf",
+  "title": "Santa Raps",
+  "category": "Sách tranh",
+  "seoTitle": "Santa Raps – minh hoạ sách tranh Giáng sinh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Giáng sinh Santa Raps: phác nhân vật ông già Noel, storyboard 6 trang đôi, tranh màu và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Yêu tinh ốm hết, ông già Noel phải tự gói quà, và gói vụng đến mức vừa đi phát quà vừa gói. Tài lẻ bí mật của ông là nhạc rap. Funti vẽ ông từ những nét phác đầu tiên đến cuốn sách.",
+    "en": "The elves are all sick, so Santa has to wrap the presents himself, and he's so bad at it that he's still wrapping as he delivers them. His secret talent? Rap. Funti drew him from the first sketches to the finished book."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "6 trang đôi",
+        "en": "6 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/39d82955-f9ff-49ef-a972-b6166f8adcfc.png",
+    "w": 1400,
+    "h": 1095
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cf5ad18e-2861-42fd-a38e-8294be48b3db.png",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/61e18227-7cd7-4595-a495-5878a66c5c9a.png",
+        "w": 1400,
+        "h": 788
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e22aaa24-f5ef-4b40-b48f-aa46c00d4b12.png",
+        "w": 1400,
+        "h": 795
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cf5ad18e-2861-42fd-a38e-8294be48b3db.png",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/santa-raps/sach-va-bia.jpg",
+        "w": 1330,
+        "h": 660
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Ông Noel mê nhạc rap",
+      "en": "A Santa who raps"
+    },
+    "body": {
+      "vi": "Ba bản phác đi tìm dáng ông Noel: giơ cao micro, vác bao quà, đeo khuyên tai và dây chuyền vàng chữ S. Bản chốt lên màu đỏ tươi, đeo kính, nhún người cầm micro như đang rap.",
+      "en": "Three roughs in search of Santa's pose: mic held high, sack on his back, an earring and a gold 'S' chain. The final one, in bright red, wears glasses and leans into the mic as if mid-rap."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/61e18227-7cd7-4595-a495-5878a66c5c9a.png",
+        "w": 1400,
+        "h": 788
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 6 trang đôi",
+      "en": "A 6-spread storyboard"
+    },
+    "body": {
+      "vi": "Sáu trang đôi phác bằng bút chì: ông Noel ngẩn ra vì yêu tinh nằm ốm cả, ngồi gói quà giữa đống đồ chơi, thả quà từ xe trượt tuyết, rồi reo lên trước chiếc micro dành cho mình.",
+      "en": "Six spreads in pencil: Santa baffled to find the elves sick in bed, wrapping presents among the toys, dropping gifts from his sleigh, then throwing up his hands at a microphone meant for him."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e22aaa24-f5ef-4b40-b48f-aa46c00d4b12.png",
+        "w": 1400,
+        "h": 795
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Món quà cho ông Noel",
+      "en": "A gift for Santa"
+    },
+    "body": {
+      "vi": "Chiếc micro buộc dải giấy “For Santa”, và giọt nước mắt vui sướng lăn trên má ông Noel.",
+      "en": "A microphone tied with a “For Santa” tag, and a happy tear rolling down Santa's cheek."
+    },
+    "pic": {
+      "src": "/case-studies/santa-raps/micro-cho-ong-noel.jpg",
+      "w": 960,
+      "h": 400
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Đỏ, xanh lá và xanh đêm: ông Noel vặn đài, vừa lái xe trượt tuyết vừa hát, nhảy qua các mái nhà, đặt quà dưới gốc thông và đứng trên ống khói hô “Yo yo ho ho ho!”.",
+      "en": "Red, green and midnight blue: Santa turns up the radio, sings as he flies his sleigh, leaps across the rooftops, leaves gifts under the tree and calls “Yo yo ho ho ho!” from a chimney."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4eb98113-ecbe-4e55-8fda-09a68cc85cac.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bb2fb634-9088-4cfc-a4ab-eb03ff112424.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cf5ad18e-2861-42fd-a38e-8294be48b3db.png",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa xanh đêm với chữ SANTA RAPS phủ tuyết và ông Noel rap trên ống khói, dựng thử cùng hai trang bên trong; kèm bộ tranh in khổ vuông.",
+      "en": "The midnight-blue cover, with snow-capped SANTA RAPS lettering and Santa rapping on a chimney, mocked up with two inside pages, plus a set of square prints."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/santa-raps/sach-va-bia.jpg",
+        "w": 1330,
+        "h": 660
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a38bdb72-4287-4166-93f7-4c10e5b352c5.png",
+        "w": 1400,
+        "h": 1050
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5c6a1262-f30e-4343-a171-fbf2f16a5113.png",
+        "w": 1400,
+        "h": 1050
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

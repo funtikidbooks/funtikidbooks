@@ -1,0 +1,242 @@
+{
+  "slug": "look-to-the-sky",
+  "projectId": "e19c54f4-b41f-4bc6-8104-1a0fba4db341",
+  "title": "Look to the Sky",
+  "category": "Sách tranh",
+  "seoTitle": "Look to the Sky – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Look to the Sky: phác thảo bìa và các trang đôi, tranh màu, chữ tựa kết bằng mây và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Một em bé thiên thần nhắn với anh trai: khi nhớ em, hãy nhìn lên bầu trời, em sẽ đến trong cánh bướm, sắc cầu vồng và những vì sao. Funti vẽ từ nét phác đầu tiên đến tranh màu, chữ tựa và bìa sách.",
+    "en": "An angel baby tells his big brother: when you miss me, look to the sky, and I'll come as a butterfly, a rainbow, the stars. Funti drew it all, from the first sketches to the colour pages, lettering and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Kỹ thuật",
+        "en": "Technique"
+      },
+      "value": {
+        "vi": "Phác chì, màu vẽ số",
+        "en": "Pencil sketches, digital colour"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Tranh màu · Chữ bìa · Bìa",
+        "en": "Sketches · Colour · Lettering · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/36b0c54a-9f34-45b1-aea8-ac2e21ee39ed.png",
+    "w": 1400,
+    "h": 878
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/36b0c54a-9f34-45b1-aea8-ac2e21ee39ed.png",
+    "w": 1400,
+    "h": 878
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1786b5e6-7a3f-4581-af7e-cae1a35743eb.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a3701834-7bd4-434b-8fdc-1aa6f492c3f3.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "lettering",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/15c522c3-d6e1-4579-b4aa-37174ef49e86.jpg",
+        "w": 1400,
+        "h": 553
+      },
+      "anchor": "chi-tiet"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/36b0c54a-9f34-45b1-aea8-ac2e21ee39ed.png",
+        "w": 1400,
+        "h": 878
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/58e4f89c-027f-4bbc-bca7-fdfe19600c6a.png",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Phác bìa và các trang đôi",
+      "en": "Sketching the cover and spreads"
+    },
+    "body": {
+      "vi": "Nét chì dựng bìa và các trang đôi, em bé thiên thần tô vàng cho nổi giữa những nhân vật tô xanh: ôm trái tim trên mây, nằm ngắm bướm, dạo giữa phố, ghé ôm mặt trời, ngồi bên sofa.",
+      "en": "Pencil lines set out the cover and spreads, the angel baby tinted yellow to stand out from the blue-tinted figures: hugging a heart on a cloud, watching butterflies, touring the town, cuddling the sun, sitting by the sofa."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/715c3127-d133-4782-a9e4-50d9447fa20c.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/562d96d2-a03d-4171-958e-0799ab6ba73d.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/49f7b085-efb4-4bd8-a753-3e85b1300967.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1786b5e6-7a3f-4581-af7e-cae1a35743eb.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c306573f-7862-4e82-9cd4-fcef8e270780.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến màu",
+      "en": "From pencil to colour"
+    },
+    "body": {
+      "vi": "Trang đôi bãi biển trên cùng một khung: hàng dù sọc, rặng dừa, chiếc diều bay lên tới em bé thiên thần trong mây. Kéo thanh trượt để so từng nét.",
+      "en": "The beach spread on one canvas: striped umbrellas, palm trees, a kite flying up to the angel in the clouds. Drag the slider to compare them line by line."
+    },
+    "sketch": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3311b851-1a03-45fa-8ccb-a0f3d4f8684e.jpg",
+      "w": 1400,
+      "h": 700
+    },
+    "color": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a3701834-7bd4-434b-8fdc-1aa6f492c3f3.jpg",
+      "w": 1400,
+      "h": 700
+    }
+  },
+  "details": {
+    "title": {
+      "vi": "Chữ tựa kết bằng mây",
+      "en": "A title made of clouds"
+    },
+    "body": {
+      "vi": "Chữ LOOK TO THE SKY vẽ thành những cụm mây trắng bồng bềnh trên nền trời xanh, quanh là sao vàng, lá xanh và bướm.",
+      "en": "LOOK TO THE SKY drawn as puffy white clouds on a blue sky, with gold stars, green leaves and butterflies around it."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/15c522c3-d6e1-4579-b4aa-37174ef49e86.jpg",
+      "w": 1400,
+      "h": 553
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Màu vẽ số mềm, hồng tím như trời chiều: các em bé thiên thần chơi giữa mây và cầu vồng, em bé bay cùng đàn bướm, ghé phòng khách nhà anh trai, và đôi bàn tay hình trái tim bên cây cầu đỏ.",
+      "en": "Soft digital colour in sunset pinks and lilacs: angel babies playing among clouds and rainbows, the little angel flying with butterflies, visiting his big brother's living room, and two hands making a heart by a red bridge."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a9c2ee0a-ceb1-4913-897c-ad7c139ae7c9.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/449703b7-36ad-4f1d-b460-c693cc2fa482.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4b9f5741-9e98-4761-b9d0-323055ff2f27.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5aaf451e-b36d-43b1-89e0-048d5efac0cc.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, bìa sau cùng trang đôi em bé ôm mặt trời, rồi trang phố phường rộn ràng và trang cả nhà ôm nhau, dựng thử thành sách.",
+      "en": "Front and back covers with the spread of the angel hugging the sun, then the busy town and the family hug, mocked up as a book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/58e4f89c-027f-4bbc-bca7-fdfe19600c6a.png",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c33c8138-5629-42d3-b4e5-2261f8ad0441.png",
+        "w": 1400,
+        "h": 980
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2f1d88a2-2220-4804-942b-b01829269b97.png",
+        "w": 1400,
+        "h": 980
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

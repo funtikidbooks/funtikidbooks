@@ -1,0 +1,168 @@
+{
+  "slug": "the-adventures-of-momo-and-dodo",
+  "projectId": "a1bc8aea-37e0-42e5-bc06-925d0ea3a7a9",
+  "title": "The Adventures of Momo & Dodo",
+  "category": "Sách tranh",
+  "seoTitle": "The Adventures of Momo & Dodo – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Adventures of Momo & Dodo: phác nhân vật cún Momo, bốn trang đôi màu, bìa sách và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cún con Momo cùng chú chim đồ chơi Dodo lục tung căn nhà để tìm chiếc lông bị mất của Dodo. Funti minh hoạ cả cuốn sách: nhân vật, storyboard, các trang màu và bìa sách.",
+    "en": "Momo the puppy and Dodo, her toy dodo bird, search the whole house for Dodo's lost feather. Funti illustrated the whole book: the characters, the storyboard, the colour spreads and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Cún Momo và chim Dodo",
+        "en": "Momo the puppy, Dodo the bird"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cbfa2220-c03a-427a-aa58-2907f3ae46db.jpg",
+    "w": 1400,
+    "h": 963
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cbfa2220-c03a-427a-aa58-2907f3ae46db.jpg",
+    "w": 1400,
+    "h": 963
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/the-adventures-of-momo-and-dodo/momo-nhan-vat.jpg",
+        "w": 775,
+        "h": 759
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c47f7fc6-6b16-44f5-9d69-d5cb16c4e237.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cbfa2220-c03a-427a-aa58-2907f3ae46db.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/40d4a6b9-497d-4091-bfe4-d397b9e66eec.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Dáng và nét mặt Momo",
+      "en": "Momo's poses and faces"
+    },
+    "body": {
+      "vi": "Momo, cô cún có thẻ tên “Molly” trên vòng cổ, được phác bằng bút chì trong nhiều dáng: ngồi ngoan, chồm lên quả bóng, rạp người đưa chân, cùng hai góc mặt cận cảnh.",
+      "en": "Momo, the puppy with “Molly” on her collar tag, sketched in pencil in many poses: sitting nicely, pawing at a ball, crouching with a paw stretched out, plus two close-ups of her face."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-adventures-of-momo-and-dodo/momo-nhan-vat.jpg",
+        "w": 775,
+        "h": 759
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Bốn trang đôi trong sách: căn phòng đầy đồ chơi, Momo lăn trên ổ một sớm mai, rồi lục tìm chiếc lông khắp phòng ngủ và phòng khách.",
+      "en": "Four spreads from the book: a room full of toys, Momo rolling in her bed one morning, then hunting for the feather through the bedroom and the living room."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c47f7fc6-6b16-44f5-9d69-d5cb16c4e237.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8f630101-66c3-44f1-bc9a-b7f1ee481f9f.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e659b10c-f6b2-4629-ad19-d50d43e92438.jpg",
+        "w": 1400,
+        "h": 963
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7c15de50-6deb-4180-8502-293925cc3a2c.jpg",
+        "w": 1400,
+        "h": 963
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang đôi kết truyện, dựng thử thành sách: Dodo cảm ơn người bạn thân, còn Momo ôm Dodo lăn giữa vườn hoa.",
+      "en": "The closing spread, mocked up as a book: Dodo thanks his best friend, and Momo tumbles through the flowers hugging him."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/40d4a6b9-497d-4091-bfe4-d397b9e66eec.jpg",
+        "w": 1400,
+        "h": 963
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

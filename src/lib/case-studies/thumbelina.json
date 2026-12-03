@@ -1,0 +1,161 @@
+{
+  "slug": "thumbelina",
+  "projectId": "3ed7346b-1ca5-4cb0-ba3c-cd89113320dc",
+  "title": "Thumbelina",
+  "category": "Sách truyện",
+  "seoTitle": "Thumbelina – minh hoạ bìa sách truyện",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ bìa sách truyện cổ tích Thumbelina: hai bản phác, chín bản thử màu, khung hoa tulip, bìa trước và bìa sau.",
+  "kicker": {
+    "vi": "MINH HOẠ BÌA SÁCH TRUYỆN",
+    "en": "STORYBOOK COVER ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô bé tí hon ngồi giữa lòng hoa, chim én chở cô bay qua bầu trời xanh, quanh là khung hoa tulip viền vàng. Funti vẽ trọn bìa cho cuốn truyện cổ tích Thumbelina.",
+    "en": "A tiny girl sits in the heart of a flower and a swallow carries her across the sky, all inside a frame of tulips and gold scrolls. Funti painted the whole cover for the fairy tale Thumbelina."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Bìa sách truyện",
+        "en": "Storybook cover"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác thử",
+        "en": "Layouts tried"
+      },
+      "value": {
+        "vi": "2 bố cục",
+        "en": "2 options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Khung hoa · Bìa",
+        "en": "Sketch · Colour · Frame · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/thumbelina/thumbelina-bia.jpg",
+    "w": 663,
+    "h": 661
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cf41c3cf-92c5-429a-b066-e24647d6282e.png",
+    "w": 1400,
+    "h": 933
+  },
+  "journeyTitle": {
+    "vi": "Một bìa sách, bốn bước",
+    "en": "One cover, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/thumbelina/thumbelina-phac.jpg",
+        "w": 1323,
+        "h": 337
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/thumbelina/thumbelina-thu-mau.jpg",
+        "w": 1228,
+        "h": 665
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/thumbelina/thumbelina-bia.jpg",
+        "w": 663,
+        "h": 661
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3e832724-5ce9-4aa4-9043-4937f9280d56.png",
+        "w": 1400,
+        "h": 972
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Hai bản phác, chín bản thử",
+      "en": "Two sketches, nine trials"
+    },
+    "body": {
+      "vi": "Bản phác thứ hai được chọn: chim én chở cô bé ở bìa sau, cô bé ngồi trong bông hoa ở bìa trước. Chín bản thử sau đó đắp màu dần lên và thử nhiều kiểu khung, rồi chốt khung hoa tulip viền vàng.",
+      "en": "The second sketch was chosen: the swallow carrying the girl on the back, the girl in her flower on the front. Nine trials follow, building up the colour and trying out frames before settling on tulips and gold scrolls."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/thumbelina/thumbelina-phac.jpg",
+        "w": 1323,
+        "h": 337
+      },
+      {
+        "src": "/case-studies/thumbelina/thumbelina-thu-mau.jpg",
+        "w": 1228,
+        "h": 665
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Cận cảnh nét cọ",
+      "en": "Brushwork up close"
+    },
+    "body": {
+      "vi": "Gương mặt cô bé, chiếc váy xanh thắt dây, những bông tulip trên nền khung tối và bộ lông chim én: nét cọ dày, ấm như tranh sơn dầu.",
+      "en": "The girl's face, her laced blue dress, the tulips on the dark frame and the swallow's feathers: thick, warm brushstrokes with an oil-paint look."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5275fe2e-4e26-4ef5-b915-5e6ded98eea3.png",
+      "w": 1400,
+      "h": 841
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trọn dựng thử thành sách: chim én và lời giới thiệu ở bìa sau, tên truyện trên gáy và ở bìa trước.",
+      "en": "The full cover mocked up as a book: the swallow and the blurb on the back, the title on the spine and on the front."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cf41c3cf-92c5-429a-b066-e24647d6282e.png",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3e832724-5ce9-4aa4-9043-4937f9280d56.png",
+        "w": 1400,
+        "h": 972
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

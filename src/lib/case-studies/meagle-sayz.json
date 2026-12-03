@@ -1,0 +1,92 @@
+{
+  "slug": "meagle-sayz",
+  "projectId": "d3dc1e3d-51bd-41e5-b4c8-808cffc78aac",
+  "title": "Meagle Sayz",
+  "category": "Character Design",
+  "seoTitle": "Meagle Sayz – minh hoạ và thiết kế nhân vật",
+  "seoDescription": "Funti Kidbooks Studio thiết kế nhân vật cho Meagle Sayz: chú khỉ nhỏ, chú cú và các bạn thú trong năm bức tranh màu, từ đồi cỏ nắng vàng đến khu rừng đêm.",
+  "kicker": {
+    "vi": "THIẾT KẾ NHÂN VẬT",
+    "en": "CHARACTER DESIGN"
+  },
+  "lede": {
+    "vi": "Chú khỉ nhỏ co ro trên cành khi tiếng voi rống vọng tới tai, rồi đeo tai nghe soi bóng bên hồ và leo cây giữa rừng đêm cùng chú cú. Funti thiết kế nhân vật và vẽ năm bức tranh màu.",
+    "en": "A little monkey curls up on a branch as an elephant's trumpeting reaches its ears, then puts on headphones by the pond and climbs through the night forest with an owl. Funti designed the characters and drew five colour pieces."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiết kế nhân vật",
+        "en": "Character design"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ tranh",
+        "en": "The set"
+      },
+      "value": {
+        "vi": "5 tranh màu",
+        "en": "5 colour illustrations"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Tranh màu",
+        "en": "Characters · Colour art"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf57d9da-768c-4582-a20a-f3ce0a2da04d.jpg",
+    "w": 1200,
+    "h": 750
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf57d9da-768c-4582-a20a-f3ce0a2da04d.jpg",
+    "w": 1200,
+    "h": 750
+  },
+  "spreads": {
+    "title": {
+      "vi": "Bộ tranh hoàn chỉnh",
+      "en": "The finished set"
+    },
+    "body": {
+      "vi": "Mỗi bức một bảng màu riêng: hồ nước xanh trong, đồi cỏ nắng vàng, vòng xoáy đầy sao và bạn thú, khu rừng tím về đêm có đom đóm. Chú cú có mặt ở cả bốn bức.",
+      "en": "Each piece has its own palette: a clear blue pond, golden hills, a starry swirl full of animals and a purple night forest lit by fireflies. The owl is in all four."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/81c9dc40-5f2f-4e08-b86e-adfe03d8d3d9.jpg",
+        "w": 1200,
+        "h": 750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b1a569f9-1781-47ec-bb26-97017dc90ce6.jpg",
+        "w": 1200,
+        "h": 750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/abc658f7-0de5-460c-adbe-2612335737a9.jpg",
+        "w": 1200,
+        "h": 750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4044b01b-625b-42e5-adc4-e8e87b37a71b.jpg",
+        "w": 1200,
+        "h": 750
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

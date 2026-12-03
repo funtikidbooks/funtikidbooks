@@ -1,0 +1,249 @@
+{
+  "slug": "the-mystical-amulet",
+  "projectId": "717a9293-6c15-46e5-a5fc-8756f9a284bb",
+  "title": "The Mystical Amulet",
+  "category": "Sách truyện",
+  "seoTitle": "The Mystical Amulet – minh hoạ sách truyện",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách truyện The Mystical Amulet: nhân vật, storyboard 10 trang đôi, bìa từ phác đến màu, tranh màu và hoạ tiết vải.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRUYỆN",
+    "en": "STORYBOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Bên bờ biển, cậu bé Kai gặp nàng tiên biển tóc đỏ cùng chiếc bùa phát sáng; dưới lòng đại dương có cá trạng nguyên, bạch tuộc, rùa biển và cá mập voi. Funti minh hoạ cả cuốn: nhân vật, storyboard, tranh màu và bìa.",
+    "en": "On the beach, a boy named Kai meets a red-haired sea fairy and a glowing amulet; under the sea live a mandarin fish, an octopus, a turtle and a whale shark. Funti illustrated it all: characters, storyboard, colour spreads and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách truyện",
+        "en": "Storybook illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "10 trang đôi",
+        "en": "10 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/the-mystical-amulet/amulet-bia.jpg",
+    "w": 582,
+    "h": 582
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/78bb87ec-47b4-44c7-9a1f-298bbfaa0a29.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách truyện, sáu bước",
+    "en": "One storybook, six steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b01898b3-9a19-4768-ab91-653921db1201.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9cbad76a-7c3f-4bda-820d-02b644e3075c.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/the-mystical-amulet/amulet-bia-phac.jpg",
+        "w": 535,
+        "h": 578
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/the-mystical-amulet/amulet-bia-mau.jpg",
+        "w": 535,
+        "h": 578
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf7804ce-51fc-4f8c-83bd-e2a7c4b1e6e2.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e50eebf6-2581-4fa5-a5ca-06991a097d01.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Kai, tiên biển và bạn bè",
+      "en": "Kai, the sea fairy and friends"
+    },
+    "body": {
+      "vi": "Mỗi nhân vật đi qua ba bước: phác chì, tô màu thử, rồi hoàn thiện. Trước là Kai và nàng tiên biển, sau đến cá trạng nguyên, bạch tuộc, rùa biển và cá mập voi.",
+      "en": "Every character went through three steps: pencil, a colour try-out, then the finished look. First Kai and the sea fairy, then the mandarin fish, the octopus, the turtle and the whale shark."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b01898b3-9a19-4768-ab91-653921db1201.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9164a1e5-82ee-47ba-922b-18f376eee6f6.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 10 trang đôi",
+      "en": "A 10-spread storyboard"
+    },
+    "body": {
+      "vi": "Cả câu chuyện được phác bằng bút chì thành 10 trang đôi, từ bờ biển xuống rạn san hô rồi trở lại bãi cát lúc hoàng hôn.",
+      "en": "The whole story sketched in pencil as 10 spreads, from the beach down to the coral reef and back to the sand at sunset."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9cbad76a-7c3f-4bda-820d-02b644e3075c.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Bìa sách, từ phác đến màu",
+      "en": "The cover, sketch to colour"
+    },
+    "body": {
+      "vi": "Bản phác chì và bản màu của bìa trên cùng một khung, chữ tựa đã có ngay từ bản phác. Kéo thanh trượt để so.",
+      "en": "The pencil sketch and the colour cover on the same frame; the title lettering is already there in the sketch. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/the-mystical-amulet/amulet-bia-phac.jpg",
+      "w": 535,
+      "h": 578
+    },
+    "color": {
+      "src": "/case-studies/the-mystical-amulet/amulet-bia-mau.jpg",
+      "w": 535,
+      "h": 578
+    },
+    "maxWidth": 749
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Bảy trang đôi màu theo thứ tự trong sách: tiên biển gặp Kai bên con sóng, lặn qua rạn san hô và vùng nước tối, rồi gỡ rong cho bạch tuộc.",
+      "en": "Seven colour spreads in book order: the sea fairy meets Kai by a breaking wave, swims through the reef and the dark water, then frees the octopus from the seaweed."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf7804ce-51fc-4f8c-83bd-e2a7c4b1e6e2.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0b73d590-89ba-4dd7-a166-1c96b73ed871.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/425071b0-c753-4d9d-84eb-fb97fd4866b4.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/413501d2-2575-4d85-bd56-f307133beafe.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f8c6a622-cb75-4d02-adb5-ef3eae665c90.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4a9b3483-788b-4ec4-abb4-79346c7d8dde.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e7733b20-15c5-4c3b-8d83-a261922271a4.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách và hoạ tiết",
+      "en": "The book and its patterns"
+    },
+    "body": {
+      "vi": "Bìa dựng thử thành cuốn sách vuông, cùng năm mẫu hoạ tiết vải lấy từ thế giới trong truyện: vảy tiên cá, đốm cá mập voi, san hô, hoa và bạch tuộc.",
+      "en": "The cover mocked up as a square book, plus five fabric patterns drawn from the story's world: mermaid scales, whale-shark spots, coral, flowers and octopus."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e50eebf6-2581-4fa5-a5ca-06991a097d01.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d8734ec9-6053-40e4-aabe-20fe00556a07.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

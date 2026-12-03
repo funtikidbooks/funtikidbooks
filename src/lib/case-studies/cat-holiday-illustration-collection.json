@@ -1,0 +1,97 @@
+{
+  "slug": "cat-holiday-illustration-collection",
+  "projectId": "f2d1bfee-cd1b-4902-b2cc-cbb82d7439dd",
+  "title": "Cat Holiday Illustration Collection",
+  "category": "Character Design",
+  "seoTitle": "Cat Holiday Illustration Collection – thiết kế nhân vật",
+  "seoDescription": "Funti Kidbooks Studio vẽ bộ sáu tranh mèo cho ba dịp lễ: săn trứng Phục sinh, tiệc Lễ Tạ ơn và lễ hội Obon, cùng những chú chuột và chuột lang nước đi kèm.",
+  "kicker": {
+    "vi": "THIẾT KẾ NHÂN VẬT",
+    "en": "CHARACTER DESIGN"
+  },
+  "lede": {
+    "vi": "Sáu bức tranh mèo cho ba dịp lễ: săn trứng Phục sinh, bày tiệc Lễ Tạ ơn và đánh trống taiko ở lễ hội Obon. Funti vẽ nhân vật, trang phục và cả những chú chuột tí hon theo sau.",
+    "en": "Six cat illustrations for three holidays: an Easter egg hunt, a Thanksgiving feast and taiko drumming at an Obon festival. Funti drew the characters, their costumes and every tiny mouse tagging along."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiết kế nhân vật",
+        "en": "Character design"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ tranh",
+        "en": "The set"
+      },
+      "value": {
+        "vi": "6 tranh · 3 dịp lễ",
+        "en": "6 pictures · 3 holidays"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Trang phục · Bối cảnh",
+        "en": "Characters · Costumes · Settings"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fbb5334c-09c5-4116-9134-ef95be224500.png",
+    "w": 1400,
+    "h": 1556
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/cat-holiday-illustration-collection/share-phuc-sinh.jpg",
+    "w": 1400,
+    "h": 990
+  },
+  "spreads": {
+    "title": {
+      "vi": "Bộ tranh hoàn chỉnh",
+      "en": "The finished set"
+    },
+    "body": {
+      "vi": "Mỗi dịp lễ có hai bức: săn trứng ngày Phục sinh, bánh nướng và gà tây ngày Lễ Tạ ơn, điệu múa và tiếng trống taiko dưới đèn lồng lễ hội Obon.",
+      "en": "Two pictures for each holiday: an Easter egg hunt, pie and turkey for Thanksgiving, and dancing and taiko drums under the lanterns of an Obon festival."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/71fc52a1-874c-48ba-a043-25904585f9e1.png",
+        "w": 1400,
+        "h": 1556
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/358340db-e547-41fe-8099-3445ea5905f4.png",
+        "w": 1400,
+        "h": 1556
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f6bcf05f-37d0-4cd3-bb22-4716e70e2ec2.png",
+        "w": 1400,
+        "h": 1556
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3b870e33-62c4-43b9-9b1e-342842946094.png",
+        "w": 1400,
+        "h": 1556
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/08bf618d-1fc8-454a-9d32-9c4471f6e1c7.png",
+        "w": 1400,
+        "h": 1556
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

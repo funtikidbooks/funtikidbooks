@@ -1,0 +1,137 @@
+{
+  "slug": "halloween-character-concept",
+  "projectId": "54962ef0-d5d1-4021-854d-6d449f17a4fc",
+  "title": "Halloween Character Concept",
+  "category": "Character Design",
+  "seoTitle": "Halloween Character Concept – thiết kế nhân vật",
+  "seoDescription": "Funti Kidbooks Studio thiết kế nhân vật Halloween: sáu phương án trang phục chú hề, mười hai nét mặt và tranh màu hai bạn nhỏ bên quả bí ngô.",
+  "kicker": {
+    "vi": "THIẾT KẾ NHÂN VẬT",
+    "en": "CHARACTER DESIGN"
+  },
+  "lede": {
+    "vi": "Hai bạn nhỏ hoá trang chú hề, cô bé đội mũ nồi và cậu bé tóc vàng, ló ra bên quả bí ngô khổng lồ giữa khu rừng tím đêm Halloween. Funti phác trang phục, nét mặt rồi vẽ thành tranh màu.",
+    "en": "Two children dressed as clowns, a girl in a beret and a fair-haired boy, peek out around a giant pumpkin in a purple Halloween forest. Funti sketched their outfits and expressions, then painted the scene."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiết kế nhân vật",
+        "en": "Character design"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác thử",
+        "en": "Explored"
+      },
+      "value": {
+        "vi": "6 trang phục · 12 nét mặt",
+        "en": "6 outfits · 12 expressions"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Trang phục · Nét mặt · Tranh màu",
+        "en": "Outfits · Expressions · Colour art"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bcd80dff-c10e-4217-8ce2-054304e7affa.png",
+    "w": 1400,
+    "h": 1402
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/halloween-character-concept/halloween-chia-se.jpg",
+    "w": 1400,
+    "h": 800
+  },
+  "journeyTitle": {
+    "vi": "Một bộ nhân vật, ba bước",
+    "en": "One character set, three steps"
+  },
+  "journey": [
+    {
+      "step": "concept",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/667a8c35-3312-4f0a-aad1-81739cd5d8e7.png",
+        "w": 1200,
+        "h": 1206
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3e6a0ed3-20bc-41c8-b0a9-55e3f7846310.png",
+        "w": 1200,
+        "h": 1206
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "final",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e165e7f8-8a09-4d2f-a398-7666cd1456cc.png",
+        "w": 1400,
+        "h": 1402
+      },
+      "anchor": "trang-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Trang phục và nét mặt",
+      "en": "Outfits and expressions"
+    },
+    "body": {
+      "vi": "Sáu phương án trang phục chú hề với mũ chóp, mũ nồi, tóc tết, rồi mười hai nét mặt cho hai bạn nhỏ, từ mếu máo, ngạc nhiên đến cười tươi.",
+      "en": "Six clown outfits with jester hats, a beret and braids, then twelve expressions for the two children, from teary and startled to a big grin."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/667a8c35-3312-4f0a-aad1-81739cd5d8e7.png",
+        "w": 1200,
+        "h": 1206
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3e6a0ed3-20bc-41c8-b0a9-55e3f7846310.png",
+        "w": 1200,
+        "h": 1206
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Bộ tranh hoàn chỉnh",
+      "en": "The finished art"
+    },
+    "body": {
+      "vi": "Hai bạn nhỏ bên quả bí ngô, cây cổ thụ có gương mặt đang ngủ, dải băng Halloween và những chú ma nhỏ. Ba khung tròn soi gần cô bé, cậu bé và chú ma trên chồng bí ngô.",
+      "en": "The two children by the pumpkin, an old tree with a sleeping face, a Halloween banner and little ghosts. Three round close-ups of the girl, the boy and the ghost on a stack of pumpkins."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e165e7f8-8a09-4d2f-a398-7666cd1456cc.png",
+        "w": 1400,
+        "h": 1402
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6e7b1faa-1922-4a5e-9593-5d6eb08a3698.png",
+        "w": 1400,
+        "h": 525
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

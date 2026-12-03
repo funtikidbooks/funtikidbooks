@@ -1,0 +1,209 @@
+{
+  "slug": "the-courageous-coconut",
+  "projectId": "b48ec18d-30ea-427d-8663-ed16b07e76fe",
+  "title": "The Courageous Coconut",
+  "category": "Sách tranh",
+  "seoTitle": "The Courageous Coconut – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Courageous Coconut: nhân vật dừa, rùa, cá, vẹt, phác chì từng trang, tranh màu và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Quả dừa nhỏ rời ngọn cây, lăn ra biển và gặp những người bạn mới: cá, rùa, vẹt. Funti minh hoạ cả cuốn sách tranh, từ nhân vật, phác thảo, tranh màu đến bìa sách.",
+    "en": "A small coconut leaves her tree, rolls out to sea and meets new friends: a fish, a turtle, a parrot. Funti illustrated the whole picture book, from the characters and sketches to the colour pages and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Dừa, rùa, cá, vẹt và cây dừa",
+        "en": "Coconut, turtle, fish, parrot, palms"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu · Bìa",
+        "en": "Characters · Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/081e6a90-798d-4a2b-a237-24c33879bac0.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/081e6a90-798d-4a2b-a237-24c33879bac0.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/the-courageous-coconut/coconut-nhan-vat.jpg",
+        "w": 1256,
+        "h": 359
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/the-courageous-coconut/coconut-phac-1.jpg",
+        "w": 1027,
+        "h": 650
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-1.jpg",
+        "w": 890,
+        "h": 374
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/081e6a90-798d-4a2b-a237-24c33879bac0.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e81646e5-994d-459b-9af4-a919815f93b1.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Dừa và những người bạn",
+      "en": "Coconut and her friends"
+    },
+    "body": {
+      "vi": "Quả dừa đội lá, cài hoa sứ trắng; rùa đeo kính, cá hồng, vẹt sặc sỡ và những cây dừa biết cười. Mỗi nhân vật được vẽ riêng trước khi vào trang.",
+      "en": "The coconut with her leafy cap and white frangipani, the turtle in glasses, the pink fish, the bright parrot and the smiling palm trees, each drawn on its own before the pages."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-nhan-vat.jpg",
+        "w": 1256,
+        "h": 359
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác bìa, phác từng trang",
+      "en": "Sketching the cover and pages"
+    },
+    "body": {
+      "vi": "Bìa có hai bản phác; bìa hoàn chỉnh đi theo bản thứ nhất, với cây dừa nghiêng và chú rùa ôm đàn ukulele. Các trang trong sách cũng được phác chì trước khi lên màu.",
+      "en": "The cover had two sketches; the finished cover follows the first, with the leaning palm and the turtle with his ukulele. The inside pages were pencilled first too, before any colour."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2eb47620-db3c-4e32-9316-f3e2036c925b.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-phac-1.jpg",
+        "w": 1027,
+        "h": 650
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-phac-2.jpg",
+        "w": 1342,
+        "h": 560
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Dừa rời ngọn cây, lăn xuống bãi cát, trôi ra biển cùng chú cá, nghe rùa đánh đàn bên hai chú khỉ, và có cả một cô bé ngồi đọc sách bên bờ biển. Màu tươi, ấm như nắng nhiệt đới.",
+      "en": "The coconut leaves her tree, rolls down the sand, drifts out to sea with the fish and hears the turtle play for two monkeys, and a girl sits reading by the sea. Bright, warm tropical colour."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-1.jpg",
+        "w": 890,
+        "h": 374
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-2.jpg",
+        "w": 592,
+        "h": 371
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-3.jpg",
+        "w": 1191,
+        "h": 507
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-4.jpg",
+        "w": 1340,
+        "h": 426
+      },
+      {
+        "src": "/case-studies/the-courageous-coconut/coconut-mau-5.jpg",
+        "w": 1016,
+        "h": 431
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Dựng thử thành sách: bìa trước, bìa sau có lời giới thiệu và trang đôi mở đầu câu chuyện.",
+      "en": "Mocked up as a book: the front cover, the back cover with its blurb, and the spread that opens the story."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e81646e5-994d-459b-9af4-a919815f93b1.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

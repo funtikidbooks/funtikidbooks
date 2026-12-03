@@ -1,0 +1,252 @@
+{
+  "slug": "the-frog-who-lost-her-ribbit",
+  "projectId": "fc794fbf-6077-45b8-aa2b-ef0a336d4b4b",
+  "title": "The Frog Who Lost Her Ribbit",
+  "category": "Sách tranh",
+  "seoTitle": "The Frog Who Lost Her Ribbit – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Frog Who Lost Her Ribbit: nhân vật cô ếch, phác bìa, storyboard, bảy trang đôi màu và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô ếch đội vòng hoa rất mê ca hát, cho đến khi cô mất tiếng “ribbit” của mình. Funti minh hoạ cả cuốn: nhân vật, storyboard, tranh màu các trang đôi và bìa sách.",
+    "en": "A frog in a flower crown who loves to sing, until she loses her ribbit. Funti illustrated the whole book: the characters, the storyboard, the colour spreads and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác bìa",
+        "en": "Cover roughs"
+      },
+      "value": {
+        "vi": "2 phương án",
+        "en": "2 options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/the-frog-who-lost-her-ribbit/bia-truoc.jpg",
+    "w": 700,
+    "h": 707
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/00490d24-0f89-4972-932b-25bc7a8d7c22.png",
+    "w": 1400,
+    "h": 707
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, sáu bước",
+    "en": "One picture book, six steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b81d67a3-a617-439c-b7ea-99585fcf3a8c.png",
+        "w": 1400,
+        "h": 707
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5e570b54-487f-4455-912e-47e2aa5d36fa.png",
+        "w": 1400,
+        "h": 602
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/the-frog-who-lost-her-ribbit/ech-net.jpg",
+        "w": 520,
+        "h": 830
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/the-frog-who-lost-her-ribbit/ech-mau.jpg",
+        "w": 520,
+        "h": 830
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/the-frog-who-lost-her-ribbit/bia-truoc.jpg",
+        "w": 700,
+        "h": 707
+      },
+      "anchor": "chi-tiet"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/28b6a9c5-ebf1-43d3-9c14-fdab205bb60d.png",
+        "w": 1400,
+        "h": 710
+      },
+      "anchor": "trang-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Cô ếch và những người bạn",
+      "en": "The frog and her forest friends"
+    },
+    "body": {
+      "vi": "Cô ếch đội vòng hoa, mặc váy hồng cam được vẽ trong nhiều dáng: hát, nhảy, đu dây leo. Rồi đến các bạn trong rừng: cú, sóc, chim gõ kiến, rắn, cáo, lửng và chim hoạ mi.",
+      "en": "The frog in her flower crown and pink-orange dress was drawn in many poses: singing, dancing, swinging on a vine. Then came her forest friends: owls, a squirrel, a woodpecker, a snake, a fox, a badger, a nightingale."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b81d67a3-a617-439c-b7ea-99585fcf3a8c.png",
+        "w": 1400,
+        "h": 707
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7073decf-192c-4aee-8582-9dd5551ac03c.png",
+        "w": 1400,
+        "h": 433
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/01c58879-2995-463c-8a1f-0af8472580ea.png",
+        "w": 1400,
+        "h": 433
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác bìa, dựng storyboard",
+      "en": "Cover roughs and storyboard"
+    },
+    "body": {
+      "vi": "Bìa có hai phương án phác; bìa hoàn chỉnh đi theo phương án 1, cô ếch hát trong quả bong bóng lớn. Các trang đôi được phác trước bằng nét chì đỏ trên storyboard.",
+      "en": "The cover had two rough options; the finished cover follows option 1, with the frog singing inside a big bubble. The spreads were first roughed out in red pencil on a storyboard."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/847bd4ba-ffb3-4161-8523-6ded5aa4d83b.png",
+        "w": 1400,
+        "h": 553
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5e570b54-487f-4455-912e-47e2aa5d36fa.png",
+        "w": 1400,
+        "h": 602
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Cô ếch, từ nét đến màu",
+      "en": "The frog, from line to colour"
+    },
+    "body": {
+      "vi": "Cùng một dáng cô ếch trên trang nhân vật: bản nét và bản màu chồng khít lên nhau. Kéo thanh trượt để so.",
+      "en": "The same frog pose from the character sheet, as line art and in finished colour, matching line for line. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/the-frog-who-lost-her-ribbit/ech-net.jpg",
+      "w": 520,
+      "h": 830
+    },
+    "color": {
+      "src": "/case-studies/the-frog-who-lost-her-ribbit/ech-mau.jpg",
+      "w": 520,
+      "h": 830
+    },
+    "maxWidth": 728
+  },
+  "details": {
+    "title": {
+      "vi": "Cận cảnh bìa sách",
+      "en": "Close-ups from the cover"
+    },
+    "body": {
+      "vi": "Chú ếch vàng nấp sau lá cỏ, chim gõ kiến và cô lửng nhảy múa, cô ếch cầm micro ngồi hát: ba góc nhỏ trên bìa sách.",
+      "en": "A yellow frog peeking out of the grass, a woodpecker and a badger dancing, the frog singing into a microphone: three little corners of the cover."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/91ca8e9e-944e-4c9d-a7ed-a50fe1d8804e.png",
+      "w": 1400,
+      "h": 551
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Bảy trang đôi vẽ theo storyboard: cô ếch hát giữa nấm và bong bóng, vui cùng bầy ong, gặp chú cáo, nàng tiên cánh bướm và chim hoạ mi.",
+      "en": "Seven spreads drawn from the storyboard: the frog sings among mushrooms and bubbles, laughs with the bees, and meets a fox, a butterfly fairy and the nightingale."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/28b6a9c5-ebf1-43d3-9c14-fdab205bb60d.png",
+        "w": 1400,
+        "h": 710
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/28c248cb-8121-4365-9241-a7bc0e2aec3a.png",
+        "w": 1400,
+        "h": 875
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/034cd07f-57d6-4f45-9215-f940c801b593.png",
+        "w": 1400,
+        "h": 710
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f0851106-486a-4c75-b7e6-1c14ce2367b1.png",
+        "w": 1400,
+        "h": 875
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fe8f4c07-0fd4-4c1a-8e32-a36140a1d7b3.png",
+        "w": 1400,
+        "h": 710
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/71b68b2d-42b6-4e29-9b82-88671e5339cb.png",
+        "w": 1400,
+        "h": 875
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1359061d-af95-470c-a941-54ec7f2a2179.png",
+        "w": 1400,
+        "h": 710
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

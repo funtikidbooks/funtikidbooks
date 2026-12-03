@@ -1,0 +1,156 @@
+{
+  "slug": "drachen-lieben-schokolade",
+  "projectId": "855571e5-866f-4dda-b93a-eb0c63578de1",
+  "title": "Drachen lieben Schokolade",
+  "category": "Sách truyện",
+  "seoTitle": "Drachen lieben Schokolade – minh hoạ bìa sách",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ bìa sách Drachen lieben Schokolade: hai bản phác bìa, cậu bé và chú rồng con, lên màu, chữ tựa và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ BÌA SÁCH",
+    "en": "BOOK COVER ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Bìa cho cuốn sách tiếng Đức “Rồng mê sô-cô-la”: cậu bé tóc vàng ngồi trên băng ghế công viên, chìa thanh sô-cô-la cho chú rồng con xanh nhạt. Funti phác hai phương án, rồi lên màu và làm chữ tựa.",
+    "en": "A cover for the German book “Dragons Love Chocolate”: a fair-haired boy on a park bench holds out a chocolate bar to a little pale-blue dragon. Funti sketched two options, then painted the cover and drew its title lettering."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ bìa sách",
+        "en": "Book cover illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác bìa",
+        "en": "Cover roughs"
+      },
+      "value": {
+        "vi": "2 phương án",
+        "en": "2 options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Chữ bìa",
+        "en": "Sketch · Colour · Lettering"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/24773cf6-fc68-4f59-affa-adccab8a307d.jpg",
+    "w": 1200,
+    "h": 1776
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1a54c7f3-7597-451f-b9a9-1d3bad5ef7c9.jpg",
+    "w": 1400,
+    "h": 1000
+  },
+  "journeyTitle": {
+    "vi": "Một bìa sách, bốn bước",
+    "en": "One cover, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9b638af5-05df-46fa-b627-a4e0618d8ef6.png",
+        "w": 865,
+        "h": 1280
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/drachen-lieben-schokolade/rong-so-co-la.jpg",
+        "w": 620,
+        "h": 620
+      },
+      "anchor": "chi-tiet"
+    },
+    {
+      "step": "lettering",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/24773cf6-fc68-4f59-affa-adccab8a307d.jpg",
+        "w": 1200,
+        "h": 1776
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1a54c7f3-7597-451f-b9a9-1d3bad5ef7c9.jpg",
+        "w": 1400,
+        "h": 1000
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Hai phương án bìa",
+      "en": "Two cover options"
+    },
+    "body": {
+      "vi": "Hai bản phác trên khung bìa mẫu: một bản chú rồng ngồi trên ghế nhấm sô-cô-la, một bản rồng thò đầu ra từ chiếc ba lô. Bìa hoàn chỉnh đi theo bản thứ nhất.",
+      "en": "Two sketches on the cover template: in one the dragon sits on the bench nibbling the chocolate, in the other it peeks out of the backpack. The finished cover follows the first."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9b638af5-05df-46fa-b627-a4e0618d8ef6.png",
+        "w": 865,
+        "h": 1280
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1258dbc5-b8ba-4df0-bf20-bba915b2e57d.png",
+        "w": 865,
+        "h": 1280
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Chú rồng và sô-cô-la",
+      "en": "The dragon and the chocolate"
+    },
+    "body": {
+      "vi": "Chú rồng con xanh nhạt, cánh tím, nhắm mắt nhấm thanh sô-cô-la cậu bé chìa ra. Vụn sô-cô-la còn rơi trên mặt ghế.",
+      "en": "The little pale-blue dragon with lilac wings, eyes shut, nibbling the chocolate the boy holds out. Crumbs are still scattered on the bench."
+    },
+    "pic": {
+      "src": "/case-studies/drachen-lieben-schokolade/rong-so-co-la.jpg",
+      "w": 620,
+      "h": 620
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Dựng thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa hoàn chỉnh với chữ tựa xanh và cam, dựng thử thành cuốn sách.",
+      "en": "The finished cover with its blue-and-orange title, mocked up as a book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1a54c7f3-7597-451f-b9a9-1d3bad5ef7c9.jpg",
+        "w": 1400,
+        "h": 1000
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

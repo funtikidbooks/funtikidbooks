@@ -1,0 +1,99 @@
+{
+  "slug": "inspired-by-hayao-miyazaki",
+  "projectId": "21b9a0d7-06fe-4c58-8696-a0dd24ed04c9",
+  "title": "Inspired by Hayao Miyazaki",
+  "category": "Character Design",
+  "seoTitle": "Inspired by Hayao Miyazaki – bộ minh hoạ thử phong cách",
+  "seoDescription": "Funti Kidbooks Studio vẽ bộ minh hoạ thử phong cách, lấy cảm hứng từ hoạt hình Hayao Miyazaki: cậu bé đeo kính tròn, ông cụ đeo tạp dề, bàn vẽ và khu rừng.",
+  "kicker": {
+    "vi": "BỘ MINH HOẠ THỬ PHONG CÁCH",
+    "en": "STYLE STUDY ILLUSTRATIONS"
+  },
+  "lede": {
+    "vi": "Một bài tập phong cách của Funti, lấy cảm hứng từ hoạt hình Hayao Miyazaki. Mọi bức tranh đều do Funti vẽ: cậu bé đeo kính tròn, ông cụ đeo tạp dề, căn phòng nắng ấm, góc bàn vẽ và khu rừng xanh.",
+    "en": "A style study by Funti, inspired by the animation of Hayao Miyazaki. Every picture is Funti's own: a boy in round glasses, an old man in an apron, a sunlit room, a drawing desk and a green forest."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiết kế nhân vật",
+        "en": "Character design"
+      }
+    },
+    {
+      "label": {
+        "vi": "Cảm hứng",
+        "en": "Inspired by"
+      },
+      "value": {
+        "vi": "Hoạt hình Hayao Miyazaki",
+        "en": "Hayao Miyazaki's animation"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Tranh màu",
+        "en": "Characters · Colour scenes"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/222c78f3-0983-43d4-a018-b9a8507d6ad5.jpg",
+    "w": 1200,
+    "h": 747
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/222c78f3-0983-43d4-a018-b9a8507d6ad5.jpg",
+    "w": 1200,
+    "h": 747
+  },
+  "characters": {
+    "title": {
+      "vi": "Cậu bé và ông cụ",
+      "en": "The boy and the old man"
+    },
+    "body": {
+      "vi": "Cậu bé tóc ngố đeo kính tròn ôm cuốn sổ vẽ, đứng cạnh ông cụ râu tóc bạc trong chiếc tạp dề trắng, quanh là những ngôi sao vẽ bằng bút sáp.",
+      "en": "A boy with a bowl cut and round glasses hugs his sketchbook beside a white-haired, bearded old man in a white apron, with crayon stars all around."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1415ecba-f9a6-466f-99a5-52215fe17a14.jpg",
+        "w": 1200,
+        "h": 747
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Bộ tranh hoàn chỉnh",
+      "en": "The finished set"
+    },
+    "body": {
+      "vi": "Cậu bé ôm cây bút chì khổng lồ trên bàn vẽ ngổn ngang giấy và hình vẽ; ông cụ ngồi nghỉ trên băng ghế gỗ trong rừng, cạnh một con thú rừng to lớn lông xám.",
+      "en": "The boy hugs a giant pencil on a desk strewn with paper and drawings; the old man rests on a wooden bench in the forest beside a huge grey forest creature."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/06625bf4-9c07-4695-a94a-d6f7bcc4cd89.jpg",
+        "w": 1200,
+        "h": 747
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5cf53ee3-eae7-4c89-b499-c713dc6ada6a.jpg",
+        "w": 1200,
+        "h": 747
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

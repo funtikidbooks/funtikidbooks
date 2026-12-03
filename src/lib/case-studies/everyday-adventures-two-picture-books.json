@@ -1,0 +1,114 @@
+{
+  "slug": "everyday-adventures-two-picture-books",
+  "projectId": "071e7d99-32a8-4e88-9226-f415d9ee00e9",
+  "title": "Everyday Adventures in Two Picture Books",
+  "category": "Sách tranh",
+  "seoTitle": "Everyday Adventures in Two Picture Books – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ hai cuốn sách tranh: cậu bé làm siêu nhân, đi dã ngoại, đi bảo tàng; Noah và Lily chạy qua cầu, đá bóng, thả diều.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Hai cuốn sách tranh về những ngày bình thường mà vui: một cậu bé làm siêu nhân, đi dã ngoại, đi bảo tàng cùng cô gái tóc dài; Noah và Lily cùng đá bóng, ghép hình, thả diều. Funti vẽ nhân vật và tranh màu.",
+    "en": "Two picture books about ordinary happy days: a little boy plays superhero, picnics and visits a museum with a long-haired young woman, and Noah and Lily play football, do a puzzle and fly a kite. Funti drew the characters and colour pages."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ sách",
+        "en": "Books"
+      },
+      "value": {
+        "vi": "2 cuốn sách tranh",
+        "en": "2 picture books"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Tranh màu",
+        "en": "Characters · Colour art"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e90bcce2-32a9-4246-80e7-787712cd29e9.jpg",
+    "w": 1400,
+    "h": 1120
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/everyday-adventures-two-picture-books/cau-be-sieu-nhan.jpg",
+    "w": 1400,
+    "h": 1070
+  },
+  "characters": {
+    "title": {
+      "vi": "Noah và Lily",
+      "en": "Meet Noah and Lily"
+    },
+    "body": {
+      "vi": "Noah áo trắng quần xanh, giơ cao nắm tay; Lily buộc chỏm tóc, mặc áo len cam, giơ hai ngón tay chữ V. Hai bạn nắm tay nhau giữa những ngôi sao vẽ chì màu.",
+      "en": "Noah in a white T-shirt and blue shorts, fist in the air; Lily with her little topknot and orange jumper, making a V sign. They hold hands among coloured-pencil stars."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6bb18dbd-22c9-400e-9508-638a5b6c30b9.jpg",
+        "w": 1200,
+        "h": 960
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Hai cuốn, hai nét vẽ",
+      "en": "Two books, two styles"
+    },
+    "body": {
+      "vi": "Một cuốn tô màu dày và ấm: dã ngoại có vịt ăn dưa hấu, bảo tàng có khủng long đội mũ, ảnh nấu ăn, đạp xe. Cuốn kia nét chì nhẹ trên nền trắng: Noah và Lily chạy qua cầu, đá bóng, thả diều.",
+      "en": "One book is painted in warm, thick colour: a picnic with ducks, a museum dinosaur in a bowler hat, snapshots of cooking and cycling. The other is light pencil on white: Noah and Lily run, play football and fly a kite."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5b9a1b69-d27f-48e9-ad3d-317d67f9b793.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1119fab0-7283-42fe-8644-b57d5be1dd74.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2b3d72de-f1ae-420f-a767-9e88d3dda1be.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/999d5daf-e82b-46f2-8c8a-4e22331828dc.jpg",
+        "w": 1200,
+        "h": 960
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/44bcaba4-265f-4ed3-b334-971974d7777f.jpg",
+        "w": 1200,
+        "h": 960
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

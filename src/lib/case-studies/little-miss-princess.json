@@ -1,0 +1,195 @@
+{
+  "slug": "little-miss-princess",
+  "projectId": "0e3480eb-3d5d-4992-be4b-9a0b7cb9198c",
+  "title": "Little Miss Princess",
+  "category": "Sách tranh",
+  "seoTitle": "Little Miss Princess – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Little Miss Princess: phác nhân vật Nicole, storyboard 16 trang, tranh màu, bìa sách và sách đã in.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Nicole hồi hộp trước cuộc thi Little Miss Princess, được cả nhà và bạn bè cổ vũ, rồi đội vương miện trên sân khấu. Funti minh hoạ cả cuốn: nhân vật, storyboard, tranh màu và bìa sách.",
+    "en": "Nicole is nervous about the Little Miss Princess pageant; her family and friends cheer her on, and she ends up wearing the crown on stage. Funti illustrated the whole book: characters, storyboard, colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "16 trang",
+        "en": "16 pages"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/little-miss-princess/princess-bia.jpg",
+    "w": 1400,
+    "h": 988
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "/case-studies/little-miss-princess/princess-bia.jpg",
+    "w": 1400,
+    "h": 988
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/little-miss-princess/nicole-phac.jpg",
+        "w": 1400,
+        "h": 560
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "/case-studies/little-miss-princess/princess-storyboard.jpg",
+        "w": 1400,
+        "h": 989
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/little-miss-princess/princess-phong-khach.jpg",
+        "w": 1274,
+        "h": 896
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/little-miss-princess/princess-bia.jpg",
+        "w": 1400,
+        "h": 988
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Phác dáng cho Nicole",
+      "en": "Designing Nicole"
+    },
+    "body": {
+      "vi": "Nicole được phác nét với hai kiểu tóc đội vương miện và một bộ đồ thường ngày, rồi lên màu trong chiếc váy hồng điểm hoa hồng, tóc búi cao.",
+      "en": "Nicole was sketched with two crowned hairstyles and an everyday outfit, then painted in a pink gown scattered with roses, her hair in a high bun."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/little-miss-princess/nicole-phac.jpg",
+        "w": 1400,
+        "h": 560
+      },
+      {
+        "src": "/case-studies/little-miss-princess/nicole-mau.jpg",
+        "w": 675,
+        "h": 900
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 16 trang",
+      "en": "A 16-page storyboard"
+    },
+    "body": {
+      "vi": "Cả cuốn được dựng trước bằng nét chì: 16 ô cho 16 trang, có khung chừa chỗ cho chữ và bóng thoại. Chốt bố cục xong mới lên màu.",
+      "en": "The whole book was planned first in pencil: 16 panels for 16 pages, with boxes left for the text and speech bubbles. Colour came only once the layouts were set."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/little-miss-princess/princess-storyboard.jpg",
+        "w": 1400,
+        "h": 989
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Năm trang màu theo chân Nicole: tập dượt cùng bạn bè, hôn lên trán em trai, ngồi xe đến cuộc thi, đội vương miện và được em ôm chầm trên sân khấu.",
+      "en": "Five colour pages follow Nicole: practising with her friends, kissing her little brother's forehead, riding to the pageant, being crowned, and a big hug from him on stage."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/little-miss-princess/princess-phong-khach.jpg",
+        "w": 1274,
+        "h": 896
+      },
+      {
+        "src": "/case-studies/little-miss-princess/princess-bua-toi.jpg",
+        "w": 634,
+        "h": 447
+      },
+      {
+        "src": "/case-studies/little-miss-princess/princess-tren-xe.jpg",
+        "w": 634,
+        "h": 447
+      },
+      {
+        "src": "/case-studies/little-miss-princess/princess-dang-quang.jpg",
+        "w": 634,
+        "h": 447
+      },
+      {
+        "src": "/case-studies/little-miss-princess/princess-san-khau.jpg",
+        "w": 634,
+        "h": 447
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Sách đã in",
+      "en": "In print"
+    },
+    "body": {
+      "vi": "Cuốn sách đã in, với bìa sân khấu rèm đỏ, trên tay hai bạn nhỏ.",
+      "en": "The printed book, with its red-curtain stage cover, in the hands of two children."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cae57ef8-e290-4352-a156-e18159b8834a.jpg",
+        "w": 1400,
+        "h": 1391
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

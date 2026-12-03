@@ -1,0 +1,104 @@
+{
+  "slug": "leo-the-lazy-lion",
+  "projectId": "65c104eb-f6b9-43e3-9523-0219315b34a3",
+  "title": "Leo the Lazy Lion",
+  "category": "Sách tranh",
+  "seoTitle": "Leo the Lazy Lion – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Leo the Lazy Lion: bìa sách, 11 trang đôi về chú sư tử con băng qua thảo nguyên châu Phi và mock-up sách mở.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Leo, chú sư tử con lười biếng, băng qua thảo nguyên châu Phi đi tìm hồ nước. Funti vẽ bìa sách và 11 trang đôi, từ lúc Leo gặp kền kền, linh cẩu, hà mã đến tiếng gầm “ROOAR!” vang trời.",
+    "en": "Leo, a lazy lion cub, crosses the African plains in search of The Watering Hole. Funti drew the cover and 11 spreads, from his meetings with a vulture, a hyena and a hippo to a sky-shaking “ROOAR!”"
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Gặp trên đường",
+        "en": "On the way"
+      },
+      "value": {
+        "vi": "Kền kền, linh cẩu, hà mã, cá sấu",
+        "en": "Vulture, hyena, hippo, crocodile"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Bìa sách · 11 trang đôi",
+        "en": "Cover · 11 spreads"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/leo-the-lazy-lion/bia-truoc.jpg",
+    "w": 1001,
+    "h": 1028
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/948be5e5-8667-49fd-a114-94fd564e631b.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "spreads": {
+    "title": {
+      "vi": "Mười một trang đôi",
+      "en": "Eleven spreads"
+    },
+    "body": {
+      "vi": "Leo bị gọi dậy giữa bụi cỏ, lên đường gặp kền kền, linh cẩu, hà mã và cá sấu, soi bóng mình dưới nước rồi gầm vang. Nắng vàng, cỏ khô và hoàng hôn tím phủ khắp các trang.",
+      "en": "Leo gets woken up in the bushes, meets a vulture, a hyena, a hippo and a crocodile, finds his reflection in the water and lets out a roar. Golden sun, dry grass and purple sunsets fill the pages."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/leo-the-lazy-lion/trang-doi-1-6.jpg",
+        "w": 1256,
+        "h": 432
+      },
+      {
+        "src": "/case-studies/leo-the-lazy-lion/trang-doi-7-11.jpg",
+        "w": 1256,
+        "h": 434
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Hai trang đôi dựng thử trong sách mở: Leo soi bóng mình và tự hào “Đây là tớ! Tớ là một phần của bầy!”, rồi trang “ROOAR!” rực nắng.",
+      "en": "Two spreads mocked up in an open book: Leo meets his reflection and proudly declares “This is me! I AM part of the pride!”, then the sun-drenched “ROOAR!” page."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/be6b0627-9da3-4ad8-8a14-bbebd1202f46.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f0b81194-116d-438f-b4b6-58f4aa3faa66.jpg",
+        "w": 1400,
+        "h": 933
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

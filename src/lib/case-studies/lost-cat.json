@@ -1,0 +1,208 @@
+{
+  "slug": "lost-cat",
+  "projectId": "08be9179-9f5c-4e59-a64d-2f34455b0976",
+  "title": "Lost Cat",
+  "category": "Sách tranh",
+  "seoTitle": "Lost Cat – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Lost Cat: storyboard 11 trang đôi, tranh màu, phác thảo bìa, chữ tựa vẽ tay và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô bé tóc cam và chú kỳ lân hay cau có lên đường tìm chú mèo đi lạc: cưỡi trên cánh máy bay, vào rừng có báo đốm, lênh đênh giữa bầy cá mập rồi tới xứ băng tuyết. Funti vẽ storyboard, tranh màu và bìa sách.",
+    "en": "A ginger-haired girl and a grumpy unicorn set off after a lost cat: riding on a plane's wing, into a jungle with a leopard, adrift among sharks and on to a land of ice and snow. Funti drew the storyboard, colour spreads and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "11 trang đôi",
+        "en": "11 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Storyboard · Tranh màu · Bìa",
+        "en": "Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/lost-cat/bia-sach.jpg",
+    "w": 477,
+    "h": 618
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a75b2fd1-e9d1-45bf-b505-f2475b112fd0.png",
+    "w": 1400,
+    "h": 933
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/53c48042-dddc-4f62-8c88-9d10c28c2fcc.png",
+        "w": 1400,
+        "h": 1099
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5c20ba2c-2c9a-487e-9817-bdf07f5c303d.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/lost-cat/phac-bia-chu-tua.jpg",
+        "w": 844,
+        "h": 707
+      },
+      "anchor": "chi-tiet"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a75b2fd1-e9d1-45bf-b505-f2475b112fd0.png",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 11 trang đôi",
+      "en": "An 11-spread storyboard"
+    },
+    "body": {
+      "vi": "Mười một trang đôi phác bằng bút chì, chừa sẵn chỗ cho chữ: từ chiếc bàn trải bản đồ, cánh máy bay, rừng rậm, bè gỗ giữa bầy cá mập đến xứ băng tuyết và cả ngoài vũ trụ.",
+      "en": "Eleven spreads in pencil, with room left for the words: from the table with the map, the plane's wing, the jungle and a raft among sharks to the land of ice and snow, and even outer space."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/53c48042-dddc-4f62-8c88-9d10c28c2fcc.png",
+        "w": 1400,
+        "h": 1099
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Phác bìa và chữ tựa",
+      "en": "Cover sketch and lettering"
+    },
+    "body": {
+      "vi": "Bìa được phác bằng bút chì trước khi lên màu: mèo đu dây leo, cô bé giơ ống nhòm, kỳ lân ló phía sau. Chữ LOST CAT vẽ tay, chữ A mọc tai và ria mèo.",
+      "en": "The cover was drawn in pencil before colour: the cat swinging on a vine, the girl with her binoculars, the unicorn peering in. The LOST CAT lettering is hand-drawn, with cat ears and whiskers on the A."
+    },
+    "pic": {
+      "src": "/case-studies/lost-cat/phac-bia-chu-tua.jpg",
+      "w": 844,
+      "h": 707
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Màu vẽ số mềm, hồng phấn và xanh ngọc, mỗi trang chừa khoảng nền kem cho chữ: phòng có bản đồ, cánh máy bay, rừng có rắn và báo đốm, bè gỗ giữa cá mập, vương quốc băng, rừng tuyết có gấu trắng.",
+      "en": "Soft digital colour in pastel pink and turquoise, with cream space for the words: the map room, the plane's wing, a jungle with a snake and a leopard, sharks round a raft, an ice kingdom, a polar bear in the snow."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f54ae501-cf5b-4720-909f-a627ab3d6823.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5c20ba2c-2c9a-487e-9817-bdf07f5c303d.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a52bff13-02c9-4ce6-93bd-39a5f1b294a1.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/97731fa4-aabc-4ac6-a23e-21e987eda61f.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/99befdb4-9641-4a1f-8976-4dda37a95a9b.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/210fa4d8-5a99-46bb-8fea-00b273033921.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/617f54e5-87e1-43e7-b672-1e738b51ff3c.jpg",
+        "w": 1400,
+        "h": 906
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa dựng thử thành sách, cùng hai trang đôi chưa có ở trên: kỳ lân trên đỉnh cột đá giữa trời giông sét, và chiếc xe trượt tuyết do ba chú chó kéo.",
+      "en": "The cover mocked up as a book, with two spreads not shown above: the unicorn on top of a rock pillar under a lightning storm, and a sled pulled by three dogs."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a75b2fd1-e9d1-45bf-b505-f2475b112fd0.png",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bc811a0e-c07f-4be9-a322-6ee85ed4ff1d.png",
+        "w": 1400,
+        "h": 707
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2662a8eb-8cc5-4c5c-907a-75f3ced05d4d.png",
+        "w": 1400,
+        "h": 707
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

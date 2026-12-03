@@ -1,0 +1,205 @@
+{
+  "slug": "crabby-crandall",
+  "projectId": "42f188c2-0ef8-4e3e-878a-8e0c70a4502a",
+  "title": "Crabby Crandall",
+  "category": "Sách tranh",
+  "seoTitle": "Crabby Crandall – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Crabby Crandall: nhân vật ốc mượn hồn, phác thảo trang, bìa từ nét phác đến màu, trang màu và mock-up sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Chú ốc mượn hồn Crandall chê chiếc vỏ quá chật và cứ đòi vỏ mới, còn mẹ thì khuyên con kiên nhẫn. Funti vẽ nhân vật, phác thảo từng trang, lên màu và làm bìa sách.",
+    "en": "Crandall the little hermit crab finds his shell far too small and keeps demanding a bigger one, while his mama asks him to be patient. Funti drew the characters, sketched the pages, painted them and made the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Ốc mượn hồn Crandall và mẹ",
+        "en": "Crandall and his mama"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Màu · Bìa",
+        "en": "Characters · Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/crabby-crandall/bia-truoc.jpg",
+    "w": 672,
+    "h": 878
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/958eb7b7-0ed0-456f-ba4b-5529a7e1eba3.jpg",
+    "w": 1400,
+    "h": 878
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d4b9d76e-e03f-47c3-bddf-b120657ca951.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "/case-studies/crabby-crandall/trang-phac.jpg",
+        "w": 1322,
+        "h": 434
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/crabby-crandall/bia-phac.jpg",
+        "w": 545,
+        "h": 707
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/crabby-crandall/bia-mau.jpg",
+        "w": 545,
+        "h": 707
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/923c9d5b-7940-4fa0-abd0-e70b027014c8.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Crandall và mẹ",
+      "en": "Crandall and his mama"
+    },
+    "body": {
+      "vi": "Hai nhân vật chính được vẽ trước tiên: Crandall màu cam đội chiếc vỏ ốc xám, và mẹ cậu màu đỏ trong chiếc vỏ tím lấm tấm. Cả hai đều có đôi mắt to tròn.",
+      "en": "The two main characters came first: orange Crandall under his grey shell, and his red mama in a speckled purple one. Both have big round eyes."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d4b9d76e-e03f-47c3-bddf-b120657ca951.jpg",
+        "w": 1400,
+        "h": 990
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác thảo từng trang",
+      "en": "Sketching the pages"
+    },
+    "body": {
+      "vi": "Bốn trang phác thảo đã đặt sẵn lời truyện: Crandall chê vỏ chật, lăn ra ăn vạ, được mẹ ôm vỗ về, rồi nghĩ cách kiếm một chiếc vỏ mới.",
+      "en": "Four sketched pages with the text already in place: Crandall moans that his shell is too small, throws a tantrum, gets a cuddle from his mama, then plots to find a new shell."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/crabby-crandall/trang-phac.jpg",
+        "w": 1322,
+        "h": 434
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Bìa: từ nét phác đến màu",
+      "en": "The cover, sketch to colour"
+    },
+    "body": {
+      "vi": "Bản phác và bản màu của bìa khớp nhau từng nét, từ chữ tựa vẽ tay đến Crandall và bốn bạn ốc nhỏ. Kéo thanh trượt để so.",
+      "en": "The cover sketch and the finished colour line up stroke for stroke, from the hand-drawn title to Crandall and four little hermit crabs. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/crabby-crandall/bia-phac.jpg",
+      "w": 545,
+      "h": 707
+    },
+    "color": {
+      "src": "/case-studies/crabby-crandall/bia-mau.jpg",
+      "w": 545,
+      "h": 707
+    },
+    "maxWidth": 763
+  },
+  "spreads": {
+    "title": {
+      "vi": "Lên màu từng trang",
+      "en": "The pages in colour"
+    },
+    "body": {
+      "vi": "Bốn trang màu trên bãi biển nắng vàng: Crandall ăn vạ, mẹ dỗ dành, mẹ bắt gặp cậu định lấy chiếc vỏ cuối cùng, rồi đưa cậu về nhà để nói chuyện.",
+      "en": "Four colour pages on a sunny beach: Crandall's tantrum, his mama's comfort, mama catching him about to take the last shell, then taking him home for a chat."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/crabby-crandall/trang-mau-1.jpg",
+        "w": 663,
+        "h": 425
+      },
+      {
+        "src": "/case-studies/crabby-crandall/trang-mau-2.jpg",
+        "w": 659,
+        "h": 421
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, gáy, bìa sau và một trang đôi bên trong, dựng thử thành cuốn sách thật trên nền cát.",
+      "en": "The front cover, spine, back cover and an inside spread, mocked up as a real book on the sand."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/923c9d5b-7940-4fa0-abd0-e70b027014c8.jpg",
+        "w": 1400,
+        "h": 990
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

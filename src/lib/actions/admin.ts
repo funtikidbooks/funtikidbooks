@@ -168,7 +168,7 @@ export async function createProject(input: {
 
   if (error || !data) throw new Error("Không thể tạo dự án");
 
-  revalidatePath("/du-an");
+  revalidatePath("/du-an", "layout"); // the list and every project page
   revalidatePath("/quan-tri/du-an");
   return data as Project;
 }
@@ -202,7 +202,7 @@ export async function updateProject(
   const { data, error } = await supabase.from("projects").update(patch).eq("id", id).select("*").single();
   if (error || !data) throw new Error("Không thể cập nhật dự án");
 
-  revalidatePath("/du-an");
+  revalidatePath("/du-an", "layout"); // the list and every project page
   revalidatePath("/quan-tri/du-an");
   return data as Project;
 }
@@ -210,7 +210,7 @@ export async function updateProject(
 export async function deleteProject(id: string) {
   const { supabase } = await requireContentEditor();
   await supabase.from("projects").delete().eq("id", id);
-  revalidatePath("/du-an");
+  revalidatePath("/du-an", "layout"); // the list and every project page
   revalidatePath("/quan-tri/du-an");
 }
 

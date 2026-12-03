@@ -1,0 +1,184 @@
+{
+  "slug": "hank-the-highland-three-ballerinas",
+  "projectId": "3795f5c1-10d2-4f13-bddd-1ad7c1ee47ca",
+  "title": "Hank the Highland and the Three Ballerinas",
+  "category": "Sách tranh",
+  "seoTitle": "Hank the Highland and the Three Ballerinas – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Hank the Highland and the Three Ballerinas: phác nhân vật, phác chì từng trang, tranh màu và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Chú bò Highland lông xù Hank tập múa ballet cùng ba cô bé, ngã một cú đau, chăm chỉ luyện tập rồi lên sân khấu nhận tràng “Bravo”. Funti minh hoạ cả cuốn: nhân vật, phác thảo, tranh màu và bìa sách.",
+    "en": "Hank, a shaggy Highland bull, learns ballet with three girls, lands with a thud, practises hard and takes his bow to cries of “Bravo!”. Funti illustrated the whole book: characters, sketches, colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Bò Hank và ba chị em",
+        "en": "Hank the bull, three sisters"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu · Bìa",
+        "en": "Characters · Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7489c88b-ce6d-4755-86a8-dd79e3acf8c4.jpg",
+    "w": 1400,
+    "h": 1400
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "/case-studies/hank-the-highland-three-ballerinas/hank-share.jpg",
+    "w": 1400,
+    "h": 836
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32b504de-f797-42b0-85c8-7cdbf295f643.jpg",
+        "w": 1400,
+        "h": 2114
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b97aca18-93c7-4524-beef-e75d3ef07d49.jpg",
+        "w": 1400,
+        "h": 2151
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7210ee42-3c26-4a89-b398-1744e1fedde6.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      "anchor": "trang-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Hank và ba chị em",
+      "en": "Hank and the three sisters"
+    },
+    "body": {
+      "vi": "Hank được phác trong ba dáng, có cả cú đá chân múa ballet. Bên cạnh là cô út tóc xoăn, cô chị ôm thú bông, và một hàng so chiều cao của ba chị em với Hank.",
+      "en": "Hank sketched in three poses, ballet kick included. Next to him, the curly-haired youngest, a sister hugging her soft toy, and a line-up comparing the three sisters' heights with Hank's."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32b504de-f797-42b0-85c8-7cdbf295f643.jpg",
+        "w": 1400,
+        "h": 2114
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác chì từng trang",
+      "en": "Pencil sketches of the pages"
+    },
+    "body": {
+      "vi": "Sáu trang phác chì, đánh số theo trang sách, có trang đã đặt sẵn chữ: Hank ngã chóng mặt, buổi diễn trong chuồng, cả trại reo hò.",
+      "en": "Six numbered pencil pages, some with the text already in place: Hank dizzy after his fall, the show in the barn, the whole farm cheering."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b97aca18-93c7-4524-beef-e75d3ef07d49.jpg",
+        "w": 1400,
+        "h": 2151
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Những chi tiết nhỏ",
+      "en": "The little things"
+    },
+    "body": {
+      "vi": "Ba khung tròn nhìn gần: Hank nhắm mắt say sưa, đàn heo lăn trong bùn bên chuồng, và những khán giả há miệng reo hò.",
+      "en": "Three close-up circles: Hank lost in the music, pigs rolling in the mud by the barn, and an audience cheering open-mouthed."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/aa640f5e-c08d-47dc-ae46-cff530b81f72.jpg",
+      "w": 1400,
+      "h": 496
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Sáu trang màu theo mạch truyện: cú ngã đầu tiên, những ngày tập luyện, điệu múa giữa trại, buổi diễn tối và tràng “Bravo” cuối cùng.",
+      "en": "Six colour pages following the story: the first fall, days of practice, a dance across the farm, the evening show and the final “Bravo”."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7210ee42-3c26-4a89-b398-1744e1fedde6.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6669d5a9-ad2d-4250-93fc-aa10f28eac9b.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0c44c0fc-0553-4fb2-8300-25cdc08d399b.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/83e0a363-8d44-4c04-a1b0-3b422cb01d89.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/dad94263-cb35-4f6e-a87d-94a09c60ea24.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/88f7245f-5291-4b03-b64c-9fffe645449b.jpg",
+        "w": 1400,
+        "h": 1400
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,162 @@
+{
+  "slug": "the-wonderful-wizard-of-oz",
+  "projectId": "76bef8b0-f458-45c8-b1f4-391a81e8dcf1",
+  "title": "The Wonderful Wizard of Oz",
+  "category": "Sách truyện",
+  "seoTitle": "The Wonderful Wizard of Oz – minh hoạ sách truyện",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách truyện The Wonderful Wizard of Oz: bìa sách từ nét chì đến màu, tranh trong sách và bản dựng thành sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRUYỆN",
+    "en": "STORYBOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Dorothy, Bù Nhìn, Người Thiếc và Sư Tử cùng đi trên con đường vàng về phía Thành phố Ngọc Lục Bảo. Funti minh hoạ bìa và các tranh trong cuốn truyện cổ tích này.",
+    "en": "Dorothy, the Scarecrow, the Tin Man and the Lion walk the yellow road towards the Emerald City. Funti illustrated the cover and the pictures inside this classic tale."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách truyện",
+        "en": "Storybook illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Dorothy · Bù Nhìn · Người Thiếc · Sư Tử",
+        "en": "Dorothy · Scarecrow · Tin Man · Lion"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Tranh màu · Bìa",
+        "en": "Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/the-wonderful-wizard-of-oz/oz-bia.jpg",
+    "w": 558,
+    "h": 839
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/80a98453-20c9-427f-a023-32563b7302ef.png",
+    "w": 1400,
+    "h": 921
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách truyện, bốn bước",
+    "en": "One storybook, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/the-wonderful-wizard-of-oz/oz-phac.jpg",
+        "w": 262,
+        "h": 394
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/the-wonderful-wizard-of-oz/oz-mau.jpg",
+        "w": 262,
+        "h": 394
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "/case-studies/the-wonderful-wizard-of-oz/oz-tranh-trong-sach.jpg",
+        "w": 698,
+        "h": 792
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/92ebb7e9-fdbc-4410-92ae-e4819cd6836f.png",
+        "w": 1400,
+        "h": 1280
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "compare": {
+    "title": {
+      "vi": "Bìa: từ nét chì đến màu",
+      "en": "The cover, from pencil to colour"
+    },
+    "body": {
+      "vi": "Bản phác chì và bìa hoàn chỉnh khớp từng nét: khung vòm, chữ tựa, bốn người bạn và chú chó nhỏ. Kéo thanh trượt để so.",
+      "en": "The pencil sketch and the finished cover match line for line: the arched frame, the title, the four friends and the little dog. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/the-wonderful-wizard-of-oz/oz-phac.jpg",
+      "w": 262,
+      "h": 394
+    },
+    "color": {
+      "src": "/case-studies/the-wonderful-wizard-of-oz/oz-mau.jpg",
+      "w": 262,
+      "h": 394
+    },
+    "maxWidth": 367
+  },
+  "spreads": {
+    "title": {
+      "vi": "Tranh trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Mỗi tranh bắt đầu từ nét chì và một bản thử màu nhỏ rồi mới vẽ hoàn chỉnh. Mười hai tranh trong sách, từ bầy khỉ có cánh, mụ phù thuỷ đến ông Oz sau tấm rèm xanh.",
+      "en": "Each picture began as a pencil sketch and a small colour test before the finished painting. Twelve pictures from the book, from the winged monkeys and the witch to the Wizard behind his green curtain."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f77f7a8b-1d37-443b-911c-5adbb059d2b1.png",
+        "w": 1400,
+        "h": 1151
+      },
+      {
+        "src": "/case-studies/the-wonderful-wizard-of-oz/oz-tranh-trong-sach.jpg",
+        "w": 698,
+        "h": 792
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa hoàn chỉnh dựng thử thành cuốn sách, đặt trong khung vòm tím viền vàng cùng kiểu với khung trên bìa.",
+      "en": "The finished cover mocked up as a book, set in a gold-trimmed purple arch that matches the frame on the cover."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/92ebb7e9-fdbc-4410-92ae-e4819cd6836f.png",
+        "w": 1400,
+        "h": 1280
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

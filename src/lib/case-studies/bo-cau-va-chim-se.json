@@ -1,0 +1,114 @@
+{
+  "slug": "bo-cau-va-chim-se",
+  "projectId": "4d8a80cc-978c-47e6-9cd3-f4ab073262ec",
+  "title": "Bồ Câu và Chim Sẻ",
+  "category": "Sách truyện",
+  "seoTitle": "Bồ Câu và Chim Sẻ – minh hoạ truyện thiếu nhi",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ truyện thiếu nhi Bồ Câu và Chim Sẻ, tập 3: sáu trang đôi màu giữa công viên thành phố và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ TRUYỆN THIẾU NHI",
+    "en": "CHILDREN'S STORY ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Bồ câu xanh và chim sẻ nâu đậu bên đài phun nước giữa công viên thành phố, rồi cùng bay qua những toà nhà biết cười. Funti vẽ sáu trang đôi màu cho tập 3 của bộ truyện.",
+    "en": "A blue pigeon and a brown sparrow perch by a fountain in a city park, and later fly together over smiling buildings. Funti painted six colour spreads for part 3 of the series."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ truyện thiếu nhi",
+        "en": "Children's story illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ truyện",
+        "en": "Series"
+      },
+      "value": {
+        "vi": "Tập 3",
+        "en": "Part 3"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "6 trang đôi màu",
+        "en": "6 colour spreads"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/22b78682-b094-459e-ac15-fdf20a1683f7.jpeg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/22b78682-b094-459e-ac15-fdf20a1683f7.jpeg",
+    "w": 1400,
+    "h": 700
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Chim sẻ sà xuống bên đài phun nước, một cậu bé giương ná cao su, ô cửa kính vỡ toang, rồi bồ câu và chim sẻ đậu chung một cành cây và cùng bay qua thành phố.",
+      "en": "The sparrow swoops down by the fountain, a boy takes aim with his slingshot, a window shatters, and then the pigeon and the sparrow share a branch and fly off over the city together."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c2f72c01-efef-40b5-8470-9d35de2816a3.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/498007ef-6a86-4ee4-8acf-f9deefe5738a.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0cf657ba-1c71-4e0e-a9f3-b863a09c88ea.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/11380806-65d2-4b2c-9259-d7509edd8e4f.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e0282b5e-8f75-4d6d-8b16-a2140baf9830.jpeg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Dựng thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang đôi bồ câu đậu trên cành nhìn cậu bé cầm ná, dựng thử trong cuốn sách mở.",
+      "en": "The spread with the pigeon on a branch watching the boy with the slingshot, mocked up as an open book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/f3ce4433-e0be-4dbb-87ed-441cd513b158.jpg",
+        "w": 1400,
+        "h": 934
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "harrys-snake-adventure",
+  "projectId": "4f1ef684-9b81-4fa1-b012-2cc50ed07729",
+  "title": "Harry's Snake Adventure",
+  "category": "Sách tranh",
+  "seoTitle": "Harry's Snake Adventure – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Harry's Snake Adventure: buổi đi câu ở làng, chú rắn nhỏ trốn mất ở trường, các trang màu và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cậu bé Harry ở một ngôi làng nhỏ nước Anh bắt được chú rắn nhỏ khi đi câu cá cùng bạn bè, mang về nuôi, rồi chú rắn trốn mất ở trường khiến cả lớp nháo nhào đi tìm. Funti minh hoạ cả cuốn: tranh màu và bìa sách.",
+    "en": "Harry, a boy from a small English village, catches a little snake while fishing with his friends and takes it home, until it escapes at school and sets off a big search. Funti illustrated the whole book: colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Harry và chú rắn nhỏ",
+        "en": "Harry and a little snake"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Tranh màu · Bìa sách",
+        "en": "Colour pages · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/harrys-snake-adventure/harry-cau-ca.jpg",
+    "w": 1168,
+    "h": 777
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/harrys-snake-adventure/harry-cau-ca.jpg",
+    "w": 1168,
+    "h": 777
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Harry ngắm chú rắn bên quả địa cầu, ghé tiệm thú cưng hỏi rắn ăn gì; rồi chú rắn bò ra khỏi hộp kính, cả nhóm bạn cầm vợt, xách xô lùng khắp lớp học và ra tận ngoài trời.",
+      "en": "Harry with his snake by the globe, a trip to the pet shop to ask what snakes eat; then the snake slips out of its glass tank and his friends hunt with nets and buckets through the classroom and outdoors."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-trong-phong.jpg",
+        "w": 1159,
+        "h": 764
+      },
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-tiem-thu-cung.jpg",
+        "w": 1160,
+        "h": 772
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a5551134-c54c-4d75-b1b2-e60227f9b8a8.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c981dc2a-0113-42fb-8b8f-1d740422b061.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/baca8e82-0024-4b24-bce3-36b4956eeb81.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a5ab0369-8469-4474-a6a8-3f84be5d8489.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-di-tim.jpg",
+        "w": 1400,
+        "h": 814
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa sách và ba trang đôi dựng thử thành sách: buổi câu cá ở làng, Harry trong phòng với chú rắn, và tiệm thú cưng.",
+      "en": "The cover and three spreads mocked up as a book: fishing in the village, Harry in his room with the snake, and the pet shop."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-sach-bia.jpg",
+        "w": 1244,
+        "h": 565
+      },
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-sach-phong.jpg",
+        "w": 770,
+        "h": 522
+      },
+      {
+        "src": "/case-studies/harrys-snake-adventure/harry-sach-tiem.jpg",
+        "w": 817,
+        "h": 553
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

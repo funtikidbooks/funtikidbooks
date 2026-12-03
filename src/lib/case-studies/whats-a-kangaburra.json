@@ -1,0 +1,152 @@
+{
+  "slug": "whats-a-kangaburra",
+  "projectId": "e2f278ca-322c-4e13-bb66-70bb095f2472",
+  "title": "What's a Kangaburra",
+  "category": "Sách tranh",
+  "seoTitle": "What's a Kangaburra – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh What's a Kangaburra: mười con vật nước Úc từ phác chì đến màu, năm trang con vật lai và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cuốn sách ghép hai con vật nước Úc làm một, để các bé đoán xem đó là những con nào: Kangaburra là chuột túi ghép với chim kookaburra. Funti vẽ dàn con vật, các trang sách và bìa.",
+    "en": "A book that mixes two Australian animals into one, and children guess which two they are: a Kangaburra is a kangaroo crossed with a kookaburra. Funti drew the animals, the pages and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "10 con vật nước Úc",
+        "en": "10 Australian animals"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Lên màu · Trang sách · Bìa",
+        "en": "Characters · Colour · Pages · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/967d409e-957e-49e4-9bd3-d82409b22c50.png",
+    "w": 1200,
+    "h": 1599
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "/case-studies/whats-a-kangaburra/nhan-vat-mau.jpg",
+    "w": 1200,
+    "h": 610
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/whats-a-kangaburra/nhan-vat-phac.jpg",
+        "w": 1200,
+        "h": 610
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/whats-a-kangaburra/nhan-vat-mau.jpg",
+        "w": 1200,
+        "h": 610
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "/case-studies/whats-a-kangaburra/trang-kangaburra.jpg",
+        "w": 1200,
+        "h": 1735
+      },
+      "anchor": "trang-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Mười con vật nước Úc",
+      "en": "Ten Australian animals"
+    },
+    "body": {
+      "vi": "Vẹt mào, chim kookaburra, wombat, koala, chó dingo, possum, thú mỏ vịt, cá sấu, chuột túi và đà điểu emu: mỗi con được phác bằng bút chì trước, rồi lên màu cùng một nét mềm.",
+      "en": "A cockatoo, a kookaburra, a wombat, a koala, a dingo, a possum, a platypus, a crocodile, a kangaroo and an emu, each sketched in pencil first, then coloured in the same soft style."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/whats-a-kangaburra/nhan-vat-phac.jpg",
+        "w": 1200,
+        "h": 610
+      },
+      {
+        "src": "/case-studies/whats-a-kangaburra/nhan-vat-mau.jpg",
+        "w": 1200,
+        "h": 610
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Đoán xem tớ là ai?",
+      "en": "Did you guess it?"
+    },
+    "body": {
+      "vi": "Mỗi trang là một con vật lai, lời giải nằm ngay bên dưới: Kangaburra, Dingodile, Ematoo, Koalypus và Wossum, con nào cũng ghép từ hai con vật Úc.",
+      "en": "Each page shows a mixed-up animal with the answer just below: the Kangaburra, Dingodile, Ematoo, Koalypus and Wossum, each made of two Australian animals."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/whats-a-kangaburra/trang-kangaburra.jpg",
+        "w": 1200,
+        "h": 1735
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4bed048b-b9a7-491e-abc7-aee5f958e6fd.png",
+        "w": 1200,
+        "h": 1795
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/135c407d-bd40-4223-a468-5cc8625b179d.png",
+        "w": 1200,
+        "h": 1785
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a9a6f946-a15c-4c55-becf-53e0b19e9ba9.png",
+        "w": 1200,
+        "h": 1818
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4439dace-5511-4f90-a0ad-91edf43c245a.png",
+        "w": 1200,
+        "h": 1653
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

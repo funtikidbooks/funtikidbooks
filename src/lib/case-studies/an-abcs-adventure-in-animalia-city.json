@@ -1,0 +1,205 @@
+{
+  "slug": "an-abcs-adventure-in-animalia-city",
+  "projectId": "b913b609-dab3-4c39-b1a9-dac41495451a",
+  "title": "An ABCs Adventure in Animalia City",
+  "category": "Sách giáo dục",
+  "seoTitle": "An ABCs Adventure in Animalia City – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách học chữ cái An ABCs Adventure in Animalia City: 26 trang đôi từ A đến Z, từ nhân vật, phác thảo đến tranh màu.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH HỌC CHỮ CÁI",
+    "en": "ALPHABET BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Ở thành phố Animalia, muông thú ăn mặc và sinh hoạt như người. Cậu bé nhà thám hiểm đi qua từng chữ cái: A là cá sấu đọc sách, B là gấu ở hội chợ, O là bạch tuộc vẽ tranh. Funti vẽ nhân vật, phác thảo và tranh màu.",
+    "en": "In Animalia City, the animals dress and live like people. A little explorer walks through the alphabet: A is a book-reading alligator, B a bear at the fair, O an octopus who paints. Funti drew the characters, sketches and colour."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách học chữ cái",
+        "en": "Alphabet book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Quy mô",
+        "en": "Scope"
+      },
+      "value": {
+        "vi": "26 trang đôi, từ A đến Z",
+        "en": "26 spreads, A to Z"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu",
+        "en": "Characters · Sketches · Colour"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/an-abcs-adventure-in-animalia-city/cau-be-va-ban-thu.jpg",
+    "w": 740,
+    "h": 732
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/an-abcs-adventure-in-animalia-city/bach-tuoc-ve-tranh.jpg",
+    "w": 1000,
+    "h": 496
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách chữ cái, bốn bước",
+    "en": "One alphabet book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/cau-be-tham-hiem.jpg",
+        "w": 666,
+        "h": 425
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/phac-thao-a.jpg",
+        "w": 1271,
+        "h": 444
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a0ee175d-07d7-4f85-8f62-bbb6275b4e0d.jpg",
+        "w": 1400,
+        "h": 496
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/sach-trang-a.jpg",
+        "w": 935,
+        "h": 375
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Cậu bé nhà thám hiểm",
+      "en": "The little explorer"
+    },
+    "body": {
+      "vi": "Bộ đồ thám hiểm của cậu bé: mũ xanh, ống nhòm đeo trước ngực, quần lửng và giày cao cổ. Nét chì chốt dáng dang tay cười tít mắt, bản màu giữ nguyên dáng ấy.",
+      "en": "The boy's explorer outfit: a green hat, binoculars on his chest, shorts and lace-up boots. The pencil drawing settles the pose, arms wide and eyes shut with laughter, and the colour version keeps it."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/cau-be-tham-hiem.jpg",
+        "w": 666,
+        "h": 425
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Mỗi chữ cái một khung cảnh",
+      "en": "A scene for every letter"
+    },
+    "body": {
+      "vi": "Cả cuốn được phác bằng nét chì trước khi lên màu: cá sấu bước ra từ thang máy thư viện, chú gấu ở hội chợ, cá trê ngồi xem ti vi dưới nước, chú khỉ cưỡi lừa ở miền Viễn Tây.",
+      "en": "The whole book was drawn in pencil before colour: an alligator stepping out of the library lift, a bear at the fair, a catfish watching TV underwater, a monkey riding a donkey in the Wild West."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/phac-thao-a.jpg",
+        "w": 1271,
+        "h": 444
+      },
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/phac-thao-b.jpg",
+        "w": 1271,
+        "h": 443
+      },
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/phac-thao-c.jpg",
+        "w": 1271,
+        "h": 440
+      },
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/phac-thao-m.jpg",
+        "w": 1271,
+        "h": 440
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Thư viện nắng vàng của cá sấu, hội chợ lúc hoàng hôn của gấu, bãi biển nơi bạch tuộc Octavius vẽ tranh, và căn phòng rèm tím nơi ngựa vằn Deebra xem bói bằng quả cầu pha lê.",
+      "en": "The alligator's sunny library, the bear's fair at sunset, the beach where Octavius the octopus paints, and the purple-curtained room where Deebra the zebra tells fortunes with her crystal ball."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a0ee175d-07d7-4f85-8f62-bbb6275b4e0d.jpg",
+        "w": 1400,
+        "h": 496
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/143e523a-bae3-4b39-abff-d2e1b11b5cdb.jpg",
+        "w": 1400,
+        "h": 496
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/82d18ed4-6ff3-4511-a053-8a088f2aa20f.jpg",
+        "w": 1400,
+        "h": 496
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a8db2f62-94b9-4193-91b5-3740482160f5.jpg",
+        "w": 1400,
+        "h": 496
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang A và trang O dựng thử thành sách: chữ cái lớn và lời văn nằm ở trang trái, tranh trải hết cả trang đôi.",
+      "en": "Pages A and O mocked up as a book: the big letter and the text sit on the left-hand page, with the picture running across the whole spread."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/sach-trang-a.jpg",
+        "w": 935,
+        "h": 375
+      },
+      {
+        "src": "/case-studies/an-abcs-adventure-in-animalia-city/sach-trang-o.jpg",
+        "w": 930,
+        "h": 372
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

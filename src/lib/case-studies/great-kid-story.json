@@ -1,0 +1,204 @@
+{
+  "slug": "great-kid-story",
+  "projectId": "20123543-eddd-4700-925b-e42116ebb415",
+  "title": "Great Kid Story",
+  "category": "Sách tranh",
+  "seoTitle": "Great Kid Story – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Great Kid Story: hai chị em Becky và Janet, storyboard 17 trang đôi, các bước lên màu, tranh màu và mock-up sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô em Becky hiếu động, mê leo trèo; chị Janet hiền lành, thích đọc sách. Hai chị em cùng nhau khám phá cây gia phả, và Funti vẽ nhân vật, storyboard, tranh màu cùng bìa sách.",
+    "en": "Little Becky is lively and loves to climb; her big sister Janet is gentle and loves to read. Together they discover their family tree, and Funti drew the characters, the storyboard, the colour pages and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "17 trang đôi",
+        "en": "17 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2b82f65c-c76c-4603-9669-230da844165a.jpg",
+    "w": 1400,
+    "h": 1400
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8b6ba9de-51ae-4f2d-9bb1-d9d33994b70e.jpg",
+    "w": 1400,
+    "h": 700
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/great-kid-story/becky.jpg",
+        "w": 1400,
+        "h": 918
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "/case-studies/great-kid-story/storyboard.jpg",
+        "w": 1342,
+        "h": 1507
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/great-kid-story/cac-buoc-mau.jpg",
+        "w": 1001,
+        "h": 754
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8b6ba9de-51ae-4f2d-9bb1-d9d33994b70e.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/65ee3970-a0bc-40dc-95ab-8f9916e70e1f.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Hai chị em, hai tính cách",
+      "en": "Two sisters, two personalities"
+    },
+    "body": {
+      "vi": "Becky tóc vàng, quần yếm đỏ, lúc nào cũng tươi rói và nghịch ngợm; Janet đeo kính, tóc tết, nhút nhát mà thân thiện. Mỗi bé có một bảng nét phác biểu cảm riêng.",
+      "en": "Becky, with her blonde bunches and red overalls, is cheerful and full of mischief; Janet, with her glasses and plait, is shy but friendly. Each girl has her own sheet of sketched expressions."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/great-kid-story/becky.jpg",
+        "w": 1400,
+        "h": 918
+      },
+      {
+        "src": "/case-studies/great-kid-story/janet.jpg",
+        "w": 1400,
+        "h": 897
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Từ storyboard đến từng lớp màu",
+      "en": "From storyboard to colour"
+    },
+    "body": {
+      "vi": "Cả cuốn được dựng trước thành storyboard 17 trang đôi. Cảnh Becky ngồi cạnh bà được vẽ qua từng bước: nét phác, màu phẳng, đổ bóng, rồi mới hoàn thiện.",
+      "en": "The whole book was first planned as a 17-spread storyboard. The scene of Becky beside her grandma then goes step by step: sketch, flat colour, shading and the finished page."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/great-kid-story/storyboard.jpg",
+        "w": 1342,
+        "h": 1507
+      },
+      {
+        "src": "/case-studies/great-kid-story/cac-buoc-mau.jpg",
+        "w": 1001,
+        "h": 754
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Hai chị em chạy qua khu rừng, ngồi bên cửa sổ xe buýt, và Becky cặm cụi vẽ cây gia phả. Sắc vàng cam ấm áp phủ khắp các trang.",
+      "en": "The sisters race through the woods, sit by a school bus window, and Becky gets busy drawing a family tree. Warm yellows and oranges run through every page."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8b6ba9de-51ae-4f2d-9bb1-d9d33994b70e.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b886a7ed-7302-4557-bc94-2f8167c03c66.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0b9923d7-d521-401f-a3f8-e2f21a563725.jpg",
+        "w": 1400,
+        "h": 1400
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa vẽ hai chị em ngồi trên xe buýt. Bìa trước, bìa sau và một trang đôi bên trong được dựng thử thành cuốn sách hoàn chỉnh.",
+      "en": "The cover shows the two sisters on the bus. The front cover, the back cover and an inside spread, mocked up as a finished book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/65ee3970-a0bc-40dc-95ab-8f9916e70e1f.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/19fbfaa3-bc50-4b55-a1d0-f92e886b000e.jpg",
+        "w": 1400,
+        "h": 933
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

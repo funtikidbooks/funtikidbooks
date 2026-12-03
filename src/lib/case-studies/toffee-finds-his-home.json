@@ -1,0 +1,180 @@
+{
+  "slug": "toffee-finds-his-home",
+  "projectId": "a1a19e4f-87cc-4547-9229-f424e71aff38",
+  "title": "Toffee Finds His Home",
+  "category": "Sách tranh",
+  "seoTitle": "Toffee Finds His Home – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Toffee Finds His Home: phác nhân vật, storyboard 14 trang, 16 trang màu xứ sở bánh kẹo và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Hành trình tìm về nhà của chú gấu nhỏ Toffee, qua xứ sở bánh kẹo với rừng cây kẹo, dòng sông ngọt và ngôi nhà bánh gừng. Funti minh hoạ cả cuốn: nhân vật, storyboard, tranh màu và chữ tựa.",
+    "en": "Little bear Toffee's journey home, through a land of sweets with candy trees, a sugary river and a gingerbread house. Funti illustrated the whole book: the characters, the storyboard, the colour pages and the title lettering."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Trang màu",
+        "en": "Colour pages"
+      },
+      "value": {
+        "vi": "16 trang",
+        "en": "16 pages"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu",
+        "en": "Characters · Storyboard · Colour pages"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c66286f1-0f35-4404-b45d-94fb378597d5.jpg",
+    "w": 2560,
+    "h": 1586
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c66286f1-0f35-4404-b45d-94fb378597d5.jpg",
+    "w": 2560,
+    "h": 1586
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e43f00be-85f8-478f-8e5b-2c80ebf7ceca.jpg",
+        "w": 2560,
+        "h": 1585
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fd75ee34-1304-46db-8189-04549c85d30f.jpg",
+        "w": 2560,
+        "h": 1603
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e7a6ef5c-7d9b-441a-adad-b4b645de710d.jpg",
+        "w": 2560,
+        "h": 1601
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "final",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c66286f1-0f35-4404-b45d-94fb378597d5.jpg",
+        "w": 2560,
+        "h": 1586
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Gia đình gấu và tiên kẹo",
+      "en": "The bear family and candy fairies"
+    },
+    "body": {
+      "vi": "Mẹ đeo tạp dề xách giỏ, bố đeo kính quàng khăn, Toffee mặc quần yếm thắt nơ: cả nhà được phác bằng bút chì trước khi vào trang. Bên cạnh là ba nàng tiên nhỏ cầm đũa phép bằng kẹo.",
+      "en": "Mum in her apron with a basket, Dad in glasses and a scarf, Toffee in dungarees and a bow tie, all sketched in pencil before any page. Beside them, three little fairies with sweet-shaped wands."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e43f00be-85f8-478f-8e5b-2c80ebf7ceca.jpg",
+        "w": 2560,
+        "h": 1585
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 14 trang",
+      "en": "A 14-page storyboard"
+    },
+    "body": {
+      "vi": "Cả cuốn được phác bằng nét chì thành 14 trang trước khi lên màu: căn bếp, buổi dã ngoại, xứ sở bánh kẹo và ngày Toffee về nhà.",
+      "en": "The whole book was planned in pencil as 14 pages before any colour: the kitchen, a picnic, the land of sweets and Toffee coming home."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fd75ee34-1304-46db-8189-04549c85d30f.jpg",
+        "w": 2560,
+        "h": 1603
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang màu hoàn chỉnh",
+      "en": "The finished colour pages"
+    },
+    "body": {
+      "vi": "Mười sáu trang màu tươi như kẹo, bày trên mặt bàn gỗ cùng bánh ngọt: căn bếp ấm áp, dòng sông ngọt, rừng cây kẹo và vòng tay của bố mẹ.",
+      "en": "Sixteen candy-bright pages laid out on a wooden table among pastries: a warm kitchen, a sugary river, candy trees and a hug from Mum and Dad."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e7a6ef5c-7d9b-441a-adad-b4b645de710d.jpg",
+        "w": 2560,
+        "h": 1601
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9d3c50e6-d054-46be-80e9-e163972db05d.jpg",
+        "w": 2560,
+        "h": 1600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bb6b9f8a-9074-401b-93bf-cfc50bbc3527.jpg",
+        "w": 2560,
+        "h": 1600
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Các trang được dựng thử thành cuốn sách: trang đôi dòng sông và rừng cây kẹo mở trên tay, ngôi nhà bánh gừng trên một trang đang lật.",
+      "en": "The pages mocked up as a real book: the river and candy-forest spread held open, and the gingerbread house on a turning page."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1be2058f-211b-4a46-81db-5928c1be8666.jpg",
+        "w": 2560,
+        "h": 1596
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

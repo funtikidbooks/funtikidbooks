@@ -1,0 +1,96 @@
+{
+  "slug": "christmas-concept-art",
+  "projectId": "5c4535cf-a6af-4bc5-b9c8-126d83d420e3",
+  "title": "Christmas Concept Art",
+  "category": "Character Design",
+  "seoTitle": "Christmas Concept Art – thiết kế nhân vật",
+  "seoDescription": "Funti Kidbooks Studio thiết kế nhân vật và bối cảnh Giáng sinh: hai bạn nhỏ, chú chó, ông già Noel, từ nét chì đến tranh màu và cận cảnh từng nhân vật.",
+  "kicker": {
+    "vi": "THIẾT KẾ NHÂN VẬT",
+    "en": "CHARACTER DESIGN"
+  },
+  "lede": {
+    "vi": "Đêm Giáng sinh, hai bạn nhỏ trên cầu thang tròn mắt nhìn ông già Noel đứng ở cửa ngắm chiếc bánh quy, cạnh đó là chú chó to lông xù. Funti thiết kế nhân vật và bối cảnh, từ nét chì đến tranh màu.",
+    "en": "On Christmas Eve, two children on the stairs stare wide-eyed at Santa in the doorway, admiring a cookie, with a big shaggy dog beside them. Funti designed the characters and the scene, from pencil to colour."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Nhân vật và bối cảnh",
+        "en": "Characters and scene"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Hai bạn nhỏ · Chú chó · Ông già Noel",
+        "en": "Two children · A dog · Santa"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Hoàn thiện",
+        "en": "Sketch · Colour · Final art"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/81c3d79e-44d8-472f-bc93-1b6f872928c8.jpg",
+    "w": 1400,
+    "h": 1812
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/christmas-concept-art/giang-sinh-chia-se.jpg",
+    "w": 1400,
+    "h": 1050
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến tranh màu",
+      "en": "From pencil to colour"
+    },
+    "body": {
+      "vi": "Bản phác chì đã có đủ cầu thang, cánh cửa và bốn nhân vật; bản màu giữ nguyên bố cục, thêm ánh đèn ấm từ căn phòng có cây thông. Kéo thanh trượt để so.",
+      "en": "The pencil sketch already holds the stairs, the door and all four characters; the colour keeps the layout and adds the warm light from the room with the tree. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/christmas-concept-art/giang-sinh-phac.jpg",
+      "w": 529,
+      "h": 680
+    },
+    "color": {
+      "src": "/case-studies/christmas-concept-art/giang-sinh-mau.jpg",
+      "w": 529,
+      "h": 680
+    },
+    "maxWidth": 741
+  },
+  "details": {
+    "title": {
+      "vi": "Bốn nhân vật cận cảnh",
+      "en": "The four characters up close"
+    },
+    "body": {
+      "vi": "Cô bé đưa tay lên môi, cậu bé há hốc miệng, chú chó lông nâu trắng và ông già Noel râu dài ngắm chiếc bánh quy: mỗi nhân vật một vẻ mặt riêng.",
+      "en": "The girl with a hand to her lips, the boy open-mouthed, the brown-and-white dog and long-bearded Santa eyeing his cookie: each with a face of their own."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a531b9a1-d9a9-4902-b4e7-cb39c0c9693a.png",
+      "w": 1400,
+      "h": 1297
+    }
+  },
+  "updated": "2026-12-03"
+}

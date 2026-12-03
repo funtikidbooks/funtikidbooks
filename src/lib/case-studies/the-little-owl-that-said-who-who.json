@@ -1,0 +1,210 @@
+{
+  "slug": "the-little-owl-that-said-who-who",
+  "projectId": "00957478-d344-43e7-9015-286da7caa391",
+  "title": "The Little Owl That Said “Who Who”",
+  "category": "Sách tranh",
+  "seoTitle": "The Little Owl That Said “Who Who” – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Little Owl That Said “Who Who”: bốn kiểu cú con, ba phương án bìa, phác thảo, tranh màu và mock-up sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cú con đi tìm bố mẹ, gặp ai trong rừng cũng hỏi “Bố tớ đâu? Mẹ tớ đâu? Who who!?” Funti thiết kế nhân vật, thử ba phương án bìa, rồi phác thảo và lên màu từng trang.",
+    "en": "A little owl searches the forest for her mama and dada, asking everyone she meets: “Who’s my Dada? Who’s my Mama? Who who!?” Funti designed the characters, tried three covers, then sketched and painted the pages."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phương án",
+        "en": "Options"
+      },
+      "value": {
+        "vi": "4 kiểu cú con · 3 bìa sách",
+        "en": "4 owl designs · 3 covers"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Bìa · Phác thảo · Màu",
+        "en": "Characters · Cover · Sketches · Colour"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/the-little-owl-that-said-who-who/bia-truoc.jpg",
+    "w": 435,
+    "h": 442
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "/case-studies/the-little-owl-that-said-who-who/share-ech.jpg",
+    "w": 1170,
+    "h": 560
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/the-little-owl-that-said-who-who/cu-phac.jpg",
+        "w": 680,
+        "h": 800
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/the-little-owl-that-said-who-who/bia-phuong-an.jpg",
+        "w": 1215,
+        "h": 410
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/the-little-owl-that-said-who-who/chuot-phac.jpg",
+        "w": 492,
+        "h": 394
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/the-little-owl-that-said-who-who/chuot-mau.jpg",
+        "w": 492,
+        "h": 394
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/the-little-owl-that-said-who-who/sach-mo.jpg",
+        "w": 1010,
+        "h": 730
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Bốn kiểu dáng cho cú con",
+      "en": "Four takes on the owlet"
+    },
+    "body": {
+      "vi": "Cú con được phác bốn kiểu: tròn xoe, mắt to, vẻ mặt ngộ nghĩnh. Kiểu số 3 được chọn để lên màu nâu cam, ngực trắng muốt.",
+      "en": "The owlet was sketched four ways: round, big-eyed and a little goofy. Option 3 was picked and painted a warm orange-brown with a crisp white chest."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-little-owl-that-said-who-who/cu-phac.jpg",
+        "w": 680,
+        "h": 800
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Ba phương án bìa",
+      "en": "Three cover options"
+    },
+    "body": {
+      "vi": "Bìa được thử ba bố cục: cú con bên thân cây, cú con khóc giữa rừng đêm tím và cú con gặp chú chuột. Phương án 2 được chọn làm bìa sách.",
+      "en": "Three layouts were tried for the cover: the owlet in a tree, the owlet in tears in a purple night forest, and the owlet meeting the mouse. Option 2 became the cover."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-little-owl-that-said-who-who/bia-phuong-an.jpg",
+        "w": 1215,
+        "h": 410
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét phác đến màu",
+      "en": "From sketch to colour"
+    },
+    "body": {
+      "vi": "Cú con gặp chú chuột đeo kính nhâm nhi cà phê bên ngôi nhà bí ngô: bản màu giữ đúng bố cục của nét phác. Kéo thanh trượt để so.",
+      "en": "The owlet meets a mouse in glasses sipping his cappuccino by his pumpkin house: the colour page keeps the layout of the sketch. Drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/the-little-owl-that-said-who-who/chuot-phac.jpg",
+      "w": 492,
+      "h": 394
+    },
+    "color": {
+      "src": "/case-studies/the-little-owl-that-said-who-who/chuot-mau.jpg",
+      "w": 492,
+      "h": 394
+    },
+    "maxWidth": 689
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Cú con gặp chú ếch le lưỡi bắt ruồi trên bông sen hồng. Trong khu rừng đêm tím, dơi treo ngược cành, thằn lằn đuôi sọc thè lưỡi và đom đóm lập loè.",
+      "en": "The owlet meets a frog catching a fly from a pink lotus. In the purple night forest, bats hang upside down, a stripy lizard sticks out its tongue and fireflies glow."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b5b1b15c-65ce-4f61-81ae-a7dc9f948139.jpg",
+        "w": 1400,
+        "h": 560
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/90514267-be37-424b-b830-4402d284a9d6.jpg",
+        "w": 1400,
+        "h": 560
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước và bìa sau dựng thử thành cuốn sách bìa cứng, kèm bộ ba bookmark: cú con giữa lá thu, cú con nở ra từ quả trứng và cú con đậu trên cành.",
+      "en": "The front and back covers mocked up as a hardcover book, with a set of three bookmarks: the owlet in autumn leaves, hatching from an egg, and on a branch."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/the-little-owl-that-said-who-who/sach-mo.jpg",
+        "w": 1010,
+        "h": 730
+      },
+      {
+        "src": "/case-studies/the-little-owl-that-said-who-who/bookmark.jpg",
+        "w": 925,
+        "h": 825
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

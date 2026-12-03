@@ -1,0 +1,230 @@
+{
+  "slug": "tiny-mysteries-the-luminous-lane",
+  "projectId": "d7c859e2-cfaf-42f6-9279-3734c9985d39",
+  "title": "Tiny Mysteries: The Luminous Lane",
+  "category": "Sách truyện",
+  "seoTitle": "Tiny Mysteries: The Luminous Lane – minh hoạ sách truyện",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách truyện trinh thám Tiny Mysteries: Little May lạc trong rừng đêm, cừu thám tử, bầy đom đóm, mê cung và trang tô màu.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRUYỆN TRINH THÁM",
+    "en": "MYSTERY STORYBOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Little May lạc trong Rừng Tối, đèn lồng bỗng hết sạch dầu: các bé giúp cô tìm đom đóm soi đường và cùng cừu thám tử lần ra kẻ trộm dầu. Funti vẽ nhân vật, các trang truyện, trang trò chơi và tranh tô màu.",
+    "en": "Little May is lost in the Dark Forest and her lantern has run out of oil: children help her find fireflies to light the way and join a detective sheep to track down the oil thief. Funti drew the characters, story pages, puzzles and a colouring page."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách truyện trinh thám",
+        "en": "Mystery storybook illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Thử màu",
+        "en": "Colour tries"
+      },
+      "value": {
+        "vi": "3 phương án cho Little May",
+        "en": "3 options for Little May"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Trang sách · Tranh tô màu",
+        "en": "Characters · Pages · Colouring page"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/tiny-mysteries-the-luminous-lane/rung-dem.jpg",
+    "w": 1246,
+    "h": 789
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/tiny-mysteries-the-luminous-lane/rung-dem.jpg",
+    "w": 1246,
+    "h": 789
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách truyện, bốn bước",
+    "en": "One storybook, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6840ee6c-371f-40fb-b6ba-cd26bd7303d8.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a96d6310-fe36-463c-bfac-7035a79c74f8.jpg",
+        "w": 1200,
+        "h": 1563
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/11642601-89d6-4e3e-9841-edd115c8e8f6.jpg",
+        "w": 1400,
+        "h": 1082
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8f766aba-b88b-442d-b15c-20794768a0d2.jpg",
+        "w": 1400,
+        "h": 1167
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Little May và bầy đom đóm",
+      "en": "Little May and the fireflies"
+    },
+    "body": {
+      "vi": "Little May tóc đen, váy cam, đội vòng lá có tổ chim, trong tổ là chú chim xanh đội mũ ngủ. Tám chú đom đóm đánh số từ 1 đến 8, mỗi chú một dáng: ngủ dưới cây nấm, che ô bông hoa, nhào lộn giữa trời.",
+      "en": "Little May has black hair, an orange dress and a leafy crown with a nest, where a blue bird sleeps in a nightcap. Eight numbered fireflies each strike a pose: asleep under a mushroom, under a flower umbrella, looping the loop."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/480e6e65-3397-49de-b08c-7330acf20552.png",
+        "w": 1200,
+        "h": 1563
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c2250a7d-9c92-4670-8a18-6ffa53b12f6b.jpg",
+        "w": 1400,
+        "h": 1082
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác thảo và thử màu",
+      "en": "Sketches and colour tries"
+    },
+    "body": {
+      "vi": "Little May được phác nhiều lượt: vòng hoa trên tóc, rồi thêm tổ chim, giỏ xách, chú chim xanh đội mũ ngủ. Rồi thử màu tóc hồng váy hồng, tóc đen váy hồng, trước khi chốt váy cam.",
+      "en": "Little May was sketched again and again: a flower crown, then a nest, a basket and a blue bird in a nightcap. Then came colour tries, pink hair with a pink dress, black hair with a pink dress, before the orange dress won."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6840ee6c-371f-40fb-b6ba-cd26bd7303d8.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/eea9b7fa-4f3e-4c91-8f86-819270e23c21.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/287baaad-6c2a-49b7-a891-e138d4387709.jpg",
+        "w": 1400,
+        "h": 990
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3f03328f-b21e-4cfb-a65f-f4a3bbaa5ba4.jpg",
+        "w": 1200,
+        "h": 1403
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b5c549e3-bc14-4545-a633-36959d700129.jpg",
+        "w": 1200,
+        "h": 1563
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a96d6310-fe36-463c-bfac-7035a79c74f8.jpg",
+        "w": 1200,
+        "h": 1563
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Lần theo dấu vết",
+      "en": "Following the clues"
+    },
+    "body": {
+      "vi": "Cừu thám tử soi kính lúp vào vệt dầu loang, tìm ra dấu vân tay trên đèn lồng, rồi Little May về nhà ngủ ngon. Kèm theo là trang mê cung tìm đường và một trang tô màu.",
+      "en": "The detective sheep studies the oil spill through a magnifying glass and finds a fingerprint on the lantern, then Little May is home, fast asleep. A maze page and a colouring page come with it."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/97f4c877-8dd3-4d4b-9f88-8a2b4800dc90.jpg",
+        "w": 1400,
+        "h": 1082
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3c01705b-9f5d-46ff-97a3-9fea8642762c.jpg",
+        "w": 1400,
+        "h": 1082
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/11642601-89d6-4e3e-9841-edd115c8e8f6.jpg",
+        "w": 1400,
+        "h": 1082
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3b470541-a437-4d02-a41b-f3ea1da72d53.jpg",
+        "w": 1400,
+        "h": 1082
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cddbcb7c-1bae-4561-80a0-7a6f156c889c.jpg",
+        "w": 1400,
+        "h": 1082
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Hộp truyện và sách in",
+      "en": "The box and the book"
+    },
+    "body": {
+      "vi": "Chiếc hộp trắng in logo Tiny Mysteries, quanh là Little May, cừu thám tử và đom đóm; cuốn sách trên tay một bé, và trang tô màu in ra cho các bạn nhỏ tô.",
+      "en": "A white box printed with the Tiny Mysteries logo, with Little May, the detective sheep and a firefly around it; the book in a child's hands; and the colouring page printed out for children to colour."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8f766aba-b88b-442d-b15c-20794768a0d2.jpg",
+        "w": 1400,
+        "h": 1167
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/899d2935-bdf0-4887-ae59-7e97f9b16939.jpg",
+        "w": 1400,
+        "h": 934
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/021c2158-afe5-4f1f-8d35-20d8d40fb3bc.jpg",
+        "w": 1400,
+        "h": 966
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

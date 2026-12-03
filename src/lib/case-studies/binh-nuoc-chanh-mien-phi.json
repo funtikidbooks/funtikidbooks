@@ -1,0 +1,149 @@
+{
+  "slug": "binh-nuoc-chanh-mien-phi",
+  "projectId": "74d5daeb-68e6-4bf9-827b-319181031189",
+  "title": "Bình Nước Chanh Miễn Phí",
+  "category": "Sách truyện",
+  "seoTitle": "Bình Nước Chanh Miễn Phí – minh hoạ truyện thiếu nhi",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ truyện thiếu nhi Bình Nước Chanh Miễn Phí, tập 1: bìa sách, 11 trang đôi màu ở nông trại và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ TRUYỆN THIẾU NHI",
+    "en": "CHILDREN'S STORY ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Gà mẹ và gà con hái chanh, pha một bình nước chanh rồi bày bàn mời mọi người uống miễn phí. Funti vẽ bìa và 11 trang đôi màu cho tập 1 của bộ truyện.",
+    "en": "A mother hen and her chick pick lemons, make a jug of lemonade and set up a table where anyone can drink for free. Funti painted the cover and 11 colour spreads for part 1 of the series."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ truyện thiếu nhi",
+        "en": "Children's story illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ truyện",
+        "en": "Series"
+      },
+      "value": {
+        "vi": "Tập 1",
+        "en": "Part 1"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Bìa · 11 trang đôi màu",
+        "en": "Cover · 11 colour spreads"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/binh-nuoc-chanh-mien-phi/binh-nuoc-chanh-bia.jpg",
+    "w": 700,
+    "h": 700
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ed967126-e8b8-444c-b7ba-b10f27761438.jpeg",
+    "w": 1400,
+    "h": 700
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Gà mẹ hái chanh, pha nước rồi bày bàn dưới gốc chanh. Bò, heo và ếch đi ngang, chiếc bình trên bàn chỉ còn là một đường nét đứt, và gà con ngồi viết bên khung cửa sổ.",
+      "en": "Mother hen picks lemons, makes the lemonade and sets up a table under the lemon tree. The cow, pig and frog pass by, the jug on the table is left as a dashed outline, and the chick sits writing at the window."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/14933187-19af-4e47-956d-ee74ec89a3f2.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ecdaaf21-0b70-4cb8-8ae1-960bd58ca39d.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/97320d25-72f4-4301-8f78-94feb5c409a8.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/725f45d4-807e-4f41-919b-db7357b923f8.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/46b523f7-4e65-4a19-9541-a9ef7530fd57.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bc2de51d-6e08-450e-8723-25228c29d801.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/80df77ea-261a-432b-a917-d17e5d3321e3.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7c8d73ee-184f-4ed1-8701-802b6de21341.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/fe2de5cc-9463-479c-81c9-1086737ad351.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/551a55b9-b2bf-47a0-bcc3-5e95c5796ffb.jpeg",
+        "w": 1200,
+        "h": 600
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d58eb630-e584-4bd4-8d11-c69d3114bc89.jpeg",
+        "w": 1200,
+        "h": 600
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Dựng thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang đôi bò, heo và ếch đi ngang bàn nước chanh, dựng thử trong cuốn sách mở. Bìa trải phẳng cả hai mặt; bìa sau giới thiệu ba cuốn cùng bộ Truyện đọc trước giờ ngủ.",
+      "en": "The spread with the cow, pig and frog passing the lemonade table, mocked up as an open book. The full cover laid flat, front and back; the back shows three titles from the same Bedtime Stories set."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/391661de-86d0-47f8-b319-0d44678cf5f9.jpg",
+        "w": 1400,
+        "h": 934
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ed967126-e8b8-444c-b7ba-b10f27761438.jpeg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

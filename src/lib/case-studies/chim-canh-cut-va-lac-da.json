@@ -1,0 +1,114 @@
+{
+  "slug": "chim-canh-cut-va-lac-da",
+  "projectId": "82e895ca-7635-4806-887c-64c25d9c08fb",
+  "title": "Truyện Làm Giàu Của Chim Cánh Cụt và Lạc Đà",
+  "category": "Sách truyện",
+  "seoTitle": "Chim Cánh Cụt và Lạc Đà – minh hoạ truyện thiếu nhi",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ truyện thiếu nhi Chim Cánh Cụt và Lạc Đà, tập 2: sáu trang đôi màu giữa sa mạc và vùng băng, cùng sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ TRUYỆN THIẾU NHI",
+    "en": "CHILDREN'S STORY ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Chim cánh cụt mở quầy siro mát giữa sa mạc nắng gắt, còn lạc đà chở hàng áo len lên tận vùng băng. Funti vẽ sáu trang đôi màu cho tập 2 của bộ truyện.",
+    "en": "The penguin opens a cold syrup stand in the scorching desert, while the camel hauls a load of knitted sweaters all the way to the ice. Funti painted six colour spreads for part 2 of the series."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ truyện thiếu nhi",
+        "en": "Children's story illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bộ truyện",
+        "en": "Series"
+      },
+      "value": {
+        "vi": "Tập 2",
+        "en": "Part 2"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "6 trang đôi màu",
+        "en": "6 colour spreads"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9844afa1-a126-4d25-975d-31a64c410ca7.jpeg",
+    "w": 1400,
+    "h": 700
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9844afa1-a126-4d25-975d-31a64c410ca7.jpeg",
+    "w": 1400,
+    "h": 700
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Thú sa mạc xếp hàng trước quầy siro, chim cánh cụt lăn trên đống tiền, lạc đà mơ những túi tiền, mang áo len đến vùng băng, rồi còng lưng chở hàng qua sa mạc.",
+      "en": "Desert animals queue at the syrup stand, the penguin rolls in a pile of money, the camel dreams of money bags, brings sweaters to the ice, then trudges across the desert under a load of boxes."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/8e59332d-ed32-48ef-b26b-482fa888b518.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/06e14124-eaa6-4377-9b54-9e6861a44c07.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/de439d38-5e4f-42fd-ad12-822a7bb591d1.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1b10b70c-3d44-4069-b8d1-eb4b6d97b849.jpeg",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/147385f7-1e8c-4348-a27d-10113e492b6b.jpeg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Dựng thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Trang đôi ở vùng băng, chim cánh cụt cầm quạt nhỏ và lạc đà khoe áo len, dựng thử trong cuốn sách mở.",
+      "en": "The spread on the ice, a penguin with a little hand fan and the camel holding up a sweater, mocked up as an open book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6e5a4852-bb7d-4253-a157-a77439819b81.jpg",
+        "w": 1400,
+        "h": 934
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

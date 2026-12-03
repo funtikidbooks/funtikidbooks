@@ -1,0 +1,185 @@
+{
+  "slug": "thank-god-im-a-little-girl",
+  "projectId": "8a63f10f-68c6-4a32-8ea0-0d6e36dd2b60",
+  "title": "Thank God, I'm a Little Girl",
+  "category": "Sách tranh",
+  "seoTitle": "Thank God, I'm a Little Girl – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Thank God, I'm a Little Girl: thiết kế nhân vật, storyboard 13 trang đôi, tranh màu và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Một cô bé tóc nâu kể về những điều mình yêu: ôm bà giữa vườn hoa, tự làm thiệp sinh nhật, đọc truyện cho em, cầu nguyện trước giờ đi ngủ. Funti vẽ từ nhân vật, storyboard đến tranh màu và bìa sách.",
+    "en": "A brown-haired girl shares the things she loves: hugging her grandma among the flowers, making birthday cards, reading to her baby brother, saying her prayers at bedtime. Funti drew the characters, storyboard, colour spreads and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "13 trang đôi",
+        "en": "13 spreads"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/40d7d763-b562-4cb2-8c98-a357c91e7bdf.jpg",
+    "w": 1400,
+    "h": 906
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/152a8c06-7744-401e-940c-3ef8e64ff2ff.jpg",
+    "w": 1400,
+    "h": 875
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6c1c05bf-f59b-49de-9f75-fcce318c1c58.jpg",
+        "w": 1400,
+        "h": 875
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b808e88b-9401-452d-bb57-87ecd1ba86e7.jpg",
+        "w": 1400,
+        "h": 1158
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/dfebf1f0-ee6e-4607-92f2-f6a661d629bd.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/152a8c06-7744-401e-940c-3ef8e64ff2ff.jpg",
+        "w": 1400,
+        "h": 875
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Năm nhân vật, một nét chì",
+      "en": "Five characters, one pencil line"
+    },
+    "body": {
+      "vi": "Cả nhà được chốt dáng trước khi vào trang: bố đeo kính, mẹ mặc váy, cô bé tóc dài chống nạnh, em bé ngồi bên cuốn sách và bà chống gậy.",
+      "en": "The family was settled before any page: dad in glasses, mum in a dress, the long-haired girl with her hands on her hips, the baby with a book and grandma with her cane."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6c1c05bf-f59b-49de-9f75-fcce318c1c58.jpg",
+        "w": 1400,
+        "h": 875
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 13 trang đôi",
+      "en": "A 13-spread storyboard"
+    },
+    "body": {
+      "vi": "Cả cuốn được dựng trước bằng nét chì, chữ đặt sẵn trên từng trang: từ căn phòng có ngôi nhà búp bê, xích đu, góc bếp đến cô bé ngồi trên bậc thềm cùng chú cún.",
+      "en": "The whole book was planned first in pencil, with the words placed on every page: from a bedroom with a dollhouse, the swings and the kitchen to the girl on the front steps with her puppy."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b808e88b-9401-452d-bb57-87ecd1ba86e7.jpg",
+        "w": 1400,
+        "h": 1158
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Những trang đôi hoàn chỉnh",
+      "en": "The finished spreads"
+    },
+    "body": {
+      "vi": "Màu vẽ số mềm như màu nước, hồng ấm cho ban ngày, xanh thẫm cho giờ cầu nguyện: cô bé vẽ thiệp, đọc truyện cho em, được Chúa nâng trong lòng bàn tay.",
+      "en": "Soft digital colour with a watercolour feel, warm pink by day and deep blue at prayer time: drawing a card, reading to her brother, held up in Jesus' hands."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/13e333ed-09a4-4583-814f-421e0eeb58cf.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/4e1754be-ed37-4935-ae5f-5e51a40ad64e.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/dfebf1f0-ee6e-4607-92f2-f6a661d629bd.jpg",
+        "w": 1400,
+        "h": 906
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9f01bfe0-2660-46d2-be82-9e48c4754311.jpg",
+        "w": 1400,
+        "h": 906
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa hồng có cô bé nằm giữa mây và đồ chơi, dựng thử thành sách; bên cạnh là tên sách và cô bé váy vàng nhảy múa cùng gấu bông.",
+      "en": "The pink cover, with the girl on a cloud among her toys, mocked up as a book, next to the title and the girl in a yellow dress dancing with her teddy bear."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/152a8c06-7744-401e-940c-3ef8e64ff2ff.jpg",
+        "w": 1400,
+        "h": 875
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

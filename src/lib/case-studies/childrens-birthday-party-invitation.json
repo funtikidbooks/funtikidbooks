@@ -1,0 +1,151 @@
+{
+  "slug": "childrens-birthday-party-invitation",
+  "projectId": "ce405a23-6cd8-4b01-842f-b431c566935b",
+  "title": "Children's Birthday Party Invitation",
+  "category": "Product & Merch",
+  "seoTitle": "Children's Birthday Party Invitation – minh hoạ thiệp sinh nhật",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ thiệp mời sinh nhật cho bé: ba bản phác, các bước lên màu, thiệp hoàn chỉnh dựng trên hộp quà và phông nền tiệc.",
+  "kicker": {
+    "vi": "MINH HOẠ THIỆP MỜI SINH NHẬT",
+    "en": "BIRTHDAY INVITATION ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Thiệp mời sinh nhật cho một cậu bé: cậu chắp tay bên chiếc bánh kem, quanh là voi, sư tử, chim toucan và thỏ trắng giữa rừng xanh. Funti vẽ từ bản phác đến tấm thiệp hoàn chỉnh và phông nền tiệc.",
+    "en": "A birthday party invitation for a little boy: he clasps his hands over his cake, with an elephant, a lion, a toucan and a white bunny around him in a green jungle. Funti took it from sketch to finished card and party backdrop."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Thiệp mời sinh nhật",
+        "en": "Birthday invitation"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phác thử",
+        "en": "Sketches"
+      },
+      "value": {
+        "vi": "3 phương án",
+        "en": "3 options"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Thiệp · Phông nền",
+        "en": "Sketch · Colour · Invitation · Backdrop"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/da83f9fc-ceef-4807-a8ae-857b9294ce61.jpg",
+    "w": 1400,
+    "h": 824
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/da83f9fc-ceef-4807-a8ae-857b9294ce61.jpg",
+    "w": 1400,
+    "h": 824
+  },
+  "journeyTitle": {
+    "vi": "Một tấm thiệp, bốn bước",
+    "en": "One invitation, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/childrens-birthday-party-invitation/phac-thao-3-phuong-an.jpg",
+        "w": 1400,
+        "h": 1050
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/childrens-birthday-party-invitation/len-mau-tung-buoc.jpg",
+        "w": 1400,
+        "h": 1199
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "final",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/da83f9fc-ceef-4807-a8ae-857b9294ce61.jpg",
+        "w": 1400,
+        "h": 824
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "/case-studies/childrens-birthday-party-invitation/thiep-hop-qua.jpg",
+        "w": 1400,
+        "h": 1360
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Ba bản phác, rồi lên màu",
+      "en": "Three sketches, then colour"
+    },
+    "body": {
+      "vi": "Thiệp được phác ba phương án, mỗi bản một cách đặt cậu bé và các bạn thú. Bản nét cuối được lên màu qua từng bước, từ mảng màu phẳng đến lúc đủ chi tiết.",
+      "en": "The invitation was sketched three ways, each placing the boy and his animal friends differently. The final line art was then coloured step by step, from flat colour to full detail."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/childrens-birthday-party-invitation/phac-thao-3-phuong-an.jpg",
+        "w": 1400,
+        "h": 1050
+      },
+      {
+        "src": "/case-studies/childrens-birthday-party-invitation/len-mau-tung-buoc.jpg",
+        "w": 1400,
+        "h": 1199
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thiệp in và phông nền",
+      "en": "Printed card and backdrop"
+    },
+    "body": {
+      "vi": "Thiệp hoàn chỉnh dựng thử trên hộp quà và trên giá gỗ, cùng phông nền tiệc in tranh rừng xanh.",
+      "en": "The finished invitation mocked up on a gift box and on a wooden stand, with the jungle picture as a party backdrop."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/childrens-birthday-party-invitation/thiep-hop-qua.jpg",
+        "w": 1400,
+        "h": 1360
+      },
+      {
+        "src": "/case-studies/childrens-birthday-party-invitation/thiep-ke-go.jpg",
+        "w": 1400,
+        "h": 1400
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/caa08f55-1096-4151-8c20-7e8826bea226.jpg",
+        "w": 1400,
+        "h": 1400
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

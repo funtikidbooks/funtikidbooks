@@ -1,0 +1,161 @@
+{
+  "slug": "back-to-phonics",
+  "projectId": "5625001c-5746-4198-b1e8-a6c19578a489",
+  "title": "Back to Phonics",
+  "category": "Sách giáo dục",
+  "seoTitle": "Back to Phonics – thiết kế bìa sách học phát âm",
+  "seoDescription": "Funti Kidbooks Studio thiết kế bìa sách học phát âm Back to Phonics: ba bản phác, hai phương án màu, chữ bìa, bìa trước, bìa sau và mock-up sách.",
+  "kicker": {
+    "vi": "THIẾT KẾ BÌA SÁCH HỌC PHÁT ÂM",
+    "en": "PHONICS BOOK COVER DESIGN"
+  },
+  "lede": {
+    "vi": "Bìa cho một cuốn sách học phát âm tiếng Anh: đoàn tàu, ô tô, chú chim xanh và đám mây quây quanh cuốn sách mở toả sáng, mỗi thứ kèm chữ tách theo âm. Funti vẽ từ bản phác, màu, chữ bìa đến bìa sau.",
+    "en": "A cover for an English phonics workbook: a train, a car, a bluebird and a cloud gather around a glowing open book, each labelled with its word split into sounds. Funti drew it from sketch and colour to lettering and back cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Bìa sách học phát âm",
+        "en": "Phonics book cover"
+      }
+    },
+    {
+      "label": {
+        "vi": "Phương án",
+        "en": "Options"
+      },
+      "value": {
+        "vi": "3 bản phác · 2 bản màu",
+        "en": "3 sketches · 2 colourways"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Chữ bìa · Bìa sau",
+        "en": "Sketch · Colour · Lettering · Back cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/back-to-phonics/bia-truoc.jpg",
+    "w": 690,
+    "h": 893
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf461c93-8728-4288-b440-885f7e88c4ba.jpg",
+    "w": 1400,
+    "h": 1000
+  },
+  "journeyTitle": {
+    "vi": "Một bìa sách, bốn bước",
+    "en": "One cover, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/back-to-phonics/ba-ban-phac.jpg",
+        "w": 1110,
+        "h": 515
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/back-to-phonics/hai-ban-mau.jpg",
+        "w": 1110,
+        "h": 1540
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/back-to-phonics/bia-truoc.jpg",
+        "w": 690,
+        "h": 893
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf461c93-8728-4288-b440-885f7e88c4ba.jpg",
+        "w": 1400,
+        "h": 1000
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Ba bản phác, hai bản màu",
+      "en": "Three sketches, two colourways"
+    },
+    "body": {
+      "vi": "Bìa được phác ba phương án, rồi lên màu thử hai bản, đủ cả bìa trước lẫn bìa sau. Sách in đi theo bản màu thứ nhất.",
+      "en": "The cover was sketched three ways, then coloured as two full options, front and back. The printed book follows the first one."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/back-to-phonics/ba-ban-phac.jpg",
+        "w": 1110,
+        "h": 515
+      },
+      {
+        "src": "/case-studies/back-to-phonics/hai-ban-mau.jpg",
+        "w": 1110,
+        "h": 1540
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Chữ tách theo âm",
+      "en": "Words split into sounds"
+    },
+    "body": {
+      "vi": "Ô tô, đoàn tàu, đám mây và chú chim trên bìa, mỗi thứ mang chữ đã tách âm: c•ar, tr•ai•n, cl•ou•d, b•ir•d, đúng tinh thần sách học phát âm.",
+      "en": "The car, the train, the cloud and the bird on the cover each carry their word broken into sounds, c•ar, tr•ai•n, cl•ou•d, b•ir•d, just right for a phonics book."
+    },
+    "pic": {
+      "src": "/case-studies/back-to-phonics/chi-tiet-bia.jpg",
+      "w": 1210,
+      "h": 315
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, gáy và bìa sau dựng thử thành sách bìa cứng; ở bìa sau, năm “trụ cột” của việc đọc bay ra từ cuốn sách mở.",
+      "en": "Front, spine and back mocked up as a hardback; on the back, the five pillars of reading float out of an open book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/bf461c93-8728-4288-b440-885f7e88c4ba.jpg",
+        "w": 1400,
+        "h": 1000
+      },
+      {
+        "src": "/case-studies/back-to-phonics/sach-dung.jpg",
+        "w": 1240,
+        "h": 980
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

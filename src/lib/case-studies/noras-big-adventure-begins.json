@@ -1,0 +1,159 @@
+{
+  "slug": "noras-big-adventure-begins",
+  "projectId": "8e154d19-86a5-47f1-86dc-051178862111",
+  "title": "Nora's Big Adventure Begins",
+  "category": "Sách tranh",
+  "seoTitle": "Nora's Big Adventure Begins – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Nora's Big Adventure Begins: storyboard 8 trang, tranh màu những ngày đầu đời của bé Nora và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Những ngày đầu đời của bé Nora bên bố mẹ: từ lúc còn trong bụng mẹ, ngày chào đời, chú chó Ellie, mẻ bánh quy, phiên chợ đến buổi dã ngoại ngắm thuyền bên sông. Funti minh hoạ cả cuốn: storyboard, tranh màu và bìa sách.",
+    "en": "Baby Nora's first days with her parents: Mum's round tummy, the day she arrives, Ellie the dog, baking cookies, the farmers' market and a picnic watching the boats. Funti illustrated the whole book: storyboard, colour pages and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "8 trang",
+        "en": "8 pages"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Storyboard · Tranh màu · Bìa",
+        "en": "Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/noras-big-adventure-begins/nora-chao-doi.jpg",
+    "w": 1400,
+    "h": 1311
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/134323d0-a1e7-47b5-a229-98e7eed661fe.jpg",
+    "w": 1400,
+    "h": 1000
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "/case-studies/noras-big-adventure-begins/nora-storyboard.jpg",
+        "w": 1262,
+        "h": 794
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/feaba08b-7571-4af2-accc-d610b00947d8.jpg",
+        "w": 1400,
+        "h": 1750
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/134323d0-a1e7-47b5-a229-98e7eed661fe.jpg",
+        "w": 1400,
+        "h": 1000
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 8 trang",
+      "en": "An 8-page storyboard"
+    },
+    "body": {
+      "vi": "Câu chuyện được phác chì thành 8 trang, chữ đặt sẵn trên từng trang: từ lúc mẹ mang bầu, ngày Nora chào đời, đến lời chúc mừng Ngày của Mẹ ở trang cuối.",
+      "en": "The story sketched in pencil as 8 pages, with the text already in place: from Mum's round tummy and the day Nora arrives to a Happy Mother's Day on the last page."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/noras-big-adventure-begins/nora-storyboard.jpg",
+        "w": 1262,
+        "h": 794
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Ba trang màu theo thứ tự trong sách: cả nhà làm bánh quy trong bếp, mẹ đẩy xe đưa Nora đi chợ, rồi bố mẹ dắt bé chập chững dạo phố cùng chó Ellie.",
+      "en": "Three colour pages in book order: baking cookies in the kitchen, Mum pushing Nora's stroller through the market, then Nora toddling down the street between her parents, with Ellie the dog."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/feaba08b-7571-4af2-accc-d610b00947d8.jpg",
+        "w": 1400,
+        "h": 1750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ea9623f2-55b7-4273-b96d-9031bd9c2148.jpg",
+        "w": 1400,
+        "h": 1750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7f7a0d7a-b2bd-425a-a781-efd1fc9af195.jpg",
+        "w": 1400,
+        "h": 1750
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa và các trang dựng thử thành sách: trên bìa là cả nhà cùng chiếc xe đẩy trước bậc thềm nhà gạch, bên trong là căn bếp, phiên chợ và buổi dã ngoại bên sông.",
+      "en": "The cover and pages mocked up as a book: the family with the stroller by a brick stoop on the cover; inside, the kitchen, the market and the riverside picnic."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/134323d0-a1e7-47b5-a229-98e7eed661fe.jpg",
+        "w": 1400,
+        "h": 1000
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e865196b-5964-493d-bf24-9913aae2ad62.jpg",
+        "w": 1400,
+        "h": 1000
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

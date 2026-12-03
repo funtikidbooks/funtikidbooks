@@ -1,0 +1,185 @@
+{
+  "slug": "the-girl-who-learned-to-fly",
+  "projectId": "4af33563-831a-46da-8d03-367e9cc05744",
+  "title": "The Girl Who Learned to Fly",
+  "category": "Sách tranh",
+  "seoTitle": "The Girl Who Learned to Fly – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Girl Who Learned to Fly: năm nhân vật, storyboard sáu trang đôi, tranh màu và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cô bé Pearl khoác áo choàng tập bay từ chiếc ghế đẩu, ngã kêu “ouch”, rồi bay vút giữa mây cùng rồng Adam và các bạn. Funti vẽ nhân vật, storyboard, các trang màu và bìa sách.",
+    "en": "Pearl ties on a cape and tries to fly off a stool, lands with an “ouch”, and ends up soaring through the clouds with Adam the dragon and friends. Funti drew the characters, the storyboard, the colour pages and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dàn nhân vật",
+        "en": "Cast"
+      },
+      "value": {
+        "vi": "5 nhân vật",
+        "en": "5 characters"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/26a26b61-3d3f-4d2a-966b-0d44afa970b7.png",
+    "w": 1200,
+    "h": 750
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/26a26b61-3d3f-4d2a-966b-0d44afa970b7.png",
+    "w": 1200,
+    "h": 750
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/18dc9444-7274-4ef8-b905-0c850b0cd993.png",
+        "w": 1400,
+        "h": 875
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/55beeb1f-7b86-411e-99d3-6b1ffa1f9ded.png",
+        "w": 1200,
+        "h": 750
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d995052f-d539-4254-9ffd-f2c4c6e897ac.png",
+        "w": 1200,
+        "h": 750
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d70848c9-f74d-4fec-ad43-1fa3926c0afd.png",
+        "w": 1200,
+        "h": 750
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Pearl và các bạn",
+      "en": "Pearl and friends"
+    },
+    "body": {
+      "vi": "Cô bé Pearl tóc cam buộc nơ hồng, rồng Adam đeo kính đi ủng hồng, cô công chúa mặc vest, cô tiên và Chicken Nugget, miếng gà rán khoác áo choàng. Phác bằng nét chì nâu, điểm vài mảng màu.",
+      "en": "Pearl with her orange bob and pink bow, Adam the dragon in glasses and pink boots, a princess in a suit, a fairy, and Chicken Nugget in his cape, drawn in brown pencil with touches of colour."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/18dc9444-7274-4ef8-b905-0c850b0cd993.png",
+        "w": 1400,
+        "h": 875
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard từng trang đôi",
+      "en": "Storyboarding the spreads"
+    },
+    "body": {
+      "vi": "Sáu trang đôi được phác trước bằng nét chì: từ căn phòng đầy đồ chơi, bàn ăn, căn bếp đến cảnh bay giữa mây. Bố cục chốt xong mới lên màu.",
+      "en": "Six spreads were first roughed out in pencil, from the toy-filled bedroom, the dinner table and the kitchen to the flight through the clouds. Colour came once each layout was settled."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/55beeb1f-7b86-411e-99d3-6b1ffa1f9ded.png",
+        "w": 1200,
+        "h": 750
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Pearl khoác áo choàng đứng trên ghế, nhảy xuống kêu “ouch”, ngồi bàn ăn cùng Chicken Nugget rồi lao ra cửa. Một trang được dàn cùng chữ của sách và hai chi tiết phóng to.",
+      "en": "Pearl in her cape on a stool, jumping off with an “ouch”, at the table with Chicken Nugget, then bursting out of the door. One spread is shown with the book's text and two close-ups."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d995052f-d539-4254-9ffd-f2c4c6e897ac.png",
+        "w": 1200,
+        "h": 750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/18df61c5-7ef8-4895-ab4b-2ff9bcbec2e9.png",
+        "w": 1200,
+        "h": 750
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5cec8c33-95ab-4c23-84b7-9c01f9932596.png",
+        "w": 1400,
+        "h": 918
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e61ccf5e-0d03-42b5-a416-649acdedbbce.png",
+        "w": 1200,
+        "h": 750
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa hoàn chỉnh dựng thử thành sách bìa cứng: Pearl chạy ra từ dải màu, quanh là rồng Adam, công chúa, cô tiên và Chicken Nugget, giữa là chữ tựa vẽ riêng.",
+      "en": "The finished cover mocked up as a hardback: Pearl runs out of a swirl of colour, with Adam, the princess, the fairy and Chicken Nugget around a custom-lettered title."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d70848c9-f74d-4fec-ad43-1fa3926c0afd.png",
+        "w": 1200,
+        "h": 750
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

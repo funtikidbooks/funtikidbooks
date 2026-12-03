@@ -1,0 +1,173 @@
+{
+  "slug": "chi-dai-mot-gang-tay",
+  "projectId": "2faac608-3342-4da8-abe9-2c36e808326d",
+  "title": "Chỉ dài một gang tay!",
+  "category": "Sách tranh",
+  "seoTitle": "Chỉ dài một gang tay! – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Chỉ dài một gang tay!: nhân vật anh Núi và em Mây, bìa sách, các trang màu về ruộng bậc thang và mock-up sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "“Từ trên này nhìn xuống, chỉ dài một gang tay!”, anh Núi nói thế, và hai anh em lên đường tới thửa ruộng bậc thang nơi mẹ đang gặt lúa. Funti thiết kế nhân vật, vẽ bìa và các trang màu cho câu chuyện về tình thân.",
+    "en": "“From up here, it’s only a hand’s length!” says Núi, so he and his little sister Mây set off for the rice terrace where Mommy is harvesting. Funti designed the characters and painted the cover and the pages of this story about family love."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Anh Núi, em Mây và mẹ",
+        "en": "Núi, little Mây and Mommy"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Trang màu · Bìa sách",
+        "en": "Characters · Colour pages · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/chi-dai-mot-gang-tay/bia-truoc.jpg",
+    "w": 594,
+    "h": 597
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ef40fd9c-7d11-4da2-8979-ee05e3a4cb14.png",
+    "w": 1400,
+    "h": 987
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, bốn bước",
+    "en": "One picture book, four steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/chi-dai-mot-gang-tay/nhan-vat.jpg",
+        "w": 1276,
+        "h": 1020
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/49a8e7f2-4ae3-4052-9269-371950eb801e.png",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/chi-dai-mot-gang-tay/bia-truoc.jpg",
+        "w": 594,
+        "h": 597
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0635373e-6d2c-4dd2-a6bf-e5a4de3ae3ca.png",
+        "w": 1400,
+        "h": 990
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Anh Núi và em Mây",
+      "en": "Núi and little Mây"
+    },
+    "body": {
+      "vi": "Mỗi bé được phác hai phương án trong trang phục dân tộc, rồi thử màu qua hai cảnh: anh cõng em lội suối và hai anh em ngái ngủ buổi sáng. Kèm theo là chú mèo và bảng màu.",
+      "en": "Each child was sketched two ways in traditional dress, then tried in colour in two scenes: Núi carrying Mây across a stream, and both of them waking up sleepy. A cat and a colour palette come with them."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/chi-dai-mot-gang-tay/nhan-vat.jpg",
+        "w": 1276,
+        "h": 1020
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Gà gáy sáng trên ruộng bậc thang, anh cõng em lội qua dòng suối chảy xiết, rồi cả nhà ngồi ăn khoai nướng bên ruộng lúa chín vàng.",
+      "en": "A rooster crows over the rice terraces at dawn, Núi carries Mây across a rushing stream, and the family shares roasted sweet potatoes beside the golden rice."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a5597ccb-9d4d-4f51-b014-e80742f7ec7d.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/49a8e7f2-4ae3-4052-9269-371950eb801e.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/31994df2-e7cb-48e6-b638-6458d6d4faf6.png",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Ba trang đôi trong sách mở: hai anh em trên con đường mòn, em Mây chơi đu dưới tán cây, và mẹ đang gặt lúa rồi ôm hai con vào lòng.",
+      "en": "Three spreads in an open book: the children on a winding path, Mây on a swing under the trees, and Mommy harvesting rice, then hugging them both."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0635373e-6d2c-4dd2-a6bf-e5a4de3ae3ca.png",
+        "w": 1400,
+        "h": 990
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/7ad30ba6-53f0-4ae9-a24d-1861d2ffc35f.png",
+        "w": 1400,
+        "h": 990
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/6b65dbda-013b-44c5-b3f3-3d21e64790c5.png",
+        "w": 1400,
+        "h": 990
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "gwens-book",
+  "projectId": "d4a87ec4-f549-4ee9-ab62-bf3065be0975",
+  "title": "Gwen's Book",
+  "category": "Sách tranh",
+  "seoTitle": "Gwen's Book – minh hoạ bìa sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ bìa sách tranh Gwen's Book: từ nét phác, ba bước lên màu đến bìa trước, bìa sau và bản dựng thử thành sách.",
+  "kicker": {
+    "vi": "MINH HOẠ BÌA SÁCH TRANH",
+    "en": "PICTURE BOOK COVER ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Bìa cho cuốn sách tranh Gwen's Book: một cô bé tóc nâu xoăn ngồi giữa bãi cỏ xanh, sau lưng là toà nhà gạch đỏ cổ kính. Funti vẽ từ nét phác, lên màu đến bìa hoàn chỉnh.",
+    "en": "A cover for the picture book Gwen's Book: a curly-haired girl sits in tall green grass, an old red-brick building behind her. Funti took it from the first sketch through colour to the finished cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Bìa sách tranh",
+        "en": "Picture book cover"
+      }
+    },
+    {
+      "label": {
+        "vi": "Mặt bìa",
+        "en": "Covers"
+      },
+      "value": {
+        "vi": "Bìa trước và bìa sau",
+        "en": "Front and back"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Bìa sách",
+        "en": "Sketch · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a6848a53-9ac1-4b49-aea0-de4e123a5500.png",
+    "w": 1400,
+    "h": 1120
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efb956e4-74d0-4737-b500-337e611dffaf.png",
+    "w": 1400,
+    "h": 933
+  },
+  "journeyTitle": {
+    "vi": "Một bìa sách, ba bước",
+    "en": "One cover, three steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/gwens-book/gwen-cac-buoc.jpg",
+        "w": 1336,
+        "h": 270
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a6848a53-9ac1-4b49-aea0-de4e123a5500.png",
+        "w": 1400,
+        "h": 1120
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efb956e4-74d0-4737-b500-337e611dffaf.png",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "roughs": {
+    "title": {
+      "vi": "Từ nét phác đến màu",
+      "en": "From sketch to colour"
+    },
+    "body": {
+      "vi": "Phác nhanh cô bé, cái cây và toà nhà, rồi lên màu qua ba bước: đặt những mảng màu lớn trước, sau đó vẽ kỹ dần từng chi tiết.",
+      "en": "A quick sketch of the girl, the tree and the building, then colour in three passes: big blocks of colour first, then the details painted in step by step."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/gwens-book/gwen-cac-buoc.jpg",
+        "w": 1336,
+        "h": 270
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Gương mặt cận cảnh",
+      "en": "Faces up close"
+    },
+    "body": {
+      "vi": "Cận cảnh những gương mặt ở bìa trước, bìa sau và toà nhà gạch đỏ. Nét cọ trên mái tóc, cổ áo và bãi cỏ vẫn còn thấy rõ.",
+      "en": "Close-ups of the faces on the front and back covers, and of the red-brick building. The brushstrokes in the hair, the collars and the grass are still easy to see."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9e9a6f5e-967c-41c9-92a6-1b95aa746f14.png",
+      "w": 1400,
+      "h": 990
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Dựng thử thành sách: bìa trước là cô bé trước toà nhà gạch đỏ, bìa sau là bốn cô gái đứng giữa đồng cỏ.",
+      "en": "Mocked up as a book: the girl and the red-brick building on the front, four girls standing in a meadow on the back."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/efb956e4-74d0-4737-b500-337e611dffaf.png",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/899e5a0e-254f-48d4-a01d-e676be348c96.png",
+        "w": 1400,
+        "h": 980
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

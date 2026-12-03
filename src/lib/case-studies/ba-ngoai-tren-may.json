@@ -1,0 +1,142 @@
+{
+  "slug": "ba-ngoai-tren-may",
+  "projectId": "ca828cdb-ec6e-459f-9628-a967477d06be",
+  "title": "Bà Ngoại Trên Mây",
+  "category": "Sách tranh",
+  "seoTitle": "Bà Ngoại Trên Mây – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Bà Ngoại Trên Mây: bìa sách và các trang đôi kể chuyến từ London về quê ăn Tết, đầy hoa đào và bánh chưng.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Cả nhà từ London bay về quê ăn Tết, và cô bé gặp bà ngoại giữa những đám mây. Funti minh hoạ bìa sách và các trang đôi, với hoa đào, bánh chưng và những giấc mơ nhiều màu.",
+    "en": "A family flies from London back to Vietnam for Tết, and a little girl meets her grandma among the clouds. Funti illustrated the cover and the spreads, with peach blossom, bánh chưng and dreams in every colour."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Bối cảnh",
+        "en": "Setting"
+      },
+      "value": {
+        "vi": "Từ London về quê ăn Tết",
+        "en": "From London to Tết in Vietnam"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Bìa sách · 18 trang đôi",
+        "en": "Cover · 18 spreads"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/94d747a1-05d1-41c8-9a14-c09c5fc2bdc7.jpg",
+    "w": 2363,
+    "h": 1575
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/94d747a1-05d1-41c8-9a14-c09c5fc2bdc7.jpg",
+    "w": 2363,
+    "h": 1575
+  },
+  "details": {
+    "title": {
+      "vi": "Bánh chưng ngày Tết",
+      "en": "Bánh chưng for Tết"
+    },
+    "body": {
+      "vi": "Chiếc bánh chưng bổ đôi lộ nhân đậu xanh, khoanh giò lụa cắt miếng, và cô bé ăn ngon tít mắt. Món ăn ngày Tết được vẽ kỹ như một bức tĩnh vật.",
+      "en": "A bánh chưng cut open to show its mung bean filling, a round of giò lụa cut into wedges, and a girl eating with her eyes squeezed shut. The Tết food is painted as carefully as a still life."
+    },
+    "pic": {
+      "src": "/case-studies/ba-ngoai-tren-may/banh-chung.jpg",
+      "w": 1400,
+      "h": 755
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Mười một trang đôi trong sách: xe buýt đỏ ở London, chuyến bay về nước, chợ hoa Tết ở cổng làng, bà gói bánh chưng và những giấc mơ bên bà trên mây.",
+      "en": "Eleven spreads from the book: a red bus in London, the flight home, the Tết flower market at the village gate, grandma wrapping bánh chưng, and dreams with her up in the clouds."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ca80e5fd-7d95-47d9-adb7-1a2e432c940a.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/e0fb5bf2-1d19-46b5-b4b0-dcb4a63e269b.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/119ff88d-da19-4c7b-a233-3d4f581b9034.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ada255ca-c2e8-47d2-a209-fc6831756e91.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/885d58eb-3d35-4809-a44c-bd77de94db59.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/524da4ce-d049-4c16-b402-2956c22d08ce.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b270dbc9-98ef-4513-bce9-643005edda46.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ce1294d2-ce6c-4f5d-a1d9-c39037dd99b8.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/aa8193a0-fa82-4e10-b673-3c7f45d1f97a.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/719d4554-faed-46e4-a0cc-fc6bae035e27.jpg",
+        "w": 4724,
+        "h": 2362
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/ff5c8ff4-5a3b-485c-8969-49e4c95b7ed5.jpg",
+        "w": 4724,
+        "h": 2362
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

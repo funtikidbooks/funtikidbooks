@@ -28,6 +28,24 @@ export async function getPublishedProjects(): Promise<Project[]> {
   return getProjects(false);
 }
 
+// What a project's own page needs of every project — its like count and
+// the cards at its end — without every write-up's HTML.
+export type ProjectCard = Pick<Project, "id" | "title" | "title_en" | "tag" | "cover_image_url" | "like_count" | "view_count">;
+export async function getProjectCards(): Promise<ProjectCard[]> {
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL) return [];
+  try {
+    const supabase = createPublicClient();
+    const { data } = await supabase
+      .from("projects")
+      .select("id, title, title_en, tag, cover_image_url, like_count, view_count")
+      .eq("published", true)
+      .order("position", { ascending: true });
+    return (data ?? []) as ProjectCard[];
+  } catch {
+    return [];
+  }
+}
+
 // `includeUnpublished` should only be true for a signed-in director/admin —
 // RLS still enforces this server-side, this just controls the query filter.
 export async function getNewsPosts(includeUnpublished = false): Promise<NewsPost[]> {

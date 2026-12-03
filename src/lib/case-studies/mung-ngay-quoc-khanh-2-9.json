@@ -1,0 +1,95 @@
+{
+  "slug": "mung-ngay-quoc-khanh-2-9",
+  "projectId": "7bb6c363-4fe9-40dd-9c21-a635798c2aac",
+  "title": "Mừng Ngày Quốc Khánh 2/9",
+  "category": "Sự kiện & Lễ",
+  "seoTitle": "Mừng Ngày Quốc Khánh 2/9 – minh hoạ ngày lễ",
+  "seoDescription": "Funti Kidbooks Studio vẽ tranh mừng Quốc khánh 2/9: đoàn em nhỏ quàng khăn đỏ, mặc áo bộ đội, cưỡi trâu, đánh trống và phất cờ đỏ sao vàng.",
+  "kicker": {
+    "vi": "MINH HOẠ NGÀY LỄ",
+    "en": "HOLIDAY ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Tranh mừng Quốc khánh 2/9: đoàn em nhỏ quàng khăn đỏ, mặc áo bộ đội, thổi kèn, đánh trống, cưỡi trâu và phất cờ đỏ sao vàng. Đội hoạ sĩ Funti vẽ tranh này và làm thành một đoạn hoạt hình nhỏ chào mừng ngày lễ.",
+    "en": "A picture for Vietnam's National Day on 2 September: children in red scarves and soldiers' green march with a trumpet, cymbals and a drum, ride a water buffalo and wave the red flag. Funti's artists painted it and made it into a short animation."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Tranh mừng ngày lễ",
+        "en": "Holiday illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Dịp",
+        "en": "Occasion"
+      },
+      "value": {
+        "vi": "Quốc khánh 2/9",
+        "en": "National Day, 2 September"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Hoạt hình",
+        "en": "Sketch · Colour · Animation"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/news/c1949da7-9ddd-4b91-8ef7-e954aaaf329b.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/news/c1949da7-9ddd-4b91-8ef7-e954aaaf329b.jpg",
+    "w": 1920,
+    "h": 1080
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến màu",
+      "en": "From pencil to colour"
+    },
+    "body": {
+      "vi": "Bản phác thảo bằng bút chì và bản màu hoàn chỉnh của cùng một bức tranh. Kéo thanh trượt để so từng nét.",
+      "en": "The pencil sketch and the finished colour version of the same picture. Drag the slider to compare them line by line."
+    },
+    "sketch": {
+      "src": "/case-studies/mung-ngay-quoc-khanh-2-9/phac-thao.jpg",
+      "w": 1400,
+      "h": 788
+    },
+    "color": {
+      "src": "/case-studies/mung-ngay-quoc-khanh-2-9/mau.jpg",
+      "w": 1400,
+      "h": 788
+    }
+  },
+  "details": {
+    "title": {
+      "vi": "Nhìn gần đoàn diễu hành",
+      "en": "A closer look at the parade"
+    },
+    "body": {
+      "vi": "Cô bé khoác chiếc xe tăng bằng hộp giấy, hai bạn áo bộ đội nắm tay nhau, chú cún quàng khăn kéo em bé đội mũ cối theo đoàn. Những chi tiết nhỏ để các bé dừng lại tìm.",
+      "en": "A girl wearing a cardboard tank, two friends in soldiers' green holding hands, a puppy in a scarf tugging a baby in a helmet along: little things for children to stop and find."
+    },
+    "pic": {
+      "src": "/case-studies/mung-ngay-quoc-khanh-2-9/quoc-khanh-chi-tiet.jpg",
+      "w": 840,
+      "h": 490
+    }
+  },
+  "updated": "2026-12-03"
+}

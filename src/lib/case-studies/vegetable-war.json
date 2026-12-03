@@ -1,0 +1,199 @@
+{
+  "slug": "vegetable-war",
+  "projectId": "4af54c53-8fb8-47cc-8f8b-e42d5cdd6bf7",
+  "title": "Vegetable War",
+  "category": "Sách tranh",
+  "seoTitle": "Vegetable War – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Vegetable War: sáu nhân vật rau củ, phác thảo 6 trang đôi, tranh màu, bìa sách và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Rau leo giàn và củ dưới đất kéo nhau ra trận giữa vườn: mướp rắn thổi kèn, khoai tây gõ trống. Funti minh hoạ cả cuốn, từ nhân vật, phác thảo, tranh màu đến bìa sách.",
+    "en": "In the vegetable patch, the climbers and the root vegetables go to war: the snake gourd blows the trumpet and the potato beats the drums. Funti illustrated the whole book, from characters and sketches to colour and cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "6 bạn rau củ, mỗi bạn 3 dáng",
+        "en": "6 vegetables, 3 poses each"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu · Bìa",
+        "en": "Characters · Sketches · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/869c185b-eb0a-45ae-966a-bca53ecfa5e3.png",
+    "w": 1400,
+    "h": 699
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/869c185b-eb0a-45ae-966a-bca53ecfa5e3.png",
+    "w": 1400,
+    "h": 699
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/87843b06-15a0-4208-b954-dee9b7dd04b7.jpg",
+        "w": 1400,
+        "h": 1780
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/459e5deb-a8c2-4779-a835-0e99130b3591.jpg",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c02cdfcf-6963-439c-a5cd-c1ea89099f8f.png",
+        "w": 1400,
+        "h": 700
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/869c185b-eb0a-45ae-966a-bca53ecfa5e3.png",
+        "w": 1400,
+        "h": 699
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/037cee9c-1440-43b2-b4a0-045288515a98.png",
+        "w": 1400,
+        "h": 699
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Sáu bạn rau củ",
+      "en": "Six vegetable characters"
+    },
+    "body": {
+      "vi": "Hành tây, mướp rắn, dưa leo, khoai lang, khổ qua và khoai tây, mỗi bạn được vẽ ba dáng với nét mặt riêng trước khi vào trang.",
+      "en": "Onion, snake gourd, cucumber, sweet potato, bitter gourd and potato, each drawn in three poses with its own expressions before going into the pages."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/87843b06-15a0-4208-b954-dee9b7dd04b7.jpg",
+        "w": 1400,
+        "h": 1780
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác thảo sáu trang đôi",
+      "en": "Six spreads in pencil"
+    },
+    "body": {
+      "vi": "Từng trang đôi được phác bằng nét chì trước, chừa sẵn chỗ cho chữ. Tranh màu sau đó đi đúng theo các bố cục này.",
+      "en": "Each spread was sketched in pencil first, leaving room for the words. The colour pages then follow these layouts closely."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/459e5deb-a8c2-4779-a835-0e99130b3591.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Hai phe rau củ dàn trận, mướp rắn thổi kèn, khoai tây gõ trống, rồi bác nông dân đến dàn hoà. Màu mềm như màu nước, lời trên trang viết bằng tiếng Kannada và tiếng Anh.",
+      "en": "The two sides line up, the snake gourd blows the trumpet, the potato beats the drums, and the farmer comes to make peace. Soft watercolour-like colour, with the words in Kannada and English."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/b7147af8-2082-4eae-b3df-23295c1ccf7d.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/725ff5b2-2df8-41c2-ad81-672bd68a0ded.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/c02cdfcf-6963-439c-a5cd-c1ea89099f8f.png",
+        "w": 1400,
+        "h": 700
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/209b3134-086a-4a42-934c-8ebe230bfd6d.jpg",
+        "w": 1400,
+        "h": 700
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Hai trang đôi nữa được dựng thử thành cuốn sách mở: những giọt nước nhỏ bay ra khỏi trang, và khổ qua bắn hạt vào khoai lang.",
+      "en": "Two more spreads mocked up as an open book: little water drops float off the page, and the bitter gourd fires its seeds at the sweet potato."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/037cee9c-1440-43b2-b4a0-045288515a98.png",
+        "w": 1400,
+        "h": 699
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/09df47d7-6f66-4c24-9a2b-ef8e16fd1c45.png",
+        "w": 1400,
+        "h": 933
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

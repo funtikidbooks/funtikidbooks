@@ -18,9 +18,10 @@ import {
 
 const COVER = "https://x.supabase.co/storage/v1/object/public/site-content/projects/b3870d1c.jpg";
 
-test("a shared project opens the Dự án page straight onto it", () => {
-  assert.equal(projectPath("717a9293-6c15-46e5-a5fc-8756f9a284bb"), "/du-an?p=717a9293-6c15-46e5-a5fc-8756f9a284bb");
-  assert.equal(caseStudyPath("717a9293-6c15-46e5-a5fc-8756f9a284bb"), null);
+test("a project without a page yet opens the Dự án page straight onto it", () => {
+  // e.g. one just added in the editor
+  assert.equal(projectPath("00000000-0000-4000-8000-000000000000"), "/du-an?p=00000000-0000-4000-8000-000000000000");
+  assert.equal(caseStudyPath("00000000-0000-4000-8000-000000000000"), null);
 });
 
 test("a book with a page of its own opens that page", () => {

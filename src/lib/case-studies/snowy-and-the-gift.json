@@ -1,0 +1,174 @@
+{
+  "slug": "snowy-and-the-gift",
+  "projectId": "28cdf27c-40c4-4b90-8200-8cd4d4f61abf",
+  "title": "Snowy and the Gift",
+  "category": "Sách tranh",
+  "seoTitle": "Snowy and the Gift – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Snowy and the Gift: gấu Snowy từ bản phác đến dáng màu, phác từng cảnh và tranh màu mùa Giáng sinh.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Chú gấu Snowy đội mũ len đỏ, quàng khăn sọc đỏ trắng, trượt băng trên hồ rồi ôm hộp quà chạy giữa rừng thông phủ tuyết. Funti vẽ nhân vật, phác từng cảnh rồi lên màu ấm áp mùa Giáng sinh.",
+    "en": "Snowy the bear, in his red knit hat and striped scarf, skates across a frozen lake and runs through the snowy pines with a gift. Funti drew the character, sketched each scene and painted it in warm Christmas colours."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Character"
+      },
+      "value": {
+        "vi": "9 bản phác, 4 dáng màu",
+        "en": "9 sketches, 4 colour poses"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Tranh màu",
+        "en": "Character · Sketches · Colour"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/snowy-and-the-gift/snowy-phong.jpg",
+    "w": 1393,
+    "h": 986
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "/case-studies/snowy-and-the-gift/snowy-phong.jpg",
+    "w": 1393,
+    "h": 986
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, ba bước",
+    "en": "One picture book, three steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "/case-studies/snowy-and-the-gift/snowy-nhan-vat.jpg",
+        "w": 1335,
+        "h": 612
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/snowy-and-the-gift/snowy-phac-phong.jpg",
+        "w": 632,
+        "h": 452
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/snowy-and-the-gift/snowy-truot-bang.jpg",
+        "w": 1383,
+        "h": 991
+      },
+      "anchor": "trang-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Tìm dáng cho Snowy",
+      "en": "Finding Snowy's poses"
+    },
+    "body": {
+      "vi": "Chín bản phác nét nâu thử dáng cho Snowy: chạy, ôm thùng quà, đội hộp trên đầu, nháy mắt. Bốn dáng được vẽ màu, với mũ len đỏ và khăn sọc đỏ trắng.",
+      "en": "Nine brown-line sketches try out poses for Snowy: running, hugging a parcel, a box on his head, a wink. Four poses were painted in colour, with the red knit hat and red-and-white scarf."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-nhan-vat.jpg",
+        "w": 1335,
+        "h": 612
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Phác từng cảnh",
+      "en": "Each scene sketched first"
+    },
+    "body": {
+      "vi": "Mặt hồ đóng băng, khu rừng tuyết và căn phòng có cây thông Noel đều được phác nét trước khi lên màu. Bản màu giữ ý chính, khung hình được chỉnh lại.",
+      "en": "The frozen lake, the snowy forest and the room with the Christmas tree were each sketched in line before any colour. The colour versions keep the idea, with the framing reworked."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-phac-ho.jpg",
+        "w": 634,
+        "h": 452
+      },
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-phac-rung.jpg",
+        "w": 641,
+        "h": 458
+      },
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-phac-phong.jpg",
+        "w": 632,
+        "h": 452
+      }
+    ]
+  },
+  "details": {
+    "title": {
+      "vi": "Những chi tiết nhỏ",
+      "en": "The little things"
+    },
+    "body": {
+      "vi": "Cuộn len dưới gốc thông, Snowy ôm quà bên cửa và vòng hoa treo trên cửa, phóng to để thấy rõ nét cọ.",
+      "en": "The balls of yarn under the tree, Snowy with his gift by the door, the wreath on the door: up close, so the brushwork shows."
+    },
+    "pic": {
+      "src": "/case-studies/snowy-and-the-gift/snowy-chi-tiet.jpg",
+      "w": 1290,
+      "h": 388
+    }
+  },
+  "spreads": {
+    "title": {
+      "vi": "Tranh màu trong sách",
+      "en": "The finished pages"
+    },
+    "body": {
+      "vi": "Snowy lướt trên mặt hồ đóng băng, rồi ôm hộp quà chạy qua rừng thông giữa trời tuyết. Lời truyện đặt ngay trên tranh, ở khoảng trống chừa sẵn.",
+      "en": "Snowy glides across the frozen lake, then runs through the pines with his gift as the snow falls. The words sit right on the art, in space left open for them."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-truot-bang.jpg",
+        "w": 1383,
+        "h": 991
+      },
+      {
+        "src": "/case-studies/snowy-and-the-gift/snowy-rung-tuyet.jpg",
+        "w": 1400,
+        "h": 991
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

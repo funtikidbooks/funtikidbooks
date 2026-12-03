@@ -1,0 +1,234 @@
+{
+  "slug": "adiras-tackle-box",
+  "projectId": "574b0404-908c-48dd-9fa0-400437a2995f",
+  "title": "Adira's Tackle Box",
+  "category": "Sách tranh",
+  "seoTitle": "Adira's Tackle Box – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh Adira's Tackle Box: phác nhân vật, storyboard 10 trang, tranh màu từng trang và bìa sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Adira mê ca hát, nhảy múa, chỉ có đọc sách là làm em buồn. Funti minh hoạ cả cuốn sách tranh về hành trình em làm bạn với con chữ: nhân vật, storyboard, tranh màu và bìa.",
+    "en": "Adira loves singing and dancing; only reading makes her sad. Funti illustrated the whole picture book about how she makes friends with letters: the characters, the storyboard, the colour pages and the cover."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Storyboard",
+        "en": "Storyboard"
+      },
+      "value": {
+        "vi": "10 trang",
+        "en": "10 pages"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Storyboard · Tranh màu · Bìa",
+        "en": "Characters · Storyboard · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "/case-studies/adiras-tackle-box/adira-bia.jpg",
+    "w": 491,
+    "h": 730
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5a75f3bd-5e40-46e3-ab59-0cdd232bb148.jpg",
+    "w": 1400,
+    "h": 893
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, sáu bước",
+    "en": "One picture book, six steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9d21e434-fbc2-4b74-8d40-af0bf2e1640d.jpg",
+        "w": 1400,
+        "h": 893
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "storyboard",
+      "pic": {
+        "src": "/case-studies/adiras-tackle-box/adira-storyboard.jpg",
+        "w": 1162,
+        "h": 464
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/adiras-tackle-box/adira-phac.jpg",
+        "w": 571,
+        "h": 741
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/adiras-tackle-box/adira-mau.jpg",
+        "w": 571,
+        "h": 741
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "/case-studies/adiras-tackle-box/adira-bia.jpg",
+        "w": 491,
+        "h": 730
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a4ef07ce-902f-4f57-817b-4fa09f939cc0.jpg",
+        "w": 1400,
+        "h": 893
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Ba bản phác cho Adira",
+      "en": "Three takes on Adira"
+    },
+    "body": {
+      "vi": "Adira được phác ba kiểu tóc, ba kiểu váy. Bản thứ hai được chọn, lên màu thử, rồi chốt hai búi tóc xoăn thắt nơ đỏ, áo vàng viền bèo xanh và đôi giày đỏ.",
+      "en": "Adira was sketched with three hairstyles and three dresses. The second was chosen, tried in colour, then settled: two curly puffs with red bows, a yellow top with blue frills and red shoes."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/183f6aee-285c-4e89-abb4-063766310006.jpg",
+        "w": 1400,
+        "h": 893
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9d21e434-fbc2-4b74-8d40-af0bf2e1640d.jpg",
+        "w": 1400,
+        "h": 893
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Storyboard 10 trang",
+      "en": "A 10-page storyboard"
+    },
+    "body": {
+      "vi": "Câu chuyện được dựng trước thành storyboard 10 trang bằng nét chì: phòng ngủ, lớp học, gia đình, cô giáo và bạn bè. Bố cục từng trang được chốt trước khi vẽ kỹ.",
+      "en": "The story was laid out first as a 10-page pencil storyboard: the bedroom, the classroom, family, the teacher and friends. Each page's layout was settled before the detailed drawing."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/adiras-tackle-box/adira-storyboard.jpg",
+        "w": 1162,
+        "h": 464
+      }
+    ]
+  },
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến trang màu",
+      "en": "From pencil to the coloured page"
+    },
+    "body": {
+      "vi": "Trang mở đầu: Adira nhảy múa cùng gấu bông trong phòng ngủ. Bản phác và bản màu trên cùng một khung, kéo thanh trượt để so.",
+      "en": "The opening page: Adira dancing with her teddy bear in her bedroom. Sketch and colour on the same canvas; drag the slider to compare."
+    },
+    "sketch": {
+      "src": "/case-studies/adiras-tackle-box/adira-phac.jpg",
+      "w": 571,
+      "h": 741
+    },
+    "color": {
+      "src": "/case-studies/adiras-tackle-box/adira-mau.jpg",
+      "w": 571,
+      "h": 741
+    },
+    "maxWidth": 799
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Adira sợ phải đọc to trước lớp; bố mẹ, cô giáo và bạn bè cùng giúp em, đến khi những con chữ trở thành bạn. Tranh màu hồng, vàng ấm áp, chừa sẵn chỗ cho chữ.",
+      "en": "Adira dreads reading aloud in class; her parents, her teacher and her friends help her until the letters become her friends. Warm pinks and yellows, with room left for the text."
+    },
+    "pics": [
+      {
+        "src": "/case-studies/adiras-tackle-box/adira-trang-lop-hoc.jpg",
+        "w": 571,
+        "h": 741
+      },
+      {
+        "src": "/case-studies/adiras-tackle-box/adira-trang-ban-be.jpg",
+        "w": 571,
+        "h": 741
+      },
+      {
+        "src": "/case-studies/adiras-tackle-box/adira-trang-doc-sach.jpg",
+        "w": 571,
+        "h": 741
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa sách, Adira ngồi đọc trên chiếc hộp xanh giữa những bông hoa đỏ, cùng hai trang đôi bên trong, dựng thử thành sách.",
+      "en": "The cover, with Adira reading on a blue box among red flowers, and two spreads from inside, mocked up as a book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5a75f3bd-5e40-46e3-ab59-0cdd232bb148.jpg",
+        "w": 1400,
+        "h": 893
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a4ef07ce-902f-4f57-817b-4fa09f939cc0.jpg",
+        "w": 1400,
+        "h": 893
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/d1906bde-a04c-4cf6-baaa-fbdc421ffee3.jpg",
+        "w": 1400,
+        "h": 893
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

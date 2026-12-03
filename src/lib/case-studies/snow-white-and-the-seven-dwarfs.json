@@ -1,0 +1,155 @@
+{
+  "slug": "snow-white-and-the-seven-dwarfs",
+  "projectId": "3a56e550-c3ab-4b97-a5a6-29d3c5ab6496",
+  "title": "Snow White and the Seven Dwarfs",
+  "category": "Sách truyện",
+  "seoTitle": "Snow White and the Seven Dwarfs – minh hoạ bìa sách",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ bìa sách Snow White and the Seven Dwarfs: phác thảo nét chì, lên màu theo lối sơn dầu, cận cảnh nhân vật và sách dựng thử.",
+  "kicker": {
+    "vi": "MINH HOẠ BÌA SÁCH",
+    "en": "BOOK COVER ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Một phiên bản bìa của Funti cho truyện cổ tích Bạch Tuyết và bảy chú lùn: Bạch Tuyết bưng đĩa bánh trong gian bếp, ngoài ô cửa sổ là bà lão trùm áo choàng cầm quả táo đỏ.",
+    "en": "Funti's own cover for the fairy tale Snow White and the Seven Dwarfs: Snow White carries a pie through the kitchen, while a hooded old woman holding a red apple leans in at the window."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ bìa sách",
+        "en": "Book cover illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Quá trình",
+        "en": "Process"
+      },
+      "value": {
+        "vi": "4 bước, từ nét chì đến màu",
+        "en": "4 stages, from pencil to paint"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Phác thảo · Lên màu · Bìa sách",
+        "en": "Sketch · Colour · Cover"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9ce6c1fa-3fb7-4e00-9a38-d53ecafdfbc8.png",
+    "w": 1400,
+    "h": 1120
+  },
+  "coverStyle": "book",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3523ece9-0bfa-43ac-b8b2-39727cb5d431.png",
+    "w": 1400,
+    "h": 1050
+  },
+  "journeyTitle": {
+    "vi": "Một bìa sách, bốn bước",
+    "en": "One cover, four steps"
+  },
+  "journey": [
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "/case-studies/snow-white-and-the-seven-dwarfs/bach-tuyet-phac.jpg",
+        "w": 625,
+        "h": 403
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "colour",
+      "pic": {
+        "src": "/case-studies/snow-white-and-the-seven-dwarfs/bach-tuyet-mau.jpg",
+        "w": 625,
+        "h": 403
+      },
+      "anchor": "phac-thao"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9ce6c1fa-3fb7-4e00-9a38-d53ecafdfbc8.png",
+        "w": 1400,
+        "h": 1120
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3523ece9-0bfa-43ac-b8b2-39727cb5d431.png",
+        "w": 1400,
+        "h": 1050
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "compare": {
+    "title": {
+      "vi": "Từ nét chì đến màu",
+      "en": "From pencil to paint"
+    },
+    "body": {
+      "vi": "Bản phác nét chì và bản màu trên cùng một khung tranh. Kéo thanh trượt: Bạch Tuyết giữ nguyên dáng, còn gương mặt bà lão được vẽ lại khi lên màu.",
+      "en": "The pencil sketch and the painting on the very same frame. Drag the slider: Snow White keeps her pose, while the old woman's face was redrawn in paint."
+    },
+    "sketch": {
+      "src": "/case-studies/snow-white-and-the-seven-dwarfs/bach-tuyet-phac.jpg",
+      "w": 625,
+      "h": 403
+    },
+    "color": {
+      "src": "/case-studies/snow-white-and-the-seven-dwarfs/bach-tuyet-mau.jpg",
+      "w": 625,
+      "h": 403
+    },
+    "maxWidth": 875
+  },
+  "details": {
+    "title": {
+      "vi": "Cận cảnh nét cọ",
+      "en": "Brushwork up close"
+    },
+    "body": {
+      "vi": "Bốn khung tròn soi gần gương mặt Bạch Tuyết, bà lão với quả táo và hai chú sóc, thấy rõ từng nét cọ.",
+      "en": "Four round close-ups of Snow White, the old woman with her apple and two squirrels, every brushstroke in view."
+    },
+    "pic": {
+      "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0ccbf3a4-11b2-41ac-9bd6-12675ec1fb9e.png",
+      "w": 1400,
+      "h": 1451
+    }
+  },
+  "printed": {
+    "title": {
+      "vi": "Dựng thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa hoàn chỉnh với chữ tựa kiểu cổ và hoa văn vàng ở các góc, dựng thử thành cuốn sách khổ ngang.",
+      "en": "The finished cover with its old-style title and gold flourishes in the corners, mocked up as a landscape book."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/3523ece9-0bfa-43ac-b8b2-39727cb5d431.png",
+        "w": 1400,
+        "h": 1050
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}

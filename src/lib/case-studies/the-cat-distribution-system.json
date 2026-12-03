@@ -1,0 +1,234 @@
+{
+  "slug": "the-cat-distribution-system",
+  "projectId": "19327c46-37c6-49be-9458-404c551098b5",
+  "title": "The Cat Distribution System",
+  "category": "Sách tranh",
+  "seoTitle": "The Cat Distribution System – minh hoạ sách tranh",
+  "seoDescription": "Funti Kidbooks Studio minh hoạ sách tranh The Cat Distribution System: nhân vật Emily, mèo sao Luna, bìa từ nét phác đến màu và các trang sách.",
+  "kicker": {
+    "vi": "MINH HOẠ SÁCH TRANH",
+    "en": "PICTURE BOOK ILLUSTRATION"
+  },
+  "lede": {
+    "vi": "Thế giới của Emily chỉ còn một màu xám, cho đến khi mèo sao Luna từ trời cao bay xuống. Funti minh hoạ cả cuốn sách tranh: nhân vật, bìa sách và các trang, trên nền vũ trụ tím lấp lánh.",
+    "en": "Emily's world has turned grey, until Luna the Star-kitty comes down from the sky. Funti illustrated the whole picture book: the characters, the cover and the pages, set in a glittering purple universe."
+  },
+  "facts": [
+    {
+      "label": {
+        "vi": "Hạng mục",
+        "en": "Project"
+      },
+      "value": {
+        "vi": "Minh hoạ sách tranh",
+        "en": "Picture book illustration"
+      }
+    },
+    {
+      "label": {
+        "vi": "Nhân vật",
+        "en": "Characters"
+      },
+      "value": {
+        "vi": "Emily · Luna · nhóm Cat Distributors",
+        "en": "Emily · Luna · the Cat Distributors"
+      }
+    },
+    {
+      "label": {
+        "vi": "Funti vẽ",
+        "en": "Funti drew"
+      },
+      "value": {
+        "vi": "Nhân vật · Phác thảo · Bìa · Trang sách",
+        "en": "Characters · Sketch · Cover · Pages"
+      }
+    }
+  ],
+  "cover": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a1e37c4b-f863-4e13-86d4-879aadeed892.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "coverStyle": "art",
+  "shareImage": {
+    "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/545f607e-9f31-43c7-9980-ffe91d3c2ac4.jpg",
+    "w": 1400,
+    "h": 867
+  },
+  "journeyTitle": {
+    "vi": "Một cuốn sách tranh, năm bước",
+    "en": "One picture book, five steps"
+  },
+  "journey": [
+    {
+      "step": "characters",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/42146e2e-79b6-42b1-b7e4-24ac8b94598e.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "nhan-vat"
+    },
+    {
+      "step": "sketch",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9623ad55-d5c9-4c76-bc0a-6d8e6eb9dd85.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "bo-cuc"
+    },
+    {
+      "step": "cover",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/a1e37c4b-f863-4e13-86d4-879aadeed892.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "thanh-sach"
+    },
+    {
+      "step": "pages",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32fe6256-48a4-430f-81d5-f2bfd9671c70.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      "anchor": "trang-sach"
+    },
+    {
+      "step": "print",
+      "pic": {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5aa6043a-21cf-4086-9a25-cb6ef4c2cc0b.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      "anchor": "thanh-sach"
+    }
+  ],
+  "characters": {
+    "title": {
+      "vi": "Emily, Luna và nhóm Cat Distributors",
+      "en": "Emily, Luna and the Cat Distributors"
+    },
+    "body": {
+      "vi": "Emily tóc ngắn, mặc áo len tím; Luna là mèo sao lông vàng kem, trán có ngôi sao; nhóm Cat Distributors là ba người ngoài hành tinh. Mỗi nhân vật được phác nét trước rồi mới lên màu.",
+      "en": "Emily with her bob and purple jumper; Luna, a cream Star-kitty with a star on her forehead; and the Cat Distributors, three little aliens. Each was sketched in line first, then coloured."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/42146e2e-79b6-42b1-b7e4-24ac8b94598e.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/00848690-cc86-4cf7-b32a-bdbac1d54cea.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "roughs": {
+    "title": {
+      "vi": "Bìa sách: phác rồi lên màu",
+      "en": "The cover: sketch, then colour"
+    },
+    "body": {
+      "vi": "Bìa trọn được phác bằng nét nâu: Emily và Luna đọc sách trong quả cầu tai mèo, chữ tựa ở trên. Bản màu giữ bố cục ấy, thêm bầu trời đêm tím thẫm và hành tinh hình mèo ở bìa sau.",
+      "en": "The wraparound cover was sketched in brown line: Emily and Luna reading inside a cat-eared bubble, the title above. The colour version keeps that layout and adds the deep purple night sky and a cat-shaped planet on the back."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/9623ad55-d5c9-4c76-bc0a-6d8e6eb9dd85.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "spreads": {
+    "title": {
+      "vi": "Trang trong sách",
+      "en": "Inside the book"
+    },
+    "body": {
+      "vi": "Nhóm Cat Distributors chọn Luna cho một nhiệm vụ trên Trái Đất; Luna bay xuống bên Emily, mang màu sắc trở lại cho em và cả thị trấn. Vũ trụ tím xanh lấp lánh, căn phòng ấm ánh vàng.",
+      "en": "The Cat Distributors pick Luna for a mission on Earth; she flies down to Emily and brings colour back to her and to the whole town. A glittering blue-purple universe, rooms glowing warm gold."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/32fe6256-48a4-430f-81d5-f2bfd9671c70.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/0fd43718-91f5-463f-9320-4b4111bb9b08.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cebbe901-f9d2-421f-a2b4-02d00003ea83.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cc0f4066-8942-40cb-8ef1-0bea362350ba.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/862358a9-06ad-490d-8009-b11f12429745.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/2c36c13c-edbb-4dac-b389-1bbeac38dafe.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/1142c8b8-2588-4a06-9a9c-369b3f5e7aa8.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/10b4430f-cd62-4162-9b3a-b37bebde045b.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/03b594a7-565a-4db1-9e30-caf572791ee2.jpg",
+        "w": 1400,
+        "h": 867
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/dea8d9dc-236e-40d1-89c9-607b43cbb8de.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "printed": {
+    "title": {
+      "vi": "Thành sách",
+      "en": "As a book"
+    },
+    "body": {
+      "vi": "Bìa trước, bìa sau và cả chồng sách dựng thử, với Emily và Luna trong quả cầu tai mèo giữa bầu trời đêm.",
+      "en": "The front and back covers and a whole stack of books, mocked up, with Emily and Luna in their cat-eared bubble in the night sky."
+    },
+    "pics": [
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/5aa6043a-21cf-4086-9a25-cb6ef4c2cc0b.jpg",
+        "w": 1400,
+        "h": 933
+      },
+      {
+        "src": "https://ueixkrrdwptymmawwred.supabase.co/storage/v1/object/public/site-content/projects/cbf92c7e-5ccb-4f6e-97f9-4063ebda6825.jpg",
+        "w": 1400,
+        "h": 867
+      }
+    ]
+  },
+  "updated": "2026-12-03"
+}
