@@ -14,6 +14,7 @@ import { isSupabaseStorageUrl, resizedUrl } from "@/lib/imageTransform";
 import { trackProjectView } from "@/lib/actions/projects";
 import { saveJsonSetting } from "@/lib/actions/admin";
 import { CARD_ART_KEY, DEFAULT_CARD_ART, DEFAULT_FEATURED, FEATURED_KEY, projectImages } from "@/lib/projectCards";
+import { caseStudyPath } from "@/lib/projectActions";
 import type { Project } from "@/lib/types";
 
 // Code-split: the rich-text editor (TipTap) it pulls in is heavy and only
@@ -159,38 +160,48 @@ export function ProjectsGrid({
 
   const card = (p: Project, i: number, big = false) => {
     const src = cardSrc(p);
+    const ownPage = caseStudyPath(p.id);
+    const face = (
+      <>
+        <span
+          className="relative block overflow-hidden rounded-[14px]"
+          style={{ aspectRatio: big ? "16 / 10" : "4 / 3", background: "var(--color-surface)", boxShadow: "var(--shadow-sm)" }}
+        >
+          {src ? (
+            <Image
+              src={img(src, big ? 900 : 640)}
+              alt={p.title}
+              fill
+              unoptimized={isSupabaseStorageUrl(src)}
+              className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+              sizes={big ? "(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw" : "(max-width: 768px) 50vw, (max-width: 1280px) 33vw, 20vw"}
+            />
+          ) : null}
+        </span>
+        <span className="flex flex-col gap-0.5 pt-2.5 px-0.5">
+          <span className={`font-bold leading-snug line-clamp-2 ${big ? "text-[15.5px]" : "text-[13.5px] sm:text-[14.5px]"}`} style={{ color: "var(--color-text)" }}>
+            {pickLocalized(locale, p.title, p.title_en)}
+          </span>
+          <span className="text-[12px] sm:text-[12.5px]" style={{ color: "var(--color-neutral-500)" }}>
+            {categoryLabel(locale, p.tag)}
+          </span>
+        </span>
+      </>
+    );
+    const look = { className: "block w-full text-left", style: { opacity: !p.published ? 0.55 : 1 } };
     return (
       <Reveal key={p.id} delay={(i % 4) * 60} y={14} className="relative group min-w-0">
-        <button
-          type="button"
-          onClick={() => openProject(p.id)}
-          className="block w-full text-left"
-          style={{ opacity: !p.published ? 0.55 : 1 }}
-        >
-          <span
-            className="relative block overflow-hidden rounded-[14px]"
-            style={{ aspectRatio: big ? "16 / 10" : "4 / 3", background: "var(--color-surface)", boxShadow: "var(--shadow-sm)" }}
-          >
-            {src ? (
-              <Image
-                src={img(src, big ? 900 : 640)}
-                alt={p.title}
-                fill
-                unoptimized={isSupabaseStorageUrl(src)}
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                sizes={big ? "(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw" : "(max-width: 768px) 50vw, (max-width: 1280px) 33vw, 20vw"}
-              />
-            ) : null}
-          </span>
-          <span className="flex flex-col gap-0.5 pt-2.5 px-0.5">
-            <span className={`font-bold leading-snug line-clamp-2 ${big ? "text-[15.5px]" : "text-[13.5px] sm:text-[14.5px]"}`} style={{ color: "var(--color-text)" }}>
-              {pickLocalized(locale, p.title, p.title_en)}
-            </span>
-            <span className="text-[12px] sm:text-[12.5px]" style={{ color: "var(--color-neutral-500)" }}>
-              {categoryLabel(locale, p.tag)}
-            </span>
-          </span>
-        </button>
+        {/* A book with a page of its own opens that page (a real link, so
+            search engines follow it too); the rest open in the viewer. */}
+        {ownPage ? (
+          <Link href={ownPage} {...look}>
+            {face}
+          </Link>
+        ) : (
+          <button type="button" onClick={() => openProject(p.id)} {...look}>
+            {face}
+          </button>
+        )}
         {editorButtons(p)}
       </Reveal>
     );

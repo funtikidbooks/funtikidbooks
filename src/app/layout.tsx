@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { NotificationClickRouter } from "@/components/NotificationClickRouter";
+import { DEFAULT_SHARE_IMAGE, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 // Trying out the director's custom heading typeface — swap back to Baloo_2
@@ -27,11 +28,6 @@ const beVietnamPro = Be_Vietnam_Pro({
   subsets: ["latin", "vietnamese"],
   weight: ["400", "500", "600", "700"],
 });
-
-const SITE_URL = "https://funtikidbooks.com";
-const SITE_NAME = "Funti Kidbooks Studio";
-const SITE_DESCRIPTION =
-  "Funti Kidbooks Studio đồng hành cùng tác giả, nhà xuất bản và thương hiệu tạo nên những cuốn sách thiếu nhi giàu hình ảnh và cảm xúc. Minh hoạ sách thiếu nhi, thiết kế nhân vật, dàn trang chuẩn KDP/Amazon.";
 
 export const metadata: Metadata = {
   // Required for og:image/twitter:image to resolve as absolute URLs — every
@@ -74,13 +70,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
-    images: [{ url: "/brand/funti-logo.jpg", width: 1175, height: 1174, alt: SITE_NAME }],
+    images: [DEFAULT_SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
-    images: ["/brand/funti-logo.jpg"],
+    images: [DEFAULT_SHARE_IMAGE.url],
   },
   verification: {
     google: "OkwGTpZsOoCyp-W2Mo0Qj3XSIWq5qsOAdTs2GdxOPhs",

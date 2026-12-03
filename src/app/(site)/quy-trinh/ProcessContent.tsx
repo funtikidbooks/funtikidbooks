@@ -10,6 +10,7 @@ import { DrawnIcon, WaveEdge } from "@/components/site/Doodles";
 import { useDict } from "@/components/site/LocaleProvider";
 import { resizedUrl } from "@/lib/imageTransform";
 import { PROCESS_ART, type PageArt } from "@/lib/pageArt";
+import { projectPath } from "@/lib/projectActions";
 
 // Quy trình: the six steps, each shown with the real picture from one book
 // (the Princess and The Frog cover) at that stage, and what goes each way.
@@ -89,7 +90,7 @@ export function ProcessContent() {
           </h2>
           <p className="max-w-[560px] text-[15px]" style={{ color: "var(--color-neutral-600)" }}>
             {p.exampleNote}{" "}
-            <Link href={`/du-an?p=${PROCESS_ART.project.projectId}`} className="fk-navlink font-bold">
+            <Link href={projectPath(PROCESS_ART.project.projectId)} className="fk-navlink font-bold">
               {p.exampleLink}
             </Link>
           </p>

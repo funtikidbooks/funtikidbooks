@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { LegalDocument, type LegalCopy } from "@/components/site/LegalDocument";
 
-export const metadata: Metadata = {
-  title: "Điều khoản sử dụng",
-  description: "Điều khoản sử dụng website và dịch vụ của Funti Kidbooks Studio.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Điều khoản sử dụng", description: "Điều khoản sử dụng website và dịch vụ của Funti Kidbooks Studio.", path: "/dieu-khoan" });
 
 const vi: LegalCopy = {
   title: "Điều khoản sử dụng",

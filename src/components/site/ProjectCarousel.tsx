@@ -7,6 +7,7 @@ import { useDict } from "@/components/site/LocaleProvider";
 import { categoryLabel } from "@/lib/dictionary";
 import { pickLocalized } from "@/lib/i18n";
 import { isSupabaseStorageUrl, resizedUrl } from "@/lib/imageTransform";
+import { projectPath } from "@/lib/projectActions";
 import type { Project } from "@/lib/types";
 
 const ROTATE_MS = 5500;
@@ -113,10 +114,10 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
             transition: "transform .45s cubic-bezier(.22,1,.36,1), opacity .35s ease",
           };
 
-          // Real projects link straight to their case study on /du-an
-          // (opened there, not in a small popup on the homepage); the
-          // placeholder set (no content to show yet) just links to /du-an.
-          const href = isRealData ? `/du-an?p=${(p as Project).id}` : "/du-an";
+          // Real projects link straight to their page (their own, or opened
+          // on /du-an), not a small popup on the homepage; the placeholder
+          // set (no content to show yet) just links to /du-an.
+          const href = isRealData ? projectPath((p as Project).id) : "/du-an";
           return (
             <Link key={`${p.title}-${i}`} href={href} className="absolute card overflow-hidden" style={style}>
               {card}

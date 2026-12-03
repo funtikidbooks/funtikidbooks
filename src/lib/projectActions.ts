@@ -1,9 +1,29 @@
 // Small rules behind the project viewer's Thích / Chia sẻ buttons and how
 // it lays out a write-up — kept here, free of React, so tests can run them.
 
-// The address a shared project opens at: the Dự án page, straight onto it.
+// Projects that have a page of their own (content in lib/caseStudies.ts).
+// Only the addresses live here, so any link to a project can point at its
+// page without loading what is on it.
+export const CASE_STUDY_SLUGS: Readonly<Record<string, string>> = {
+  "693127be-e056-49a0-8773-f622cb3ed920": "princess-and-the-frog",
+  "cffda9ac-eb81-495a-b72b-d28e4512918d": "freddie-the-fox-cub",
+};
+
+export function caseStudyPath(projectId: string): string | null {
+  const slug = CASE_STUDY_SLUGS[projectId];
+  return slug ? `/du-an/${slug}` : null;
+}
+
+// The address a project opens at: its own page if it has one, otherwise
+// the Dự án page, straight onto it.
 export function projectPath(projectId: string): string {
-  return `/du-an?p=${encodeURIComponent(projectId)}`;
+  return caseStudyPath(projectId) ?? `/du-an?p=${encodeURIComponent(projectId)}`;
+}
+
+// Pictures in a write-up load as they come into view: some write-ups hold
+// dozens of full-size boards (Bà Ngoại Trên Mây's add up to about 60 MB).
+export function lazyImages(html: string): string {
+  return html.replace(/<img\b(?![^>]*\bloading=)/gi, '<img loading="lazy" decoding="async"');
 }
 
 // The first picture in a write-up, if any. 51 of the 55 projects start

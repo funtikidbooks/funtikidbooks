@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
+import { CASE_STUDIES } from "@/lib/caseStudies";
 import { getJobPostings, getPublishedNewsPosts } from "@/lib/data/site-content";
+import { SITE_URL } from "@/lib/seo";
 
 // Without this, Next.js treats a metadata route (sitemap.ts included) as
 // fully static — generated once at build time and served unchanged until
@@ -9,16 +11,23 @@ import { getJobPostings, getPublishedNewsPosts } from "@/lib/data/site-content";
 // on every single crawler hit.
 export const revalidate = 3600;
 
-const SITE_URL = "https://funtikidbooks.com";
-
 const STATIC_PAGES = ["", "dich-vu", "du-an", "gioi-thieu", "lien-he", "quy-trinh", "tin-tuc", "tuyen-dung", "chinh-sach-bao-mat", "dieu-khoan"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // No lastModified on these: it used to be "now" on every hourly refresh,
+  // and Google stops trusting dates that always say the page just changed.
   const staticEntries: MetadataRoute.Sitemap = STATIC_PAGES.map((path) => ({
     url: path ? `${SITE_URL}/${path}` : SITE_URL,
-    lastModified: new Date(),
     changeFrequency: path === "" ? "weekly" : "monthly",
     priority: path === "" ? 1 : 0.7,
+  }));
+
+  // The books with a page of their own (lib/caseStudies.ts).
+  const caseEntries: MetadataRoute.Sitemap = CASE_STUDIES.map((c) => ({
+    url: `${SITE_URL}/du-an/${c.slug}`,
+    lastModified: new Date(c.updated),
+    changeFrequency: "monthly",
+    priority: 0.8,
   }));
 
   const posts = await getPublishedNewsPosts().catch(() => []);
@@ -37,5 +46,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...newsEntries, ...jobEntries];
+  return [...staticEntries, ...caseEntries, ...newsEntries, ...jobEntries];
 }

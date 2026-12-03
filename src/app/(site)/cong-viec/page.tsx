@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getPublishedProjects } from "@/lib/data/site-content";
 import { PortalContent } from "./PortalContent";
 
-export const metadata: Metadata = {
-  title: "Work With Funti",
-  description: "Sign in to submit a project brief to Funti Kidbooks Studio and follow up with our team.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Work With Funti", description: "Sign in to submit a project brief to Funti Kidbooks Studio and follow up with our team.", path: "/cong-viec" });
 
 // Public/static-safe fetch (createPublicClient under the hood, same as the
 // homepage's own project showcase) — a first-time visitor lands on a bare

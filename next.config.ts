@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { CASE_STUDY_SLUGS } from "./src/lib/projectActions";
 
 const nextConfig: NextConfig = {
   // Baked into the client bundle so AutoReloadWatchdog can compare it against
@@ -12,6 +13,19 @@ const nextConfig: NextConfig = {
         pathname: "/storage/v1/object/public/**",
       },
     ],
+  },
+  async redirects() {
+    return [
+      // The sample of the new project page (3/12/2026) became the real one.
+      { source: "/xem-thu-du-an", destination: "/du-an/princess-and-the-frog", permanent: true },
+      // Links shared before a book had its own page (/du-an?p=<id>) open it.
+      ...Object.entries(CASE_STUDY_SLUGS).map(([id, slug]) => ({
+        source: "/du-an",
+        has: [{ type: "query" as const, key: "p", value: id }],
+        destination: `/du-an/${slug}`,
+        permanent: true,
+      })),
+    ];
   },
   experimental: {
     serverActions: {

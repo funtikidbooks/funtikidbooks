@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { LegalDocument, type LegalCopy } from "@/components/site/LegalDocument";
 
-export const metadata: Metadata = {
-  title: "Chính sách bảo mật",
-  description: "Cách Funti Kidbooks Studio thu thập, sử dụng và bảo vệ thông tin cá nhân của khách hàng.",
-};
+export const metadata: Metadata = pageMetadata({ title: "Chính sách bảo mật", description: "Cách Funti Kidbooks Studio thu thập, sử dụng và bảo vệ thông tin cá nhân của khách hàng.", path: "/chinh-sach-bao-mat" });
 
 const CONTACT_VI = "Mọi thắc mắc, vui lòng liên hệ funtikidbooks.studio@gmail.com hoặc 0978 346 851.";
 const CONTACT_EN = "For any questions, contact funtikidbooks.studio@gmail.com or +84 978 346 851.";

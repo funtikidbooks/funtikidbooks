@@ -2,12 +2,40 @@
 // description only once.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { firstImageSrc, isTallPicture, parseLikedIds, projectPath, repeatsDescription, shareMode, textOf, withLike } from "../src/lib/projectActions.ts";
+import {
+  CASE_STUDY_SLUGS,
+  caseStudyPath,
+  firstImageSrc,
+  isTallPicture,
+  lazyImages,
+  parseLikedIds,
+  projectPath,
+  repeatsDescription,
+  shareMode,
+  textOf,
+  withLike,
+} from "../src/lib/projectActions.ts";
 
 const COVER = "https://x.supabase.co/storage/v1/object/public/site-content/projects/b3870d1c.jpg";
 
 test("a shared project opens the Dự án page straight onto it", () => {
-  assert.equal(projectPath("693127be-e056-49a0-8773-f622cb3ed920"), "/du-an?p=693127be-e056-49a0-8773-f622cb3ed920");
+  assert.equal(projectPath("717a9293-6c15-46e5-a5fc-8756f9a284bb"), "/du-an?p=717a9293-6c15-46e5-a5fc-8756f9a284bb");
+  assert.equal(caseStudyPath("717a9293-6c15-46e5-a5fc-8756f9a284bb"), null);
+});
+
+test("a book with a page of its own opens that page", () => {
+  assert.equal(projectPath("693127be-e056-49a0-8773-f622cb3ed920"), "/du-an/princess-and-the-frog");
+  assert.equal(projectPath("cffda9ac-eb81-495a-b72b-d28e4512918d"), "/du-an/freddie-the-fox-cub");
+  const slugs = Object.values(CASE_STUDY_SLUGS);
+  assert.equal(new Set(slugs).size, slugs.length, "two books can't share an address");
+  for (const s of slugs) assert.match(s, /^[a-z0-9]+(-[a-z0-9]+)*$/, `${s}: lower case, words joined by -`);
+});
+
+test("pictures in a write-up load as they come into view", () => {
+  assert.equal(lazyImages('<p>a</p><img class="rte-image" src="x.jpg">'), '<p>a</p><img loading="lazy" decoding="async" class="rte-image" src="x.jpg">');
+  assert.equal(lazyImages('<IMG SRC="a.png">'), '<img loading="lazy" decoding="async" SRC="a.png">');
+  assert.equal(lazyImages('<img loading="eager" src="x.jpg">'), '<img loading="eager" src="x.jpg">', "one already set is kept");
+  assert.equal(lazyImages("<p>no pictures, an <imgur> word</p>"), "<p>no pictures, an <imgur> word</p>");
 });
 
 test("the first picture of a write-up, as the editor saves it", () => {

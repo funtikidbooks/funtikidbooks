@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Sparkle, Tape } from "@/components/site/Doodles";
 import { resizedUrl } from "@/lib/imageTransform";
 import { PROCESS_ART, SERVICES_ART, type PageArt } from "@/lib/pageArt";
+import { projectPath } from "@/lib/projectActions";
 
 // A picture pinned up at an angle, at its own proportions, opening its project.
 function Print({
@@ -29,7 +30,7 @@ function Print({
 }) {
   return (
     <Link
-      href={`/du-an?p=${art.projectId}`}
+      href={projectPath(art.projectId)}
       title={art.title}
       className={`fk-print absolute block ${className}`}
       style={{ width, ["--r" as string]: `${rotate}deg`, ...style }}
@@ -87,7 +88,7 @@ export function ServicesCollage({ labels }: { labels: readonly string[] }) {
       <Print art={spread} width="70%" rotate={2.5} label={labels[0]} labelRight style={{ right: "1%", top: "5%", zIndex: 1 }} />
       <Print art={cover} width="40%" rotate={-4} label={labels[1]} style={{ left: "3%", top: "28%", zIndex: 2 }} />
       <Link
-        href={`/du-an?p=${frog.projectId}`}
+        href={projectPath(frog.projectId)}
         title={frog.title}
         aria-label={`${labels[2]} — ${frog.title}`}
         className="absolute flex flex-col items-center"
@@ -180,7 +181,7 @@ export function StageStrip({ stages }: { stages: readonly string[] }) {
         {frames.map((f, i) => (
           <Link
             key={i}
-            href={`/du-an?p=${f.art.projectId}`}
+            href={projectPath(f.art.projectId)}
             title={f.art.title}
             className="fk-print relative block"
             style={{ width: `${f.width}%`, marginLeft: i ? "-3%" : 0, zIndex: i === 1 ? 2 : 1, ["--r" as string]: `${f.rotate}deg` }}

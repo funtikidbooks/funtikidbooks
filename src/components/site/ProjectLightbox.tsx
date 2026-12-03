@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useDict } from "@/components/site/LocaleProvider";
@@ -8,7 +8,7 @@ import { LikeButton, ShareButton, useProjectLike } from "@/components/site/Proje
 import { categoryLabel } from "@/lib/dictionary";
 import { pickLocalized } from "@/lib/i18n";
 import { isSupabaseStorageUrl, resizedUrl } from "@/lib/imageTransform";
-import { firstImageSrc, isTallPicture, projectPath, repeatsDescription } from "@/lib/projectActions";
+import { caseStudyPath, firstImageSrc, isTallPicture, lazyImages, projectPath, repeatsDescription } from "@/lib/projectActions";
 import type { Project } from "@/lib/types";
 
 // The Dự án viewer: a dark full-screen page per project. A bar on top (what
@@ -55,6 +55,9 @@ export function ProjectLightbox({
   const like = useProjectLike(project.id, project.like_count ?? 0, onLikeCount);
   const bodyRef = useRef<HTMLDivElement>(null);
   const path = projectPath(project.id);
+  // Reached with ‹ › from another project: its own, fuller page is a tap away.
+  const ownPage = caseStudyPath(project.id);
+  const html = useMemo(() => (content ? lazyImages(content) : ""), [content]);
 
   // Esc closes, ← → go through the projects (not while typing somewhere).
   useEffect(() => {
@@ -120,6 +123,11 @@ export function ProjectLightbox({
       {/* The write-up — keyed, so the next project starts at its top. */}
       <div key={project.id} ref={bodyRef} className="fk-lightbox-body flex-1 overflow-y-auto" style={{ overscrollBehavior: "contain" }}>
         <div className="mx-auto flex flex-col gap-3 px-3 sm:px-8 py-5 sm:py-8" style={{ maxWidth: 1480 }}>
+          {ownPage && (
+            <Link href={ownPage} className="btn btn-primary self-center" style={{ height: 44, paddingInline: 20, fontSize: 15 }}>
+              {t.projects.fullPage}
+            </Link>
+          )}
           {showDescription && (
             <p className="fk-lightbox-text text-[16px] sm:text-[17px] font-semibold" style={{ color: "rgba(255,255,255,.88)" }}>
               {description}
@@ -140,7 +148,7 @@ export function ProjectLightbox({
           )}
 
           {content ? (
-            <div className="rich-content" style={{ color: "rgba(255,255,255,.85)" }} dangerouslySetInnerHTML={{ __html: content }} />
+            <div className="rich-content" style={{ color: "rgba(255,255,255,.85)" }} dangerouslySetInnerHTML={{ __html: html }} />
           ) : (
             !cover && (
               <p className="text-sm text-center py-16" style={{ color: "rgba(255,255,255,.5)" }}>
@@ -158,6 +166,11 @@ export function ProjectLightbox({
               <LikeButton like={like} tone="dark" size="large" />
               <ShareButton path={path} title={title} tone="dark" size="large" />
             </div>
+            {ownPage && (
+              <Link href={ownPage} className="btn btn-primary mt-1" style={{ height: 44, paddingInline: 20, fontSize: 15 }}>
+                {t.projects.fullPage}
+              </Link>
+            )}
             <button type="button" onClick={onNext} className="text-[15px] font-bold mt-1 px-3 py-2 rounded-full icon-btn-dark" style={{ color: "rgba(255,255,255,.85)" }}>
               {t.projects.endNext}
             </button>

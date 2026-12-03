@@ -16,6 +16,7 @@ import type { ImageTransform } from "@/components/site/EditableImage";
 import { BOOK_DEMO_BACK_COVER, BOOK_DEMO_PAGES } from "@/lib/bookDemo";
 import { HERO_BOOKS, HOME_GALLERY, SERVICE_ART, type ComparePair, type HomeArt } from "@/lib/homeArt";
 import { resizedSrcSet, resizedUrl } from "@/lib/imageTransform";
+import { projectPath } from "@/lib/projectActions";
 import type { Project, Review } from "@/lib/types";
 
 // The home page, drawn around the studio's own pictures: real covers on a
@@ -93,7 +94,7 @@ function BookShelf({ books, note }: { books: HomeArt[]; note: string }) {
             return (
               <Link
                 key={b.projectId}
-                href={`/du-an?p=${b.projectId}`}
+                href={projectPath(b.projectId)}
                 title={b.title}
                 aria-label={b.title}
                 className="fk-book relative block shrink-0"
@@ -312,7 +313,7 @@ export function HomeContent({
                     return (
                       <Link
                         key={g.src}
-                        href={`/du-an?p=${g.projectId}`}
+                        href={projectPath(g.projectId)}
                         className="group relative block overflow-hidden rounded-[14px]"
                         style={{ background: "var(--color-neutral-100)", boxShadow: "var(--shadow-sm)" }}
                       >
