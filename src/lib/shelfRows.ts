@@ -1,7 +1,8 @@
 // The Funti bookshelf on the home page stands its books in rows, all turned
 // the same way and each tucked behind the next one, as books stand on a
-// shelf. This works out the rows — which books stand on which, in order —
-// and how tall the books can be for the widest row to fit.
+// shelf; books of one shape keep to rows of their own (wide and square ones
+// on top, tall ones below). This works out the rows — which books stand on
+// which, in order — and how tall the books can be for the widest row to fit.
 //
 // Widths here are in "book heights": a tall book 1 high is `aspect` wide.
 
@@ -71,19 +72,92 @@ export type ShelfLayout = {
   unit: number;
 };
 
-/** The rows for a shelf `width` px wide: as few as let the books stand at
- *  least `least` px tall (one book a row, if even that is too few), and
- *  never taller than `most`. */
-export function shelfLayout(widths: number[], width: number, overlap: number, least: number, most: number): ShelfLayout {
-  const N = widths.length;
-  if (!N || width <= 0) return { rows: [], unit: least };
-  let rows: number[][] = [];
-  let unit = 0;
-  for (let n = 1; n <= N; n++) {
-    rows = splitRows(widths, n, overlap);
-    const widest = Math.max(...rows.map((r) => rowSpan(r.map((i) => widths[i]), overlap)));
-    unit = width / widest;
-    if (unit >= least) break;
+export type RowOption = {
+  rows: number[][];
+  /** The widest row's span (in book heights). */
+  widest: number;
+};
+
+// How much one row more weighs against books a little off the wanted size
+// (measured as |log(size / wanted)|): a row more is worth it only for books
+// about 4% nearer the size wanted.
+const ROW_COST = 0.04;
+
+/** Every way worth having to stand the books in rows, one for each number
+ *  of rows. The books come in groups (each a list of widths, in order) that
+ *  never share a row: one group's rows, then the next one's. For each number
+ *  of rows, the rows are shared out among the groups, and each group's books
+ *  among its rows, so the widest row is as narrow as it can be. The rows
+ *  hold indexes into the groups laid end to end. Depends only on the books,
+ *  so it is worked out once, not on every change of width. */
+export function rowOptions(groups: number[][], overlap: number): RowOption[] {
+  const gs: { ws: number[]; offset: number }[] = [];
+  let offset = 0;
+  for (const ws of groups) {
+    if (ws.length) gs.push({ ws, offset });
+    offset += ws.length;
   }
-  return { rows, unit: Math.min(unit, most) };
+  const G = gs.length;
+  if (!G) return [];
+  const N = offset;
+  // each group in k rows (k = 1 … its number of books)
+  const per = gs.map(({ ws, offset: at }) =>
+    ws.map((_, i) => {
+      const rows = splitRows(ws, i + 1, overlap);
+      return {
+        rows: rows.map((r) => r.map((j) => j + at)),
+        widest: Math.max(...rows.map((r) => rowSpan(r.map((j) => ws[j]), overlap))),
+      };
+    }),
+  );
+  // best[g][r]: the first g groups in r rows — the narrowest widest row;
+  // take[g][r]: how many of those rows group g − 1 gets
+  const best = Array.from({ length: G + 1 }, () => new Array<number>(N + 1).fill(Infinity));
+  const take = Array.from({ length: G + 1 }, () => new Array<number>(N + 1).fill(0));
+  best[0][0] = 0;
+  for (let g = 1; g <= G; g++) {
+    for (let r = g; r <= N; r++) {
+      for (let k = 1; k <= Math.min(gs[g - 1].ws.length, r - (g - 1)); k++) {
+        const v = Math.max(best[g - 1][r - k], per[g - 1][k - 1].widest);
+        if (v < best[g][r] - 1e-9) {
+          best[g][r] = v;
+          take[g][r] = k;
+        }
+      }
+    }
+  }
+  const out: RowOption[] = [];
+  for (let R = G; R <= N; R++) {
+    if (best[G][R] === Infinity) continue;
+    const picks: number[] = [];
+    for (let g = G, r = R; g > 0; g--) {
+      picks.unshift(take[g][r]);
+      r -= take[g][r];
+    }
+    out.push({ rows: picks.flatMap((k, g) => per[g][k - 1].rows), widest: best[G][R] });
+  }
+  return out;
+}
+
+/** Of the ways to stand the books (rowOptions), the one for a shelf `width`
+ *  px wide: books as near `target` px tall (the tallest) as can be, with as
+ *  few rows as that allows — never taller than `most`. */
+export function pickRows(options: RowOption[], width: number, target: number, most: number): ShelfLayout {
+  let pick: ShelfLayout = { rows: [], unit: target };
+  if (width <= 0) return pick;
+  let cost = Infinity;
+  for (const o of options) {
+    const unit = Math.min(width / o.widest, most);
+    const c = Math.abs(Math.log(unit / target)) + ROW_COST * o.rows.length;
+    if (c < cost - 1e-9) {
+      cost = c;
+      pick = { rows: o.rows, unit };
+    }
+  }
+  return pick;
+}
+
+/** rowOptions and pickRows in one go. */
+export function shelfLayout(groups: number[][], width: number, overlap: number, target: number, most: number): ShelfLayout {
+  return pickRows(rowOptions(groups, overlap), width, target, most);
 }
