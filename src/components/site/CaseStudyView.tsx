@@ -2,6 +2,7 @@
 
 import { useEffect, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
+import { Book3D } from "@/components/site/Book3D";
 import { useDict } from "@/components/site/LocaleProvider";
 import { Reveal } from "@/components/site/Reveal";
 import { SketchCompare } from "@/components/site/SketchCompare";
@@ -60,37 +61,9 @@ function StepTag({ n, label }: { n: string; label: string }) {
 
 const heroShadow = "0 34px 60px -26px rgba(60,36,14,.55), 0 10px 24px rgba(60,36,14,.16)";
 
-// The finished cover as a book: spine shading, a sliver of pages, a shadow.
+// The finished cover as a real book in 3D (spine, pages, shadow).
 function BookCover({ art, alt }: { art: Pic; alt: string }) {
-  return (
-    <div className="relative" style={{ width: fitScreen(art, 150, 460) }}>
-      <span
-        className="absolute"
-        style={{
-          top: "1.4%",
-          bottom: "1.4%",
-          right: "-2%",
-          width: "4%",
-          borderRadius: "0 8px 8px 0",
-          background: "repeating-linear-gradient(90deg, #fbf7ef 0 2px, #e6ddcb 2px 3px)",
-          boxShadow: "0 2px 6px rgba(60,36,14,.18)",
-        }}
-        aria-hidden
-      />
-      <span
-        className="relative block overflow-hidden"
-        style={{ aspectRatio: `${art.w} / ${art.h}`, borderRadius: "4px 10px 10px 4px", background: "var(--color-panel)", boxShadow: heroShadow }}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={picUrl(art.src, 1000)} alt={alt} className="absolute inset-0 w-full h-full object-cover" fetchPriority="high" />
-        <span
-          className="absolute inset-y-0 left-0"
-          style={{ width: "5.5%", background: "linear-gradient(90deg, rgba(0,0,0,.3), rgba(255,255,255,.2) 45%, rgba(0,0,0,.1) 70%, transparent)" }}
-          aria-hidden
-        />
-      </span>
-    </div>
-  );
+  return <Book3D src={picUrl(art.src, 1000)} w={art.w} h={art.h} alt={alt} width={fitScreen(art, 150, 460)} />;
 }
 
 // Any other finished picture at the top: framed, with the same shadow.
