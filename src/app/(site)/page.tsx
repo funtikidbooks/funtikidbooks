@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getJsonSetting, getPublishedProjects, getReviews } from "@/lib/data/site-content";
 import type { ImageTransform } from "@/components/site/EditableImage";
+import { shelfBooks } from "@/lib/bookshelfData";
 import { COMPARE_KEY, DEFAULT_COMPARE, type ComparePair } from "@/lib/homeArt";
 import { jsonLd, organizationJsonLd } from "@/lib/seo";
 import { HomeContent } from "./HomeContent";
@@ -31,6 +32,8 @@ export default async function HomePage() {
         serviceImages={serviceImages}
         serviceTransforms={serviceTransforms}
         compare={{ sketch: compare.sketch || DEFAULT_COMPARE.sketch, color: compare.color || DEFAULT_COMPARE.color }}
+        // The Funti bookshelf: every published book, with the pictures to leaf through.
+        shelf={shelfBooks(new Set(projects.map((p) => p.id)))}
       />
     </>
   );

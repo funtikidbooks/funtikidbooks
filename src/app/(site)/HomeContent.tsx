@@ -2,8 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState } from "react";
-import { BookFlipDemo } from "@/components/site/BookFlipDemo";
+import { useCallback, useMemo, useRef, useState, type CSSProperties, type MouseEvent } from "react";
+import { Book3DStatic } from "@/components/site/Book3DStatic";
+import { Bookshelf, SHELF_TURN } from "@/components/site/Bookshelf";
+import { BookViewer } from "@/components/site/BookViewer";
 import { CtaBanner } from "@/components/site/CtaBanner";
 import { PartnersMarquee } from "@/components/site/PartnersMarquee";
 import { Reveal } from "@/components/site/Reveal";
@@ -13,27 +15,22 @@ import { Sparkle, Squiggle, StepIcon, Tape, WaveEdge } from "@/components/site/D
 import { useDict } from "@/components/site/LocaleProvider";
 import { useViewer } from "@/components/site/ViewerProvider";
 import type { ImageTransform } from "@/components/site/EditableImage";
-import { BOOK_DEMO_BACK_COVER, BOOK_DEMO_PAGES } from "@/lib/bookDemo";
+import { shelfImage, shortTitle, type ShelfBook } from "@/lib/bookshelf";
 import { HERO_BOOKS, HOME_GALLERY, SERVICE_ART, type ComparePair, type HomeArt } from "@/lib/homeArt";
-import { resizedSrcSet, resizedUrl } from "@/lib/imageTransform";
+import { resizedUrl } from "@/lib/imageTransform";
 import { projectPath } from "@/lib/projectActions";
+import { bookWidth, rowSpan } from "@/lib/shelfRows";
 import type { Project, Review } from "@/lib/types";
 
-// The home page, drawn around the studio's own pictures: real covers on a
-// shelf, a book to flip through, the services shown with real art, a wall
-// of spreads, sketch → colour, what clients say, the team.
+// The home page, drawn around the studio's own pictures: real books in 3D
+// on the opening screen, the Funti bookshelf (open any book and turn its
+// pages), the services shown with real art, a wall of spreads, sketch →
+// colour, what clients say, the team.
 
 const GALLERY_FIRST = 12;
 
-// How each book stands on the shelf, left to right: its height against the
-// tallest (the middle one, in front), and a slight lean.
-const SHELF = [
-  { height: 0.88, r: -2.5, z: 1 },
-  { height: 1, r: 0, z: 2 },
-  { height: 0.76, r: 2, z: 1 },
-];
-// Books tuck behind the middle one by this much of the tallest's height.
-const SHELF_OVERLAP = 0.12;
+// How much of a book the next one stands over, in the hero.
+const HERO_OVERLAP = 0.3;
 
 // Each picture to whichever column is shortest so far — an even wall
 // whatever the mix of wide spreads and tall character art.
@@ -65,76 +62,100 @@ function SectionHead({ kicker, title, body, align = "center" }: { kicker: string
   );
 }
 
-// Real covers standing face-out on a shelf, each at its own proportions and
-// bottoms lined up on the board; Funti peeks over the last one.
-function BookShelf({ books, note }: { books: HomeArt[]; note: string }) {
-  const slots = books.slice(0, SHELF.length);
-  const widths = slots.map((b, i) => SHELF[i].height * (b.w / b.h));
-  const total = widths.reduce((a, b) => a + b, 0) - SHELF_OVERLAP * (slots.length - 1);
+// A book on the opening screen: one of the chosen covers, as its book on
+// the shelf so a click opens it. A chosen one that isn't on the shelf
+// gives its place to the next book from the shelf (with none left, it
+// stays, and links to its project).
+type HeroItem = { key: string; title: string; src: string; w: number; h: number; href: string; book?: ShelfBook };
+
+function heroItems(chosen: HomeArt[], shelf: ShelfBook[]): HeroItem[] {
+  const onShelf = new Map(shelf.map((b) => [b.projectId, b]));
+  const spare = shelf.filter((b) => !chosen.some((c) => c.projectId === b.projectId));
+  return chosen.map((c): HeroItem => {
+    const b = onShelf.get(c.projectId) ?? spare.shift();
+    if (!b) return { key: c.projectId, title: c.title, src: resizedUrl(c.src, 720) ?? c.src, w: c.w, h: c.h, href: projectPath(c.projectId) };
+    return { key: b.slug, title: shortTitle(b.title), src: shelfImage(b.cover.src, 720), w: b.cover.w, h: b.cover.h, href: projectPath(b.projectId), book: b };
+  });
+}
+
+// Real books standing in a row on a round of the studio's sky blue, turned
+// the same way as on the bookshelf, each tucked behind the next; Funti
+// peeks over the last one. They spring up like a pop-up book when the page
+// opens; a click takes one out and opens it.
+function HeroBooks({
+  items,
+  note,
+  openLabel,
+  out,
+  back,
+  onOpen,
+}: {
+  items: HeroItem[];
+  note: string;
+  openLabel: string;
+  out: string | null;
+  back: string | null;
+  onOpen: (book: ShelfBook, el: HTMLElement) => void;
+}) {
+  const widths = items.map((b) => bookWidth(b.w / b.h));
+  const total = rowSpan(widths, HERO_OVERLAP);
   const pct = (v: number) => `${((v / total) * 100).toFixed(2)}%`;
-  const FUNTI = 0.4; // Funti's width against the book it hides behind
+
+  function click(e: MouseEvent<HTMLAnchorElement>, b?: ShelfBook) {
+    if (!b || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    onOpen(b, e.currentTarget);
+  }
 
   return (
-    <figure className="relative w-full max-w-[420px] sm:max-w-[520px] lg:max-w-none mx-auto flex flex-col items-center gap-4">
-      <div className="relative w-full pt-[6%]">
+    <figure className="relative mx-auto flex w-full max-w-[440px] flex-col items-center gap-3 sm:max-w-[540px] lg:max-w-none">
+      <div className="relative w-full" style={{ padding: "12% 9% 5%" }}>
         {/* The wall behind: one soft round of the studio's sky blue. */}
         <div
           className="absolute left-1/2 -translate-x-1/2 rounded-full"
-          style={{ width: "66%", aspectRatio: "1", bottom: "2%", background: "var(--color-accent-2-100)" }}
+          style={{ width: "70%", aspectRatio: "1", bottom: "1%", background: "var(--color-accent-2-100)" }}
           aria-hidden
         />
-        <Sparkle size={22} className="absolute" style={{ left: "3%", top: "10%" }} />
-        <Sparkle size={14} color="var(--color-accent-2-500)" className="absolute" style={{ right: "4%", top: "4%" }} />
-        <Sparkle size={12} className="absolute" style={{ left: "12%", top: "34%" }} />
+        <Sparkle size={22} className="absolute" style={{ left: "4%", top: "16%" }} />
+        <Sparkle size={14} color="var(--color-accent-2-500)" className="absolute" style={{ right: "5%", top: "7%" }} />
+        <Sparkle size={12} className="absolute" style={{ left: "14%", top: "40%" }} />
 
-        <div className="relative flex items-end justify-center">
-          {slots.map((b, i) => {
-            const s = SHELF[i];
-            const last = i === slots.length - 1;
-            return (
-              <Link
-                key={b.projectId}
-                href={projectPath(b.projectId)}
-                title={b.title}
-                aria-label={b.title}
-                className="fk-book relative block shrink-0"
-                style={{
+        <div className="relative flex items-end" style={{ ["--ry" as string]: `${SHELF_TURN}deg` } as CSSProperties}>
+          {items.map((b, i) => (
+            <a
+              key={b.key}
+              href={b.href}
+              className="fk-hero-book"
+              data-out={(b.book && out === b.book.slug) || undefined}
+              data-back={(b.book && back === b.book.slug) || undefined}
+              style={
+                {
                   width: pct(widths[i]),
-                  aspectRatio: `${b.w} / ${b.h}`,
-                  marginLeft: i ? pct(-SHELF_OVERLAP) : undefined,
-                  zIndex: s.z,
-                  ["--r" as string]: `${s.r}deg`,
-                }}
-              >
-                {last && (
-                  <span
-                    className="absolute pointer-events-none"
-                    style={{ width: `${FUNTI * 100}%`, right: "9%", top: `${-0.72 * FUNTI * (b.w / b.h) * 100}%`, zIndex: -1 }}
-                    aria-hidden
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/brand/funti-mascot-256.webp" alt="" className="fk-bob block w-full" draggable={false} />
-                  </span>
-                )}
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={resizedUrl(b.src, 560)}
-                  srcSet={resizedSrcSet(b.src, [280, 420, 560])}
-                  sizes="(max-width: 767px) 36vw, 300px"
-                  alt={b.title}
-                  className="absolute inset-0 w-full h-full object-cover"
-                  style={{ borderRadius: "inherit" }}
-                  draggable={false}
-                  fetchPriority={s.z === 2 ? "high" : undefined}
-                />
-              </Link>
-            );
-          })}
+                  marginLeft: i ? pct(-HERO_OVERLAP * widths[i - 1]) : undefined,
+                  ["--delay" as string]: `${0.15 + i * 0.14}s`,
+                } as CSSProperties
+              }
+              onClick={(e) => click(e, b.book)}
+              aria-label={b.book ? `${openLabel}: ${b.title}` : b.title}
+            >
+              {i === items.length - 1 && (
+                // Funti, peeking over the last book from behind it
+                <span className="pointer-events-none absolute block" style={{ right: "8%", bottom: "88%", width: "40%", zIndex: -1 }} aria-hidden>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/brand/funti-mascot-256.webp" alt="" className="fk-bob block w-full" draggable={false} />
+                </span>
+              )}
+              <span className="fk-book-shadow" aria-hidden />
+              <span className="fk-popup block">
+                <span className="fk-lift">
+                  <Book3DStatic src={b.src} w={b.w} h={b.h} alt={b.title} eager />
+                </span>
+              </span>
+            </a>
+          ))}
         </div>
-        {/* The shelf board: a lit top edge over its front face. */}
-        <div className="fk-shelf relative" aria-hidden />
       </div>
-      <figcaption className="text-[12.5px] text-center" style={{ color: "var(--color-neutral-600)" }}>
+      <figcaption className="text-center text-[12.5px] sm:text-[13px]" style={{ color: "var(--color-neutral-600)" }}>
         {note}
       </figcaption>
     </figure>
@@ -151,21 +172,42 @@ export function HomeContent({
   serviceImages,
   serviceTransforms,
   compare,
+  shelf,
 }: {
   projects: HomeProject[];
   reviews: Review[];
   serviceImages: Record<number, string>;
   serviceTransforms: Record<number, ImageTransform>;
   compare: ComparePair;
+  shelf: ShelfBook[];
 }) {
   const { t, locale } = useDict();
   const { canEdit } = useViewer();
   const h = t.homeV2;
   const [showAll, setShowAll] = useState(false);
 
+  // The book taken off the shelf (or the hero) and open in front of the
+  // page, and the one just put back (it pops into place).
+  const [opened, setOpened] = useState<{ book: ShelfBook; from: DOMRect | null; el: HTMLElement } | null>(null);
+  const [back, setBack] = useState<string | null>(null);
+  const backTimer = useRef(0);
+  const openBook = useCallback((book: ShelfBook, el: HTMLElement) => {
+    const cover = el.querySelector<HTMLElement>("[data-cover]") ?? el;
+    setOpened({ book, from: cover.getBoundingClientRect(), el });
+  }, []);
+  const closeBook = useCallback(() => {
+    const cur = opened;
+    setOpened(null);
+    if (!cur) return;
+    setBack(cur.book.slug);
+    cur.el.focus({ preventScroll: true });
+    window.clearTimeout(backTimer.current);
+    backTimer.current = window.setTimeout(() => setBack(null), 700);
+  }, [opened]);
+
   const byId = useMemo(() => new Map(projects.map((p) => [p.id, p])), [projects]);
   const titleOf = (p: HomeProject) => (locale === "en" && p.title_en ? p.title_en : p.title);
-  const books = HERO_BOOKS.filter((b) => byId.has(b.projectId));
+  const heroBooks = useMemo(() => heroItems(HERO_BOOKS.filter((b) => byId.has(b.projectId)), shelf), [byId, shelf]);
   const gallery = HOME_GALLERY.filter((g) => byId.has(g.projectId));
   const shown = showAll ? gallery : gallery.slice(0, GALLERY_FIRST);
   // Uploaded pictures win; a card nobody has given one gets a real project's.
@@ -181,7 +223,8 @@ export function HomeContent({
     <>
       {/* ------------------------------------------------------------ HERO */}
       <section className="fk-paper overflow-hidden">
-        <div className="site-container grid grid-cols-1 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] items-center gap-10 lg:gap-14 pt-8 pb-14 sm:pt-12 lg:py-20">
+        <div className="site-container grid grid-cols-1 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] items-center gap-8 lg:gap-14 pt-6 pb-14 sm:pt-10 lg:py-20">
+
           {/* Centred under the books on a phone/iPad; a left-aligned column beside them on a computer. */}
           <div className="fk-hero-copy flex flex-col items-center text-center lg:items-start lg:text-left min-w-0">
             <span
@@ -214,7 +257,7 @@ export function HomeContent({
               <Link href="/cong-viec" className="btn btn-primary btn-lg w-full sm:w-auto">
                 {h.heroCta} →
               </Link>
-              <a href="#lat-sach" className="btn btn-secondary btn-lg w-full sm:w-auto">
+              <a href="#tu-sach" className="btn btn-secondary btn-lg w-full sm:w-auto">
                 <StepIcon step={3} size={20} />
                 {h.heroFlip}
               </a>
@@ -245,34 +288,25 @@ export function HomeContent({
           </div>
           {/* On a phone the books come first, so the opening screen shows art. */}
           <div className="order-first lg:order-none min-w-0">
-            <BookShelf books={books} note={h.shelfNote} />
+            <HeroBooks items={heroBooks} note={h.shelfNote} openLabel={h.shelf.openBook} out={opened?.book.slug ?? null} back={back} onOpen={openBook} />
           </div>
         </div>
       </section>
 
-      {/* ------------------------------------------------ FLIP A BOOK */}
-      <div id="lat-sach" style={{ scrollMarginTop: 72 }}>
+      {/* ----------------------------------------------- THE BOOKSHELF */}
+      <div id="tu-sach" style={{ scrollMarginTop: 72 }}>
         <WaveEdge fill="var(--color-surface)" />
         <section className="py-12 sm:py-16" style={{ background: "var(--color-surface)" }}>
-          <div className="site-container flex flex-col items-center gap-8">
-            <div className="relative">
-              <SectionHead kicker={h.flipKicker} title={h.flipTitle} body={t.services.previewSubtitle} />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/brand/funti-mascot-128.webp"
-                alt=""
-                aria-hidden
-                className="hidden md:block absolute pointer-events-none"
-                style={{ width: 64, right: -84, top: -6, transform: "rotate(12deg)" }}
-              />
-            </div>
-            <BookFlipDemo pages={BOOK_DEMO_PAGES} alt={t.services.previewAlt} backCover={BOOK_DEMO_BACK_COVER} />
+          <div className="fk-shelf-wrap flex flex-col items-center gap-4 sm:gap-6">
+            <SectionHead kicker={h.shelf.kicker} title={h.shelf.title} body={h.shelf.body.replace("{n}", String(shelf.length))} />
+            <Bookshelf books={shelf} openLabel={h.shelf.openBook} out={opened?.book.slug ?? null} back={back} onOpen={openBook} />
           </div>
         </section>
         <div style={{ background: "var(--color-surface)" }}>
           <WaveEdge fill="var(--color-bg)" flip />
         </div>
       </div>
+      {opened && <BookViewer book={opened.book} from={opened.from} locale={locale === "en" ? "en" : "vi"} text={h.viewer} onClose={closeBook} />}
 
       {/* ------------------------------------------------------ SERVICES */}
       <section className="site-container py-14 sm:py-20 flex flex-col gap-10">
