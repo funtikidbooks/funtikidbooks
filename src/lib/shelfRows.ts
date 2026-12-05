@@ -1,7 +1,7 @@
 // The Funti bookshelf on the home page stands its books in rows, all turned
 // the same way and each tucked behind the next one, as books stand on a
-// shelf; books of one shape keep to rows of their own (wide and square ones
-// on top, tall ones below). This works out the rows — which books stand on
+// shelf; books of one shape keep to rows of their own (tall ones on top,
+// square and wide ones below). This works out the rows — which books stand on
 // which, in order — and how tall the books can be for the widest row to fit.
 //
 // Widths here are in "book heights": a tall book 1 high is `aspect` wide.

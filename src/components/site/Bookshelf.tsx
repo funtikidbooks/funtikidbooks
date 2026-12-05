@@ -13,8 +13,8 @@ import { useNearViewport } from "@/lib/useNearViewport";
 // row and turns to face you, its neighbours making room, and its title
 // shows. A book is a link to its project page (so it still works without
 // script, and a middle-click opens the page); a plain click takes it out
-// and opens it (BookViewer). Wide and square books stand on the top rows,
-// tall ones on rows of their own below, so every row is of one shape. The
+// and opens it (BookViewer). Tall books stand on the top rows, square and
+// wide ones on rows of their own below, so no row mixes the two. The
 // rows are worked out for the shelf's width (rowOptions, pickRows): as few
 // as keep the books a good size; the 3D books are only drawn once the shelf
 // comes near the screen.
@@ -23,11 +23,12 @@ import { useNearViewport } from "@/lib/useNearViewport";
 export const SHELF_OVERLAP = 0.4;
 export const SHELF_TURN = 26;
 
-// Which rows a book stands on: wide books first, then square ones (the two
-// share the top rows), then tall ones below. Within each, the shelf's order.
+// Which rows a book stands on: tall books first (the top rows), then square
+// ones, then wide ones (those two share the rows below, the wide ones last).
+// Within each, the shelf's order.
 function shapeOf(b: ShelfBook) {
   const a = b.cover.w / b.cover.h;
-  return a >= 1.1 ? 0 : a >= 0.9 ? 1 : 2;
+  return a < 0.9 ? 0 : a < 1.1 ? 1 : 2;
 }
 
 // How tall the tallest books should be on a shelf this wide (px).
@@ -63,9 +64,8 @@ export function Bookshelf({
   const ordered = useMemo(() => [...books].sort((x, y) => shapeOf(x) - shapeOf(y)), [books]);
   const widths = useMemo(() => ordered.map((b) => bookWidth(b.cover.w / b.cover.h)), [ordered]);
   const options = useMemo(() => {
-    const tall = ordered.findIndex((b) => shapeOf(b) === 2);
-    const cut = tall < 0 ? ordered.length : tall;
-    return rowOptions([widths.slice(0, cut), widths.slice(cut)], SHELF_OVERLAP);
+    const tall = ordered.filter((b) => shapeOf(b) === 0).length;
+    return rowOptions([widths.slice(0, tall), widths.slice(tall)], SHELF_OVERLAP);
   }, [ordered, widths]);
   const layout = useMemo(() => {
     const t = goodHeight(width);

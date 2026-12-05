@@ -35,12 +35,12 @@ test("sách bằng nhau thì các hàng chia đều", () => {
   assert.deepEqual([...uneven.map((r) => r.length)].sort(), [3, 3, 4]);
 });
 
-// Roughly the real shelf: 5 wide, 8 square and 11 tall books (their widths in book heights).
-const WIDE = [1.224, 1.079, 1.14, 0.95, 0.95];
-const SQUARE = [0.86, 0.851, 0.851, 0.86, 0.86, 0.843, 0.834, 0.86];
+// Roughly the real shelf: 11 tall, 8 square and 5 wide books (their widths in book heights).
 const TALL = [0.727, 0.78, 0.8, 0.83, 0.765, 0.772, 0.676, 0.773, 0.75, 0.665, 0.673];
-const TOP = [...WIDE, ...SQUARE];
-const ALL = [...TOP, ...TALL];
+const SQUARE = [0.86, 0.851, 0.851, 0.86, 0.86, 0.843, 0.834, 0.86];
+const WIDE = [1.224, 1.079, 1.14, 0.95, 0.95];
+const BELOW = [...SQUARE, ...WIDE];
+const ALL = [...TALL, ...BELOW];
 const sizes = [
   [354, 137], // phone
   [704, 168], // iPad held upright
@@ -49,14 +49,14 @@ const sizes = [
   [1824, 269], // 1920 monitor
 ];
 
-test("sách dọc nằm ở các hàng dưới, không hàng nào trộn sách dọc với sách ngang/vuông", () => {
+test("sách dọc nằm ở các hàng trên, không hàng nào trộn sách dọc với sách ngang/vuông", () => {
   for (const [width, target] of sizes) {
-    const l = shelfLayout([TOP, TALL], width, 0.4, target, target * 1.15);
+    const l = shelfLayout([TALL, BELOW], width, 0.4, target, target * 1.15);
     assert.deepEqual(l.rows.flat(), ALL.map((_, i) => i), `${width}: every book once, in order`);
-    const tall = (i) => i >= TOP.length;
+    const tall = (i) => i < TALL.length;
     for (const r of l.rows) assert.ok(r.every(tall) || !r.some(tall), `${width}: a mixed row`);
-    const first = l.rows.findIndex((r) => tall(r[0]));
-    assert.ok(first > 0 && l.rows.slice(first).every((r) => tall(r[0])), `${width}: tall rows come last`);
+    const first = l.rows.findIndex((r) => !tall(r[0]));
+    assert.ok(first > 0 && l.rows.slice(first).every((r) => !tall(r[0])), `${width}: tall rows come first`);
     // every row fits the shelf at that size
     for (const r of l.rows) assert.ok(rowSpan(r.map((i) => ALL[i]), 0.4) * l.unit <= width + 1e-6, `${width}: too wide`);
   }
@@ -64,19 +64,19 @@ test("sách dọc nằm ở các hàng dưới, không hàng nào trộn sách d
 
 test("màn hình càng rộng càng ít hàng, sách gần đúng cỡ mong muốn", () => {
   const counts = sizes.map(([width, target]) => {
-    const l = shelfLayout([TOP, TALL], width, 0.4, target, target * 1.15);
+    const l = shelfLayout([TALL, BELOW], width, 0.4, target, target * 1.15);
     assert.ok(l.unit > target * 0.85 && l.unit <= target * 1.15, `${width}: ${l.unit}`);
     return l.rows.length;
   });
   for (let i = 1; i < counts.length; i++) assert.ok(counts[i] <= counts[i - 1], counts.join(","));
-  // a 1920 monitor: the wide and square books on one row, the tall ones on the next
+  // a 1920 monitor: the tall books on one row, the square and wide ones on the next
   assert.equal(counts.at(-1), 2);
   assert.deepEqual(shelfLayout([], 500, 0.4, 100, 200).rows, []);
-  assert.deepEqual(shelfLayout([TOP, TALL], 0, 0.4, 100, 200).rows, []);
+  assert.deepEqual(shelfLayout([TALL, BELOW], 0, 0.4, 100, 200).rows, []);
 });
 
 test("mỗi số hàng có một cách xếp, nhóm nào cũng có ít nhất một hàng", () => {
-  const options = rowOptions([TOP, [], TALL], 0.4);
+  const options = rowOptions([TALL, [], BELOW], 0.4);
   assert.equal(options.length, ALL.length - 1); // 2 … 24 rows
   assert.equal(options[0].rows.length, 2);
   for (let i = 1; i < options.length; i++) assert.ok(options[i].widest <= options[i - 1].widest + 1e-9);
